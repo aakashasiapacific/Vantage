@@ -1,0 +1,10 @@
+name: links on a page
+on: { workflow_dispatch: { inputs: { pattern: { required: true }, urls: { required: true } } } }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - env: { P: "${{ inputs.pattern }}", U: "${{ inputs.urls }}" }
+        run: python3 -u tools/catalog/links.py "$P" $U

@@ -1,9 +1,0 @@
-name: rate
-on: { workflow_dispatch: {} }
-jobs:
-  ask:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v5
-      - run: python3 -u tools/catalog/rate.py tools/catalog/commons_a.json
