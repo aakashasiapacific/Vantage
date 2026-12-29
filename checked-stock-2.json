@@ -1,4 +1,329 @@
 {
+"https://archive.org/download/GalaxyS22Series-Wallpapers/Samsung%2BGalaxy%2BS22%2BWallpapers.zip#Live/B0_DR_ZK.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 25019831,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6473
+],
+[
+"uuid",
+6497,
+5686
+],
+[
+"free",
+12183,
+4504
+],
+[
+"mdat",
+16687,
+25003144
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 10.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 601,
+"gap": 0.0,
+"step": 2.22,
+"move": 35.09,
+"dead": false,
+"far": 47.9,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.54,
+"stuck": [
+1867,
+77,
+80,
+31583
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"18d0cca48c90c8f0796c797b3c0f0f07",
+"00000000000000000000000000000000"
+],
+"tones": "1B292D,38454B,361A20",
+"luma": 0.182,
+"colour": "red",
+"mix": {
+"red": 0.03,
+"teal": 0.013,
+"blue": 0.025,
+"pink": 0.012
+},
+"first": "3960,16703,K__"
+},
+"https://archive.org/download/GalaxyS22Series-Wallpapers/Samsung%2BGalaxy%2BS22%2BWallpapers.zip#Live/R0G0_ZG.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 25017086,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6362
+],
+[
+"uuid",
+6386,
+12293
+],
+[
+"mdat",
+18679,
+24998407
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 0.96,
+"step": 0.324,
+"move": 13.09,
+"dead": false,
+"far": 8.8,
+"ends": [
+200.8,
+200.6
+],
+"cambi": 0.0,
+"stuck": [
+7,
+49,
+17,
+47
+],
+"end": "C7E3D9,AAD6C4,ADD0C6",
+"fp": [
+"00606e00010000020000000000000100",
+"00406c00010040220000406000000100",
+"00606c00010000020000000000000100"
+],
+"tones": "C2E0D5,A2D1BE,A6CBC1",
+"luma": 0.782,
+"colour": "green",
+"mix": {
+"green": 0.056,
+"teal": 0.046
+},
+"first": "440407,18695,K__"
+},
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#FishBlueOrange": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5932562,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5929260
+],
+[
+"moov",
+5929296,
+3266
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 21.22,
+"step": 1.248,
+"move": 50.52,
+"dead": false,
+"far": 22.4,
+"ends": [
+218.5,
+226.1
+],
+"cambi": 0.0,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "F3EFEB,D1C8C1,F2ECE9",
+"fp": [
+"0000242626260626371b0f0e2c242424",
+"00000000083c1c1e1e1e160c0c000000",
+"0000081c1c0406060606060e16010504"
+],
+"tones": "F5F2F2,DDD2CA,F2EFED",
+"luma": 0.91,
+"colour": "white",
+"mix": {
+"orange": 0.028
+},
+"first": "89409,44,K__"
+},
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#FishBlueWhite": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5897757,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5894411
+],
+[
+"moov",
+5894447,
+3310
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 23.32,
+"step": 0.923,
+"move": 37.18,
+"dead": false,
+"far": 18.7,
+"ends": [
+29.0,
+23.1
+],
+"cambi": 2.67,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "19191C,1C1B20,0E0C0D",
+"fp": [
+"0000242c6868787878f8e85808000000",
+"00000028685078387870783810000000",
+"00000060606030307070703818100000"
+],
+"tones": "131215,2D2C32,121012",
+"luma": 0.107,
+"colour": "black",
+"mix": {},
+"first": "101663,44,K__"
+},
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#InkWhite": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5941861,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5939583
+],
+[
+"moov",
+5939619,
+2242
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 301,
+"gap": 14.85,
+"step": 0.632,
+"move": 29.64,
+"dead": false,
+"far": 13.2,
+"ends": [
+194.5,
+199.7
+],
+"cambi": 0.02,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "CFDEE1,C5D2D0,AEB6A9",
+"fp": [
+"79393d2f27270f7b5f5e9f9f9f9fcbe7",
+"79391d271b1b0f4fdbda9a3b9f8fcfe7",
+"7f3d1f070b1f1f4fdfdbfab3b3dbb9ef"
+],
+"tones": "CDDDE1,C2CFCE,A8B0A3",
+"luma": 0.776,
+"colour": "white",
+"mix": {},
+"first": "74912,44,K__"
+},
 "https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2014.1/Live/1661.Orbs_Blue_Light-375w-812h%403x~iphone.mov": {
 "seen": "2026-12-29",
 "status": 200,
