@@ -1,0 +1,11 @@
+name: posts about stock live wallpapers
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: mkdir -p out && python3 -u tools/catalog/posts.py out/posts.json
+      - run: tools/catalog/keep.sh "Posts about live wallpapers" out/posts.json
