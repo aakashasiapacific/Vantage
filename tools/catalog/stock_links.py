@@ -1,0 +1,36 @@
+"""Puts every stock live wallpaper found on other sites into one list to open: python3 stock_links.py LISTS OUT.json
+LISTS holds folders.json, more_folders.json, drive_folders.json and archive_makers.json."""
+import json, os, re, sys, urllib.parse
+lists, out = sys.argv[1:3]; rows, seen = [], set()
+def read(n, d): p = os.path.join(lists, n); return json.load(open(p)) if os.path.exists(p) else d
+# the phone a post is about, by the words in its title; the first that fits counts
+PHONE = [(r'RedMagic 12', 'nubia', 'RedMagic 12 Pro+'), (r'W27', 'Samsung', 'W27'), (r'Pixel 11 Pro Fold', 'Google', 'Pixel 11 Pro Fold'), (r'Pixel 10 Pro Fold', 'Google', 'Pixel 10 Pro Fold'), (r'Galaxy S26', 'Samsung', 'Galaxy S26'), (r'S25', 'Samsung', 'Galaxy S25 Ultra'), (r'X200 Ultra', 'vivo', 'X200 Ultra'), (r'Z Flip 4', 'Samsung', 'Galaxy Z Flip4'), (r'S24', 'Samsung', 'Galaxy S24'),
+         (r'11R Genshin', 'OnePlus', 'OnePlus 11R Genshin'), (r'S23', 'Samsung', 'Galaxy S23'), (r'Zenfone 9', 'ASUS', 'Zenfone 9'), (r'iPhone 13', 'Apple', 'iPhone 13'), (r'iPhone 12', 'Apple', 'iPhone 12'), (r'Nord CE 5G', 'OnePlus', 'OnePlus Nord CE'), (r'OnePlus 9', 'OnePlus', 'OnePlus 9'), (r'Galaxy S21', 'Samsung', 'Galaxy S21'), (r'MIUI 12', 'Xiaomi', 'MIUI 12'), (r'W21', 'Samsung', 'W21 5G'), (r'ZenFone 7', 'ASUS', 'Zenfone 7 Pro'),
+         (r'Note 20', 'Samsung', 'Galaxy Note20 Ultra'), (r'7T Pro McLaren', 'OnePlus', 'OnePlus 7T Pro McLaren'), (r'OnePlus 7T', 'OnePlus', 'OnePlus 7T'), (r'A80', 'Samsung', 'Galaxy A80'), (r'OnePlus 6T', 'OnePlus', 'OnePlus 6T')]
+def add(brand, phone, name, url, z, page, zp=None, pv=None):
+    key = url + ('#' + name if zp else '')
+    if key in seen: return
+    seen.add(key); d = re.search(r'drive\.usercontent.*[?&]id=([\w-]+)', url); rows.append({'key': key, 'brand': brand, 'phone': phone, 'name': name, 'url': url, 'z': z, 'page': page, **({'zip': zp} if zp else {}), **({'pv': f'https://drive.google.com/thumbnail?id={d[1]}&sz=w400'} if d and not zp else {'pv': pv} if pv else {})})
+for x in read('folders.json', {'files': []})['files']:
+    if re.search(r'apple\.com|giphy|\.gif|windows|macbook|wwdc|best live|apple 2024|event', x['url'] + ' ' + x['title'], re.I): continue
+    m = next((p for p in PHONE if re.search(p[0], x['title'], re.I)), None)
+    if not m: print('  no phone for', x['title'][:90], x['name']); continue
+    if re.search(r'-\d{8}\.mp4$', x['url']): continue      # a small copy made for the post itself
+    add(m[1], m[2], x['name'], x['url'], x['z'], x['post'], x.get('zip'))
+for f in ('more_folders.json', 'drive_folders.json'):
+    for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); add(b, x['phone'] if b == 'OnePlus' else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
+for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forge.txt')):
+    size, path = l.rstrip('\n').split(' | '); add('Samsung', 'Galaxy Z Fold7' if 'Fold 7' in path else 'Galaxy Z Fold6', path.rsplit('/', 1)[1], 'https://downloads.sourceforge.net/project/androidsage/' + urllib.parse.quote(path), int(float(size)*1e6), 'https://sourceforge.net/projects/androidsage/files/' + urllib.parse.quote(path.rsplit('/', 1)[0]) + '/')
+best = {}
+for x in read('archive_makers.json', []):
+    i = x['identifier']; at = lambda n: f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
+    if i in ('ios-wallpapers-up-to-ios-17', 'ios-wallpapers'):
+        for f in x['files']:
+            m = re.search(r'/(\d{4})\.([^/@]+?)(-argon)?-\d+w-\d+h', f['n']); v = f['w'] >= 1080 and re.search(r'\.(mov|mp4|m4v)$', f['n'])
+            if m and v and (m[1] not in best or f['w'] < best[m[1]][1]['w']): best[m[1]] = (i, f, m[2])
+    if i == 'samsung-galaxy-s23-wallpapers': [add('Samsung', 'Galaxy S23', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
+    if i == 'one-plus-6-t-mc-laren-edition-wallpaper-1': [add('OnePlus', 'OnePlus 6T McLaren', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
+    if i == 'genshin-impact-oneplus-wallpapers': [add('OnePlus', 'OnePlus 12R Genshin', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
+IOS = lambda n: 'iPhone XS' if n < 1300 else 'iPhone 11 Pro' if n < 1600 else 'iPhone 12 Pro' if 1710 < n < 1800 else 'iPhone 12' if n < 1900 else 'iPhone 13 Pro' if n < 1980 or n > 2040 else 'iPhone 13'
+for n, (i, f, t) in sorted(best.items()): add('Apple', IOS(int(n)), t.replace('_', ' '), f'https://archive.org/download/{i}/' + urllib.parse.quote(f['n']), f['z'], 'https://archive.org/details/' + i)
+json.dump(rows, open(out, 'w'), indent=0, ensure_ascii=False); import collections; print(len(rows), collections.Counter(r['brand'] for r in rows), round(sum(r['z'] or 0 for r in rows)/1e9, 1), 'GB')
