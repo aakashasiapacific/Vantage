@@ -42,9 +42,10 @@ final class Pics {
         File f = kept(i.id); if (f.exists()) { Bitmap b = BitmapFactory.decodeFile(f.getPath()); if (b != null) return b; f.delete(); }
         if (packed.contains(i.id)) { InputStream in = c.getAssets().open("p/" + i.id + ".webp"); try { return BitmapFactory.decodeStream(in); } finally { Net.shut(in); } }
         File v = Store.file(c, i.id); if (v != null && !i.preview.startsWith("https://")) { Bitmap b = frame(v); if (b != null) keep(f, b); return b; }
-        return i.preview.startsWith("https://") ? fetch(i, f) : null;
+        return i.pictured() ? fetch(i, f) : null;
     }
     private Bitmap fetch(Item i, File f) throws IOException {
+        if (i.framed()) { Bitmap b = far(i); if (b == null) throw new IOException("no frame"); keep(f, b); return b; }
         byte[] d = Net.get(i.preview, 12<<20); BitmapFactory.Options o = new BitmapFactory.Options(); o.inJustDecodeBounds = true; BitmapFactory.decodeByteArray(d, 0, d.length, o); int s = 1; while (o.outWidth/(s*2) >= W*(o.outWidth > o.outHeight ? 2 : 1)) s *= 2;
         o.inJustDecodeBounds = false; o.inSampleSize = s; Bitmap b = BitmapFactory.decodeByteArray(d, 0, d.length, o); if (b == null) throw new IOException("not a picture"); b = small(b, i.place); keep(f, b); return b;
     }
@@ -53,10 +54,14 @@ final class Pics {
         int w = b.getWidth(), h = b.getHeight(); float want = 9/19.5f; int cw = w, ch = h; if (w/(float)h > want) cw = Math.round(h*want); else if (w/(float)h < want*.9f) ch = Math.round(w/want); float s = Math.min(1, W/(float)cw); Matrix m = new Matrix(); m.setScale(s, s); Bitmap r = Bitmap.createBitmap(b, Math.round((w-cw)*place), (h-ch)/2, Math.max(1, cw), Math.max(1, ch), m, true); return r;
     }
     @SuppressWarnings("deprecation") private static void keep(File f, Bitmap b) { File t = new File(f.getPath() + Thread.currentThread().getId() + ".tmp"); FileOutputStream o = null; boolean ok = false; try { o = new FileOutputStream(t); ok = b.compress(Build.VERSION.SDK_INT >= 30 ? Bitmap.CompressFormat.WEBP_LOSSY : Bitmap.CompressFormat.WEBP, 82, o); } catch (IOException e) { /* kept only in memory */ } finally { Net.shut(o); } if (!ok || !t.renameTo(f)) t.delete(); }
+    /** One frame of a video at its source: its index and that frame are all that is downloaded. */
+    private static Bitmap far(Item i) throws IOException {
+        Cut.Range r = new Cut.Range(i.url, i.zipAt, i.zipLen, 1<<16); android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(r); Bitmap b = m.getFrameAtTime((long)(i.secs*5e5), android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); if (r.bad != null) throw r.bad; return b == null ? null : small(b, i.place); } catch (RuntimeException e) { throw r.bad != null ? r.bad : new IOException("no frame"); } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } r.close(); }
+    }
     private static Bitmap frame(File f) { android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(f.getPath()); Bitmap b = m.getFrameAtTime(500000, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); return b == null ? null : small(b, .5f); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } } }
 
     // ---- keeping every preview for browsing with no internet
-    List<Item> left(List<Item> all) { ArrayList<Item> l = new ArrayList<Item>(); for (Item i : all) if (i.preview.startsWith("https://") && !packed.contains(i.id) && !kept(i.id).exists()) l.add(i); return l; }
+    List<Item> left(List<Item> all) { ArrayList<Item> l = new ArrayList<Item>(); for (Item i : all) if (i.pictured() && !packed.contains(i.id) && !kept(i.id).exists()) l.add(i); return l; }
     void saveAll(final List<Item> l, final Runnable tick) {
         if (saving >= 0) return; saving = 0; saveOf = l.size(); final int[] next = {0};
         for (int n = 0; n < 3; n++) new Thread("vantage-save") { @Override public void run() { while (true) { Item i; synchronized (next) { if (saving < 0 || next[0] >= l.size()) break; i = l.get(next[0]++); } try { fetch(i, kept(i.id)); synchronized (jobs) { missing.remove(i.id); } } catch (IOException e) { /* tried again next time */ } synchronized (next) { if (saving >= 0) saving++; } ui.post(tick); } synchronized (next) { if (saving >= saveOf) saving = -1; } ui.post(tick); } }.start();

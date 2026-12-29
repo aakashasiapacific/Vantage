@@ -19,8 +19,10 @@ final class Cut {
     interface On { boolean at(float part, long bytes); }
     /** Reads any part of an online file, in blocks. */
     @TargetApi(23) static final class Range extends MediaDataSource {
-        private static final int B = 1<<19; private final String url; private long size = -1; volatile long bytes; volatile IOException bad; private final LinkedHashMap<Long, byte[]> map = new LinkedHashMap<Long, byte[]>(32, .75f, true) { @Override protected boolean removeEldestEntry(Map.Entry<Long, byte[]> e) { return size() > 28; } };
-        Range(String url) throws IOException { this.url = url; block(0); if (size <= 0) throw new IOException("the source can't send parts of a file"); }
+        private final int B; private final String url; private final long base; private long size = -1; volatile long bytes; volatile IOException bad; private final LinkedHashMap<Long, byte[]> map = new LinkedHashMap<Long, byte[]>(32, .75f, true) { @Override protected boolean removeEldestEntry(Map.Entry<Long, byte[]> e) { return size() > 28; } };
+        Range(String url) throws IOException { this(url, 0, 0, 1<<19); }
+        /** Only the bytes from base on, len of them, as when a video sits inside a zip. */
+        Range(String url, long base, long len, int block) throws IOException { this.url = url; this.base = base; B = block; if (len > 0) size = len; block(0); if (size <= 0) throw new IOException("the source can't send parts of a file"); }
         @Override public long getSize() { return size; }
         @Override public int readAt(long at, byte[] b, int off, int len) throws IOException {
             if (at >= size) return -1; if (len == 0) return 0; int got = 0; while (len > 0 && at < size) { byte[] x = block(at/B); int o = (int)(at % B), n = Math.min(len, x.length - o); if (n <= 0) break; System.arraycopy(x, o, b, off, n); at += n; off += n; len -= n; got += n; } return got == 0 ? -1 : got;
@@ -28,7 +30,7 @@ final class Cut {
         private byte[] block(long n) throws IOException {
             byte[] x = map.get(n); if (x != null) return x; IOException last = null;
             for (int k = 0; k < 4; k++) {
-                HttpURLConnection h = null; try { h = Net.open(url, n*B, n*B + B - 1); if (h.getResponseCode() != 206) throw new IOException("HTTP " + h.getResponseCode()); if (size < 0) size = Loads.total(h.getHeaderField("Content-Range")); int want = (int)Math.min(B, size - n*B), at = 0, r; x = new byte[want]; InputStream in = h.getInputStream(); while (at < want && (r = in.read(x, at, want-at)) > 0) at += r; in.close(); if (at < want) throw new IOException("cut short"); bytes += want; map.put(n, x); return x; }
+                HttpURLConnection h = null; try { h = Net.open(url, base + n*B, base + n*B + B - 1); if (h.getResponseCode() != 206) throw new IOException("HTTP " + h.getResponseCode()); if (size < 0) size = Loads.total(h.getHeaderField("Content-Range")); int want = (int)Math.min(B, size - n*B), at = 0, r; x = new byte[want]; InputStream in = h.getInputStream(); while (at < want && (r = in.read(x, at, want-at)) > 0) at += r; in.close(); if (at < want) throw new IOException("cut short"); bytes += want; map.put(n, x); return x; }
                 catch (IOException e) { last = e; if (h != null) h.disconnect(); try { Thread.sleep(800L << k); } catch (InterruptedException i) { break; } }
             }
             bad = last; throw last;

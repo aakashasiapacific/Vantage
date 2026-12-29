@@ -15,6 +15,10 @@ final class Item {
         i.w = o.optInt("w"); i.h = o.optInt("h"); i.secs = (float)o.optDouble("s", 0); i.fps = (float)o.optDouble("f", 30); i.loop = o.optInt("l", FADE); i.from = (float)o.optDouble("a", 0); i.place = (float)o.optDouble("o", .5); i.most = (float)o.optDouble("n", 0); tones(i, o.optString("c")); return i;
     }
     static void tones(Item i, String c) { if (c.length() < 20) return; try { for (int n = 0; n < 3; n++) i.tones[n] = 0xFF000000 | Integer.parseInt(c.substring(n*7, n*7+6), 16); } catch (NumberFormatException e) { /* keeps the neutral card */ } }
+    /** Is there a picture to fetch, either as one or as a frame of the video itself? */
+    boolean pictured() { return preview.startsWith("https://") || framed(); }
+    /** No picture is offered at the source, so one frame of the video is read there instead. */
+    boolean framed() { return "frame".equals(preview); }
     boolean own() { return id.startsWith("own-"); }
     boolean site() { return id.startsWith("page-"); }
     /** A stream in pieces, not one file. */
