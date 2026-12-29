@@ -79,7 +79,7 @@ def more_stock():
     """stock_names.json holds what a person saw in them: names, what each set shows, release dates and the ones to leave out."""
     E = json.load(open(os.path.join(HERE, 'stock_names.json'))); seen = {}; small = read('archive_thumbs.json', {}); pics = read('checked-pics.json', {}); made = []
     for p in sorted(glob.glob(os.path.join(lists, 'checked-stock*.json'))): seen.update(json.load(open(p)))
-    def order(x): u = x['url']; return ('archive.org' not in u, 'zip' in x, 'sourceforge' in u, 'drive.' not in u, 'lh3.' in u, -min(seen[x['key']].get('w') or 0, seen[x['key']].get('h') or 0) if x['key'] in seen else 0)
+    def order(x): u = x['url']; return ('archive.org' in u and 'zip' in x, 'archive.org' not in u, 'zip' in x, 'sourceforge' in u, 'drive.' not in u, 'lh3.' in u, -min(seen[x['key']].get('w') or 0, seen[x['key']].get('h') or 0) if x['key'] in seen else 0)
     rows = read('stock_links.json', []); short = lambda x: 'video/' + x['name'] if 'zip' in x else x['key'].split('id=')[-1].split('&')[0] if 'drive.' in x['key'] else urllib.parse.unquote(x['key'].split('/download/')[-1])
     for x in sorted(rows, key=order):
         r = seen.get(x['key']); why = bad(r) or (E['out'].get(short(x)))
