@@ -76,16 +76,25 @@ def commons():
     rows, lost = {}, []
     for w in words:
         for q in (f'filetype:video filew:>2700 {w}', f'filetype:video filew:>1070 fileh:>1900 {w}'):
-            for n in range(6):
-                s, h, b, u = fetch(A + urllib.parse.quote(q)); d = json.loads(b) if s == 200 else {}
-                if s == 200 and 'error' not in d: break
-                miss = str(s) + str((d.get('error') or {}).get('code')); time.sleep(8*(n+1))
-            else: lost.append(w); print('  commons gave up on', q, miss); continue
+            s, h, b, u = fetch(A + urllib.parse.quote(q), tries=2); d = json.loads(b) if s == 200 else {}
+            if s != 200 or 'error' in d: lost.append(q); print('  commons', s, (d.get('error') or {}).get('code'), h.get('retry-after'), q, flush=True); time.sleep(20); continue
             for x in ((d.get('query') or {}).get('pages') or {}).values():
                 v = (x.get('videoinfo') or [{}])[0]; m = v.get('extmetadata') or {}; g = lambda k: re.sub('<[^>]+>', '', html.unescape((m.get(k) or {}).get('value') or '')).strip()
                 if x['title'] in rows or not v.get('url'): continue
                 rows[x['title']] = {'title': x['title'][5:], 'url': v['url'], 'w': v.get('width'), 'h': v.get('height'), 's': v.get('duration'), 'z': v.get('size'), 'mime': v.get('mime'), 'lic': g('LicenseShortName'), 'by': g('Artist')[:120], 'credit': g('Credit')[:200], 'desc': g('ImageDescription')[:300], 'cats': g('Categories')[:600], 'date': g('DateTimeOriginal')[:20], 'pv': v.get('thumburl'), 'page': v.get('descriptionurl'), 'q': w, 'd': [[k.get('src'), k.get('width'), k.get('height'), k.get('bandwidth'), k.get('type')] for k in v.get('derivatives') or [] if (k.get('height') or 0) >= 1080]}
-    save('commons', list(rows.values()))
+        save('commons', list(rows.values()))
+
+def archive():
+    """Internet Archive: collections of phones' own live wallpapers, each file with a direct address."""
+    rows = {}
+    for q in ('"live wallpaper"', '"live wallpapers"', '"video wallpaper"', '"stock wallpapers"', '"samsung wallpapers"', '"iphone live wallpaper"', '"pixel live wallpaper"', '"dynamic wallpaper"', '"oneplus wallpapers"', '"xiaomi wallpapers"'):
+        d = js('https://archive.org/advancedsearch.php?q=' + urllib.parse.quote(f'title:({q})') + '&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=licenseurl&fl[]=item_size&rows=200&output=json') or {}
+        for x in (d.get('response') or {}).get('docs', []): rows.setdefault(x['identifier'], dict(x, q=q))
+    print(len(rows), 'items', flush=True); out = []
+    for i, x in rows.items():
+        d = js('https://archive.org/metadata/' + i) or {}; v = [{'n': f['name'], 'z': int(f.get('size') or 0), 'w': int(f.get('width') or 0), 'h': int(f.get('height') or 0), 's': f.get('length')} for f in d.get('files', []) if re.search(r'\.(mp4|mov|webm|mkv)$', f['name'], re.I) and f.get('source') == 'original']
+        if v: out.append(dict(x, files=v)); print(i, '|', x.get('title'), '|', x.get('creator'), '|', x.get('licenseurl'), '|', len(v), 'videos', max((min(f['w'], f['h']), max(f['w'], f['h'])) for f in v), flush=True)
+    save('archive', out)
 
 def nasa():
     rows = {}
@@ -95,7 +104,7 @@ def nasa():
             i = x['data'][0]; rows.setdefault(i['nasa_id'], {'id': i['nasa_id'], 'title': i.get('title'), 'date': i.get('date_created', '')[:10], 'center': i.get('center'), 'desc': (i.get('description') or '')[:300], 'files': x['href'], 'pv': next((l['href'] for l in x.get('links') or [] if l['href'].endswith('.jpg')), None), 'q': q})
     save('nasa', list(rows.values()))
 
-JOBS = {'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
+JOBS = {'archive': archive, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
 with cf.ThreadPoolExecutor(8) as ex:
     fs = {ex.submit(JOBS[k]): k for k in (sys.argv[1:] or JOBS)}
     for f in cf.as_completed(fs):
