@@ -1,0 +1,5748 @@
+{
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2014.1/Live/1692.Orbs_White_Dark-375w-812h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5525722,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5523831
+],
+[
+"moov",
+5523859,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.36,
+"step": 0.48,
+"move": 21.86,
+"dead": false,
+"far": 13.0,
+"ends": [
+52.5,
+45.7
+],
+"cambi": 1.18,
+"stuck": [
+19,
+20,
+12,
+26
+],
+"end": "4D463B,2F1B0F,3D270D",
+"fp": [
+"cc0ff80fa335684c5c7c3d830fe07f3c",
+"ec0ffc1f0335684c4c7c3de30fe07f3c",
+"f0fefc0f333d6ccece6c3d030fe13ef0"
+],
+"tones": "4B463D,39200E,3D270C",
+"luma": 0.198,
+"colour": "orange",
+"mix": {
+"orange": 0.097,
+"gold": 0.026
+},
+"first": "140345,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2015.4/Live/2032.Twist_Green_Dark-375w-812h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10011588,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+10008533
+],
+[
+"moov",
+10008561,
+3027
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 36.32,
+"step": 3.702,
+"move": 127.19,
+"dead": false,
+"far": 105.1,
+"ends": [
+40.4,
+35.4
+],
+"cambi": 2.79,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "071E0C,2E5554,071F0C",
+"fp": [
+"c3f3f9fefede4ece8c8d8482c0403078",
+"e2f0f0f0f0f0f03173f0f0f0f0f06038",
+"010000000103060fcf8f3f7f7fffff7f"
+],
+"tones": "9C98D3,3D7D77,59C454",
+"luma": 0.546,
+"colour": "green",
+"mix": {
+"green": 0.211,
+"teal": 0.036,
+"blue": 0.073,
+"purple": 0.053
+},
+"first": "320743,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2015/Live/1981.Twist_Pink_Light-375w-812h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10222142,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+10219083
+],
+[
+"moov",
+10219111,
+3031
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 57.58,
+"step": 2.022,
+"move": 75.69,
+"dead": false,
+"far": 49.7,
+"ends": [
+192.7,
+142.5
+],
+"cambi": 0.74,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "F798AF,80385C,AE659A",
+"fp": [
+"710f070381c12133137a7c7e7f3f3f0f",
+"f0f0f0f0f0300000f7f1f0f0f0f07070",
+"fefffffffefcf8f33060c08000000000"
+],
+"tones": "ECA7A8,B95F83,CD88C6",
+"luma": 0.626,
+"colour": "pink",
+"mix": {
+"red": 0.103,
+"orange": 0.021,
+"purple": 0.032,
+"pink": 0.162
+},
+"first": "344616,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2015/Live/1992.Twist_Blue_Dark-375w-812h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 9977426,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+9974359
+],
+[
+"moov",
+9974387,
+3039
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 41.99,
+"step": 3.289,
+"move": 100.6,
+"dead": false,
+"far": 77.1,
+"ends": [
+54.5,
+58.0
+],
+"cambi": 3.46,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "081D6C,375572,102247",
+"fp": [
+"8ff3f9fcbedecece8c8c8482c060300e",
+"f0f0f0f0f0f0f03177f0f0f0f0f07030",
+"0301000001070e0dcf8f1f3f7f7f7f1f"
+],
+"tones": "50B597,32556A,7F5472",
+"luma": 0.427,
+"colour": "teal",
+"mix": {
+"green": 0.061,
+"teal": 0.096,
+"blue": 0.078,
+"purple": 0.011,
+"pink": 0.065
+},
+"first": "292362,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2015/Live/2012.Twist_White_Dark-375w-812h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10381757,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+10378698
+],
+[
+"moov",
+10378726,
+3031
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 65.63,
+"step": 3.086,
+"move": 115.72,
+"dead": false,
+"far": 120.4,
+"ends": [
+49.7,
+102.3
+],
+"cambi": 2.37,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "2F4275,6A7B9E,356C8A",
+"fp": [
+"0fe3f9fcbedecece8c8c84820060300f",
+"e0f0f0f0f0f0f073f7f3f1f0f0f07038",
+"010000000103070f0f9f3f7fffffffff"
+],
+"tones": "9FA1BF,54819E,81CFB7",
+"luma": 0.608,
+"colour": "teal",
+"mix": {
+"green": 0.046,
+"teal": 0.084,
+"blue": 0.081
+},
+"first": "319436,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.8_/iOS%2012/Live/1120.BubbleA-argon-375w-812h%403x~iphone.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5522767,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+3819
+],
+[
+"mdat",
+3847,
+5518920
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.9,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 234,
+"gap": 15.03,
+"step": 1.28,
+"move": 66.06,
+"dead": false,
+"far": 14.6,
+"ends": [
+46.5,
+44.1
+],
+"cambi": 0.04,
+"stuck": [
+280,
+0,
+5,
+3434
+],
+"end": "1A2116,363728,393C2D",
+"fp": [
+"0000c0f038dc9cbcee6eeadededcdcd8",
+"0000c0f0589cccecaeeeeeeeececd8d8",
+"0000c0d0d8cce4d4d6e666e6e4ecf8f0"
+],
+"tones": "192116,36382A,363D30",
+"luma": 0.186,
+"colour": "green",
+"mix": {
+"gold": 0.011,
+"green": 0.046
+},
+"first": "77330,3863,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.8_/iOS%2012/Live/1130.BubbleC-argon-375w-812h%403x~iphone.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5420750,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+3819
+],
+[
+"mdat",
+3847,
+5416903
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 3.9,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 234,
+"gap": 21.85,
+"step": 1.849,
+"move": 100.69,
+"dead": false,
+"far": 21.1,
+"ends": [
+73.4,
+75.8
+],
+"cambi": 0.05,
+"stuck": [
+278,
+0,
+5,
+3492
+],
+"end": "3C322C,71594C,684549",
+"fp": [
+"00004050d0d4e4f2fafaf8fafaf0f0d0",
+"000080e0d0f4fcf8fafafaf8d8f8f8f0",
+"000080e0e8f8fcf4feeae8fcf8f8f8f0"
+],
+"tones": "382F2A,6E544F,61444C",
+"luma": 0.287,
+"colour": "orange",
+"mix": {
+"red": 0.015,
+"orange": 0.06,
+"gold": 0.05,
+"blue": 0.037,
+"purple": 0.013,
+"pink": 0.025
+},
+"first": "85314,3863,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/6.1_%20%403x/iOS%2014.1/Live/1722.Resonance_Gold_Dark-390w-844h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6020513,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+6018104
+],
+[
+"moov",
+6018132,
+2381
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 181,
+"gap": 17.14,
+"step": 0.615,
+"move": 24.4,
+"dead": false,
+"far": 16.1,
+"ends": [
+14.7,
+9.8
+],
+"cambi": 4.84,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "060402,1A120D,070403",
+"fp": [
+"8e3371d07070d4b280c4d4f071693107",
+"0703717070703000007070705133070f",
+"02002070f070cc96b2f070f0f0301002"
+],
+"tones": "0B0704,040302,0B0704",
+"luma": 0.027,
+"colour": "black",
+"mix": {},
+"first": "89594,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/6.1_%20%403x/iOS%2015/Live/1941.Light_Beams_Blue_Light-390w-844h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 11294269,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+11291194
+],
+[
+"moov",
+11291222,
+3047
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 22.8,
+"step": 0.691,
+"move": 23.34,
+"dead": false,
+"far": 23.6,
+"ends": [
+60.5,
+52.3
+],
+"cambi": 4.7,
+"stuck": [
+80,
+27,
+57,
+438
+],
+"end": "060C38,224E94,0E2156",
+"fp": [
+"0000000080c0e0e0e0f0f0f0f0f0cc8c",
+"00000000808088f0f0f0f0f0f0e0cc04",
+"0c088ecce8f0f0f0f0f0f0f0f0cc8c0c"
+],
+"tones": "0C1D62,12296E,0D1F58",
+"luma": 0.141,
+"colour": "blue",
+"mix": {
+"blue": 0.327
+},
+"first": "327058,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/6.1_%20%403x/iOS%2015/Live/1952.Light_Beams_Silver_Dark-390w-844h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 11134068,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+11131009
+],
+[
+"moov",
+11131037,
+3031
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 20.18,
+"step": 0.361,
+"move": 14.4,
+"dead": false,
+"far": 20.0,
+"ends": [
+42.1,
+31.7
+],
+"cambi": 5.03,
+"stuck": [
+80,
+27,
+42,
+598
+],
+"end": "00101D,0A464F,02202B",
+"fp": [
+"feffffefe7e7e7e7e3e0e0c0e0c08000",
+"3f0f0fcde0e1e1e1e0e0e0e080c08000",
+"008080c8e0e0e0e0e0e0e0e0e0e84800"
+],
+"tones": "00151F,09474C,052B35",
+"luma": 0.135,
+"colour": "teal",
+"mix": {
+"green": 0.02,
+"teal": 0.098,
+"blue": 0.064
+},
+"first": "274154,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/6.1_%20%403x/iOS%2015/Live/1961.Light_Beams_Dark_Gray_Light-390w-844h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3962189,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+3959206
+],
+[
+"moov",
+3959234,
+2955
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 27.24,
+"step": 0.426,
+"move": 16.43,
+"dead": false,
+"far": 24.6,
+"ends": [
+48.7,
+40.0
+],
+"cambi": 5.61,
+"stuck": [
+80,
+27,
+61,
+346
+],
+"end": "1C0122,610F4F,33052E",
+"fp": [
+"5f7fbffefcf8788000d8f0f0f0f0e808",
+"3fdf5f3f3e0e0c38303070f0f0f8c840",
+"e1e8c8cce8f8f8f8f8f8f8f8f8e8cce0"
+],
+"tones": "30053C,43083D,310532",
+"luma": 0.105,
+"colour": "purple",
+"mix": {
+"red": 0.018,
+"purple": 0.146,
+"pink": 0.067
+},
+"first": "114034,36,K__"
+},
+"https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/6.1_%20%403x/iOS%2015/Live/1971.Light_Beams_Gold_Light-390w-844h%403x~iphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 11045690,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+11042619
+],
+[
+"moov",
+11042647,
+3043
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 34.68,
+"step": 0.729,
+"move": 29.04,
+"dead": false,
+"far": 35.7,
+"ends": [
+67.4,
+48.2
+],
+"cambi": 2.74,
+"stuck": [
+80,
+27,
+68,
+188
+],
+"end": "2E1200,906301,4F2B00",
+"fp": [
+"ffbf1f0f0e8cc4e0e4c6e0f0f0f0f0e8",
+"0f0f0f0f0f076ee8f0f0f0f0f0f0e8cc",
+"0d8ecccce8f0f0f0f0f0f0f0e0cccc8c"
+],
+"tones": "673405,6E3B01,663F01",
+"luma": 0.26,
+"colour": "orange",
+"mix": {
+"red": 0.019,
+"orange": 0.263,
+"gold": 0.119
+},
+"first": "310860,36,K__"
+},
+"https://archive.org/download/samsung-galaxy-s23-wallpapers/Default_Video_Wallpaper_ZE.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 21945849,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7761
+],
+[
+"uuid",
+7785,
+5989
+],
+[
+"free",
+13774,
+4201
+],
+[
+"mdat",
+17975,
+21927874
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 9.55,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 573,
+"gap": 0.3,
+"step": 0.472,
+"move": 11.13,
+"dead": false,
+"far": 23.1,
+"ends": [
+52.0,
+51.9
+],
+"cambi": 1.58,
+"stuck": [
+1,
+0,
+86,
+1
+],
+"end": "38230A,89622F,291B0B",
+"fp": [
+"8080c0e0f8c4e0e0e0e0c0c080000000",
+"80c0f0f8f8fcfcfcfcf8f0f0e0c08000",
+"8080c0e0f8c4e0e0e0e0c0c080000000"
+],
+"tones": "42280E,AC8A54,3B2D15",
+"luma": 0.307,
+"colour": "orange",
+"mix": {
+"orange": 0.182,
+"gold": 0.048
+},
+"first": "92806,17991,K__"
+},
+"https://archive.org/download/samsung-galaxy-s23-wallpapers/Default_Video_Wallpaper_ZG.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 19535997,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7761
+],
+[
+"uuid",
+7785,
+5989
+],
+[
+"free",
+13774,
+4201
+],
+[
+"mdat",
+17975,
+19518022
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 9.55,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 573,
+"gap": 0.34,
+"step": 0.497,
+"move": 11.81,
+"dead": false,
+"far": 25.1,
+"ends": [
+45.2,
+45.1
+],
+"cambi": 1.74,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "1B1B07,706135,201E10",
+"fp": [
+"0080c0e0f8c4e0e0e0e0c0c080000000",
+"80c0f0ecf4fcfcfcf8f8f0e0e0c08000",
+"0080c0e0f8c4e0e0e0e0c0c080000000"
+],
+"tones": "27240C,988C61,343521",
+"luma": 0.295,
+"colour": "gold",
+"mix": {
+"gold": 0.102,
+"green": 0.012
+},
+"first": "83000,17991,K__"
+},
+"https://downloads.sourceforge.net/project/androidsage/Wallpapers/Galaxy%20Z%20Fold%206%20and%20Flip%206%20Video%20Wallpapers/video_004%20%281%29.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 105214241,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3016
+],
+[
+"uuid",
+3040,
+5947
+],
+[
+"free",
+8987,
+4252
+],
+[
+"mdat",
+13239,
+105201002
+]
+],
+"w": 2160,
+"h": 2160,
+"s": 3.58,
+"fps": 120.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 430,
+"gap": 8.79,
+"step": 0.32,
+"move": 20.07,
+"dead": false,
+"far": 8.2,
+"ends": [
+41.6,
+37.4
+],
+"cambi": 1.64,
+"stuck": [
+80,
+77,
+5,
+715
+],
+"end": "292929,272727,1E1E1E",
+"fp": [
+"10306060c0c08282868080c0c0c06030",
+"306064c4c08082828480808080c04060",
+"306060c0c0808080c080808080c04000"
+],
+"tones": "2E2E2E,2B2B2C,232323",
+"luma": 0.164,
+"colour": "black",
+"mix": {},
+"first": "317522,13255,K__"
+},
+"https://downloads.sourceforge.net/project/androidsage/Wallpapers/Samsung%20Galaxy%20Z%20Fold%207%20and%20Flip%207%20Video%20Wallpapers/sub_video_002%20%281%29.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 63032596,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+5960
+],
+[
+"uuid",
+5984,
+5893
+],
+[
+"free",
+11877,
+4297
+],
+[
+"mdat",
+16174,
+63016422
+]
+],
+"w": 948,
+"h": 1048,
+"s": 7.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 421,
+"gap": 0.18,
+"step": 1.02,
+"move": 19.43,
+"dead": false,
+"far": 38.4,
+"ends": [
+27.3,
+27.3
+],
+"cambi": 0.0,
+"stuck": [
+360,
+0,
+26,
+669
+],
+"end": "343034,0E0D0F,100E12",
+"fp": [
+"0707060e0e0e7c7dbf5fdfdffffffeff",
+"f0f0f070607dfdfdf9f9fbfbfbffffff",
+"0707060e0e0e7c7dbfdfbfdffffffeff"
+],
+"tones": "5B5457,363235,322F35",
+"luma": 0.246,
+"colour": "grey",
+"mix": {},
+"first": "357665,16190,K__"
+},
+"https://downloads.sourceforge.net/project/androidsage/Wallpapers/Samsung%20Galaxy%20Z%20Fold%207%20and%20Flip%207%20Video%20Wallpapers/sub_video_003%20%281%29.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 56430244,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+5960
+],
+[
+"uuid",
+5984,
+5893
+],
+[
+"free",
+11877,
+4297
+],
+[
+"mdat",
+16174,
+56414070
+]
+],
+"w": 948,
+"h": 1048,
+"s": 7.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 421,
+"gap": 0.17,
+"step": 1.807,
+"move": 28.71,
+"dead": false,
+"far": 84.2,
+"ends": [
+76.4,
+76.4
+],
+"cambi": 0.0,
+"stuck": [
+25,
+0,
+26,
+50
+],
+"end": "A7543D,7C2120,791F1F",
+"fp": [
+"0707060e0e1e1c1d1d1f1f0f1f1f0f1f",
+"fcf8f8f0f0fdfdfdf9fbfbfbf3f7f7ff",
+"0707060e0e1e1c1d1d1f1f0f1f1f0f1f"
+],
+"tones": "FBB687,E07762,DF715B",
+"luma": 0.64,
+"colour": "red",
+"mix": {
+"red": 0.266,
+"orange": 0.225
+},
+"first": "325726,16190,K__"
+},
+"https://drive.usercontent.google.com/download?id=1--S8wdzUy75A7mRFGCxMow50gAnmObb6&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10253885,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+10250826
+],
+[
+"moov",
+10250854,
+3031
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 41.03,
+"step": 2.966,
+"move": 96.03,
+"dead": false,
+"far": 79.2,
+"ends": [
+52.7,
+22.5
+],
+"cambi": 3.84,
+"stuck": [
+1,
+28,
+46,
+1
+],
+"end": "12011A,320E3A,050317",
+"fp": [
+"c7f3f9fcfedecece8c8d84020060300c",
+"e0f0f0f0f0f0f07177f0f0f0f0f07030",
+"0300000001030e08c7872b6dc9492204"
+],
+"tones": "B66590,5C2762,663E9E",
+"luma": 0.363,
+"colour": "pink",
+"mix": {
+"blue": 0.039,
+"purple": 0.154,
+"pink": 0.167
+},
+"first": "268514,36,K__",
+"pv": 200,
+"vz": 20804,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=10-mYEoGEcuUgOemerb903HzQwY9Z6gym&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1722712,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2301
+],
+[
+"uuid",
+2325,
+10169
+],
+[
+"free",
+12494,
+21
+],
+[
+"mdat",
+12515,
+1710197
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 2.67,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 160,
+"gap": 34.54,
+"step": 2.151,
+"move": 42.09,
+"dead": false,
+"far": 34.5,
+"ends": [
+175.1,
+193.1
+],
+"cambi": 1.15,
+"stuck": [
+18,
+13,
+34,
+29
+],
+"end": "B1AFE7,81B4FA,A0B6FA",
+"fp": [
+"0e0e060606060707070e0e0c8cd45341",
+"c0e0703038783c1f9e8f873371600010",
+"80e0707038783c1f9e8f87b371702000"
+],
+"tones": "AEADE7,81B3FA,9EB5FA",
+"luma": 0.701,
+"colour": "blue",
+"mix": {
+"blue": 0.333
+},
+"first": "32093,12531,K__",
+"pv": 200,
+"vz": 23021,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=10dYQC79QiEaC0lZg2QY-BMmyxSKGFsEr&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5460726,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5458859
+],
+[
+"moov",
+5458887,
+1839
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 21.57,
+"step": 0.565,
+"move": 23.15,
+"dead": false,
+"far": 18.0,
+"ends": [
+91.4,
+79.6
+],
+"cambi": 1.98,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "71728A,2E3352,2A2F50",
+"fp": [
+"080fc60761387c7c7c7c3c0103c13f3c",
+"880f87032139785c5c7c386103e13f3c",
+"e0fe0f0321387c5e5e7c382101e33eb0"
+],
+"tones": "777892,2E3351,292E4E",
+"luma": 0.294,
+"colour": "blue",
+"mix": {
+"blue": 0.122
+},
+"first": "174859,36,K__",
+"pv": 200,
+"vz": 26615,
+"pvs": [
+400,
+864
+]
+},
+"https://drive.usercontent.google.com/download?id=111eLisucVLQ0Fz8YQ6kUPccjK7RWGLKL&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1807939,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3088
+],
+[
+"free",
+3112,
+8
+],
+[
+"mdat",
+3120,
+1804819
+]
+],
+"w": 888,
+"h": 1920,
+"s": 3.9,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=11bbxet_MERmTQltLL12bqw6D47othc9D&export=download&confirm=t#assets/cid134/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 1666017,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+1661703
+],
+[
+"moov",
+1661739,
+4278
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 1.97,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 118,
+"gap": 26.44,
+"step": 1.047,
+"move": 34.33,
+"dead": false,
+"far": 22.8,
+"ends": [
+161.0,
+160.9
+],
+"cambi": 0.0,
+"stuck": [
+1308,
+72,
+13,
+26969
+],
+"end": "DFC458,DBAF3D,E3C63A",
+"fp": [
+"0301010101000010140701020a010103",
+"00030f2e7e41b9ffe7cf1f1f1f0f3438",
+"fce3cf2e7e850f7f7f7f3f1f0f070400"
+],
+"tones": "E3CA5A,DEB037,E3B927",
+"luma": 0.725,
+"colour": "gold",
+"mix": {
+"orange": 0.057,
+"gold": 0.587
+},
+"first": "272614,44,K__"
+},
+"https://drive.usercontent.google.com/download?id=1209gIF8xG6zO-IkgV7HQBbnvmmQVXJGG&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6880256,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3930
+],
+[
+"uuid",
+3954,
+21662
+],
+[
+"free",
+25616,
+35864
+],
+[
+"mdat",
+61480,
+6818776
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 1.79,
+"step": 5.16,
+"move": 71.68,
+"dead": false,
+"far": 38.4,
+"ends": [
+166.1,
+166.2
+],
+"cambi": 1.03,
+"stuck": [
+1,
+74,
+91,
+1
+],
+"end": "D5A47D,E8B5AF,B75D7E",
+"fp": [
+"1979ac8e3cba3b715d3d3c1e0e010301",
+"60c28387474458f0a46c7e3c1c18e0c8",
+"1979ac8e3eba3b715d3c3c1e0e010301"
+],
+"tones": "E5AE84,E6C2B9,BF849B",
+"luma": 0.71,
+"colour": "orange",
+"mix": {
+"red": 0.08,
+"orange": 0.12,
+"purple": 0.023,
+"pink": 0.02
+},
+"first": "217624,61496,K__",
+"pv": 200,
+"vz": 40099,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=13KIagvkgBS_rDCx6JlpPLTBCEwjpMYVZ&export=download&confirm=t#Live Wallpapers/live_wallpapers_GT (3).mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 20150943,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+8095
+],
+[
+"uuid",
+8119,
+5687
+],
+[
+"mdat",
+13806,
+20137137
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 10.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 601,
+"gap": 62.55,
+"step": 0.638,
+"move": 15.02,
+"dead": false,
+"far": 63.5,
+"ends": [
+0.0,
+62.6
+],
+"cambi": 0.22,
+"stuck": [
+103,
+42,
+49,
+1815
+],
+"end": "403328,796C55,221D1A",
+"fp": [
+"00000000000000000000000000000000",
+"000838f0faf4e8e0e0e0d8f02c383000",
+"000838f0faf4e8e0e0e0d8f02c383000"
+],
+"tones": "403328,796C54,221D1A",
+"luma": 0.254,
+"colour": "orange",
+"mix": {
+"orange": 0.049,
+"gold": 0.02
+},
+"first": "941,13822,K__"
+},
+"https://drive.usercontent.google.com/download?id=13KIagvkgBS_rDCx6JlpPLTBCEwjpMYVZ&export=download&confirm=t#Live Wallpapers/live_wallpapers_GT (4).mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 19963802,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+8095
+],
+[
+"uuid",
+8119,
+5687
+],
+[
+"mdat",
+13806,
+19949996
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 10.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 601,
+"gap": 61.38,
+"step": 0.653,
+"move": 15.23,
+"dead": false,
+"far": 62.4,
+"ends": [
+0.0,
+61.4
+],
+"cambi": 0.22,
+"stuck": [
+98,
+32,
+47,
+1775
+],
+"end": "2F3139,686568,1B1C20",
+"fp": [
+"00000000000000000000000000000000",
+"000838f0faf4e0e0f0e0d07024383000",
+"000838f0faf4e0e0f0e0d07024383000"
+],
+"tones": "2F3139,686568,1B1C1F",
+"luma": 0.237,
+"colour": "blue",
+"mix": {
+"orange": 0.025,
+"blue": 0.04
+},
+"first": "942,13822,K__"
+},
+"https://drive.usercontent.google.com/download?id=14R-eQs5IkZVCxmQntwZqx-5En_F4SkgW&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 35958376,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+35953394
+],
+[
+"moov",
+35953430,
+4946
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 4.33,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 260,
+"gap": 0.25,
+"step": 0.544,
+"move": 23.08,
+"dead": false,
+"far": 13.3,
+"ends": [
+116.1,
+116.1
+],
+"cambi": 0.86,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "7C8EAC,324155,778398",
+"fp": [
+"e0f0f0f07133078e8e173371f0f0f0f0",
+"e8f0f0f071338ecc8e173371f0f0f0f0",
+"e0f0f0f071330f8e8e173371f0f0f0f0"
+],
+"tones": "7688A7,2D3B4F,727F94",
+"luma": 0.416,
+"colour": "blue",
+"mix": {
+"blue": 0.11
+},
+"first": "206934,48,K__",
+"pv": 200,
+"vz": 28721,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=14RyVjE9-eTGygJDGiuMXjtVRkXsZLENM&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 24719713,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+24714714
+],
+[
+"moov",
+24714750,
+4963
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 4.33,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 260,
+"gap": 0.18,
+"step": 0.262,
+"move": 10.71,
+"dead": false,
+"far": 6.3,
+"ends": [
+169.6,
+169.6
+],
+"cambi": 0.14,
+"stuck": [
+111,
+49,
+39,
+520
+],
+"end": "D5B894,C69F6D,CEAC85",
+"fp": [
+"fcfcfc7dfdf8f8f0f870a04040c0c0c0",
+"fcfcfc7cfdf8f8f8f870a040c0c0c0c0",
+"fcfcfc7dfdf8f8f0f870a04040c0c0c0"
+],
+"tones": "DBBF9B,CAA46E,CFAE86",
+"luma": 0.713,
+"colour": "orange",
+"mix": {
+"orange": 0.249,
+"gold": 0.013
+},
+"first": "29723,48,K__",
+"pv": 200,
+"vz": 19921,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=15eIPyR6EHvtwRsabPqji0pPphOTHqmhY&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 946565,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3260
+],
+[
+"free",
+3284,
+8
+],
+[
+"mdat",
+3292,
+943273
+]
+],
+"w": 878,
+"h": 1920,
+"s": 4.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=15lC77BGlZ_lBQgY8Uv0MGOT_TifnsmNa&export=download&confirm=t#galaxy-note-20-livewallpaper-0.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 25056893,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+11864
+],
+[
+"uuid",
+11888,
+21903
+],
+[
+"mdat",
+33791,
+25023102
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 20.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 1200,
+"gap": 0.39,
+"step": 0.53,
+"move": 17.84,
+"dead": false,
+"far": 18.7,
+"ends": [
+77.1,
+77.3
+],
+"cambi": 1.96,
+"stuck": [
+11,
+35,
+77,
+17
+],
+"end": "23121E,6A4235,A9755E",
+"fp": [
+"f7ffff7f6e3e39dbf7ee9c3c85a040a0",
+"e7ff7fff7f7c79dbf7ee8e3c07a04020",
+"f7ffffff7e7e39dbf7ee9c3c85c04020"
+],
+"tones": "251420,734A3C,AA765F",
+"luma": 0.32,
+"colour": "orange",
+"mix": {
+"red": 0.043,
+"orange": 0.136
+},
+"first": "770686,33807,K__"
+},
+"https://drive.usercontent.google.com/download?id=17KFklszieg1LirsMahcuqAkTgYUPBaby&export=download&confirm=t#galaxy_s24_plus_cobalt_violet_lwp_technastic.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 55028523,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2676
+],
+[
+"uuid",
+2700,
+5970
+],
+[
+"free",
+8670,
+4220
+],
+[
+"mdat",
+12890,
+55015633
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 6.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 361,
+"gap": 0.29,
+"step": 0.824,
+"move": 27.96,
+"dead": false,
+"far": 15.9,
+"ends": [
+200.6,
+200.6
+],
+"cambi": 0.07,
+"stuck": [
+101,
+67,
+62,
+627
+],
+"end": "BFC1D8,CCCCD3,BFC0C7",
+"fp": [
+"c6f97c3e1f37f7e70e0e18008060c081",
+"070f1e0e267676ee8c9cf0c060c08080",
+"c6f97c3e1f37f7e7060e18008020c081"
+],
+"tones": "BDBED7,CDCED6,B4B5C2",
+"luma": 0.761,
+"colour": "white",
+"mix": {},
+"first": "48471,12906,K__"
+},
+"https://drive.usercontent.google.com/download?id=17KFklszieg1LirsMahcuqAkTgYUPBaby&export=download&confirm=t#galaxy_s24_plus_sandstone_orange_lwp_technastic.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 55437999,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2676
+],
+[
+"uuid",
+2700,
+5970
+],
+[
+"free",
+8670,
+4220
+],
+[
+"mdat",
+12890,
+55425109
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 6.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 361,
+"gap": 0.29,
+"step": 0.745,
+"move": 25.71,
+"dead": false,
+"far": 18.1,
+"ends": [
+201.1,
+201.1
+],
+"cambi": 0.01,
+"stuck": [
+138,
+19,
+6,
+512
+],
+"end": "DDD3A7,E5D7A0,DDCFAF",
+"fp": [
+"407ffff97b713123070300063060c281",
+"030f4f5fe77737370d04009060c08080",
+"007ffff97b713123070300043060c381"
+],
+"tones": "E0D8B5,E7DBB3,D2C5A4",
+"luma": 0.825,
+"colour": "gold",
+"mix": {
+"gold": 0.115
+},
+"first": "36186,12906,K__"
+},
+"https://drive.usercontent.google.com/download?id=181KT4Bk39KzaDbKY4Lcxvn3XFFfppXXf&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 29355631,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+5210
+],
+[
+"uuid",
+5234,
+5939
+],
+[
+"mdat",
+11173,
+29344458
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 6.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 360,
+"gap": 10.91,
+"step": 0.432,
+"move": 20.53,
+"dead": false,
+"far": 10.3,
+"ends": [
+171.0,
+172.8
+],
+"cambi": 0.06,
+"stuck": [
+8,
+58,
+47,
+8
+],
+"end": "8EA0CC,9EADCC,AFA6A9",
+"fp": [
+"cfcf8f9e7e7ffefdf1e1874d11111120",
+"464ccc9ebfbf3cfff2e0851d30020800",
+"0c4c1c9e1fffffffe6c4060d79f1e104"
+],
+"tones": "8D9FCC,9EAECC,ABA2A8",
+"luma": 0.652,
+"colour": "blue",
+"mix": {
+"blue": 0.139
+},
+"first": "358343,11189,K__",
+"pv": 200,
+"vz": 5966,
+"pvs": [
+400,
+300
+]
+},
+"https://drive.usercontent.google.com/download?id=1AjKSL-ZQjgRXEgnCnc_w93z8RVsePQNI&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 26204186,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+5769
+],
+[
+"mdat",
+5797,
+26198389
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.85,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 351,
+"gap": 44.37,
+"step": 0.368,
+"move": 16.38,
+"dead": false,
+"far": 40.9,
+"ends": [
+0.0,
+44.4
+],
+"cambi": 0.93,
+"stuck": [
+2037,
+56,
+34,
+16101
+],
+"end": "0D232F,1F4B64,0D2330",
+"fp": [
+"00000000000000000000000000000000",
+"00010f3f776361ece06861673f0f0100",
+"011b3b6fc783c1ece088e1c7ef7f1f01"
+],
+"tones": "08151D,193C51,07151C",
+"luma": 0.117,
+"colour": "blue",
+"mix": {
+"blue": 0.127
+},
+"first": "660,5813,K__",
+"pv": 200,
+"vz": 88695,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1Bd7gQVYmBA9GO5thPxrVjWMRKjERzEkF&export=download&confirm=t#Live Wallpapers/default_live_wallpaper_technastic_zk.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 21046723,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7761
+],
+[
+"uuid",
+7785,
+5937
+],
+[
+"free",
+13722,
+4253
+],
+[
+"mdat",
+17975,
+21028748
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 9.55,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 573,
+"gap": 0.48,
+"step": 0.6,
+"move": 13.94,
+"dead": false,
+"far": 29.0,
+"ends": [
+56.9,
+56.9
+],
+"cambi": 1.5,
+"stuck": [
+3,
+1,
+89,
+3
+],
+"end": "1D1D3E,65596D,181927",
+"fp": [
+"0080c0f0f8ece0e0e0e0c0c080000000",
+"80e0f8fcfcfcfcfcfcf8f8f0e0e0c000",
+"0080c0f0f8ece0e0e0e0c0c080000000"
+],
+"tones": "222348,888094,2E304A",
+"luma": 0.293,
+"colour": "blue",
+"mix": {
+"blue": 0.078
+},
+"first": "92945,17991,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CCRTZu6dYElbXnmWZ2yNlSq-Ucp6Yr3s&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 17108361,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+4760
+],
+[
+"mdat",
+4788,
+17103573
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 4.77,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 286,
+"gap": 31.05,
+"step": 1.412,
+"move": 46.43,
+"dead": false,
+"far": 32.2,
+"ends": [
+109.9,
+119.7
+],
+"cambi": 2.65,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "3B9B9F,1A8391,35AEAD",
+"fp": [
+"000000080d1d1919190d0c0707030101",
+"020401038707070f27130501020a0101",
+"00000103030f0f0f0e0e060203098000"
+],
+"tones": "34969F,126473,318B85",
+"luma": 0.408,
+"colour": "teal",
+"mix": {
+"teal": 0.323,
+"blue": 0.058
+},
+"first": "227735,4804,K__",
+"pv": 200,
+"vz": 27892,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-01.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5416517,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5414626
+],
+[
+"moov",
+5414654,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 22.11,
+"step": 0.607,
+"move": 27.59,
+"dead": false,
+"far": 17.2,
+"ends": [
+119.6,
+112.1
+],
+"cambi": 2.13,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D76961,CE2F2F,BB3233",
+"fp": [
+"f83fff7ff33d7e5e5e7c3dc30fff3f7c",
+"f8ffff7fff3f7b5f5e7c3de3ffffff7c",
+"f0feff7fff3f7f5f5f7f3dc3fffffef0"
+],
+"tones": "E67B6D,D23434,B8232B",
+"luma": 0.437,
+"colour": "red",
+"mix": {
+"red": 0.54,
+"orange": 0.031
+},
+"first": "163663,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-02.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5525722,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5523831
+],
+[
+"moov",
+5523859,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.36,
+"step": 0.48,
+"move": 21.86,
+"dead": false,
+"far": 13.0,
+"ends": [
+52.5,
+45.7
+],
+"cambi": 1.18,
+"stuck": [
+19,
+20,
+12,
+26
+],
+"end": "4D463B,2F1B0F,3D270D",
+"fp": [
+"cc0ff80fa335684c5c7c3d830fe07f3c",
+"ec0ffc1f0335684c4c7c3de30fe07f3c",
+"f0fefc0f333d6ccece6c3d030fe13ef0"
+],
+"tones": "4B463D,39200E,3D270C",
+"luma": 0.198,
+"colour": "orange",
+"mix": {
+"orange": 0.097,
+"gold": 0.026
+},
+"first": "140345,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-03.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5460726,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5458859
+],
+[
+"moov",
+5458887,
+1839
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 21.57,
+"step": 0.565,
+"move": 23.15,
+"dead": false,
+"far": 18.0,
+"ends": [
+91.4,
+79.6
+],
+"cambi": 1.98,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "71728A,2E3352,2A2F50",
+"fp": [
+"080fc60761387c7c7c7c3c0103c13f3c",
+"880f87032139785c5c7c386103e13f3c",
+"e0fe0f0321387c5e5e7c382101e33eb0"
+],
+"tones": "777892,2E3351,292E4E",
+"luma": 0.294,
+"colour": "blue",
+"mix": {
+"blue": 0.122
+},
+"first": "174859,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-04.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5439610,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5437719
+],
+[
+"moov",
+5437747,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 13.73,
+"step": 0.429,
+"move": 19.44,
+"dead": false,
+"far": 11.9,
+"ends": [
+41.2,
+35.8
+],
+"cambi": 3.57,
+"stuck": [
+4,
+26,
+11,
+5
+],
+"end": "043B61,091A2C,04103C",
+"fp": [
+"1c0fc00fe134685c5c7c3c8103c00f1c",
+"1c0fc6070331684c4c7c3de303c11f3c",
+"f0fecf0721346cccce6c3c0103e31e90"
+],
+"tones": "04395E,091B2F,04113B",
+"luma": 0.115,
+"colour": "blue",
+"mix": {
+"blue": 0.222
+},
+"first": "117146,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-05.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5435561,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5433670
+],
+[
+"moov",
+5433698,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.24,
+"step": 0.424,
+"move": 19.5,
+"dead": false,
+"far": 13.0,
+"ends": [
+40.1,
+32.0
+],
+"cambi": 2.21,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "1B3C35,132113,0A211F",
+"fp": [
+"9c0ffc4f8335785c5c7c3d834ffc1f3c",
+"fc0ffe3f8331684c5c7c39c31ffc1f1c",
+"f0feff7f83316c4ece4c39834fff3ef0"
+],
+"tones": "1E4037,172413,091F1E",
+"luma": 0.143,
+"colour": "teal",
+"mix": {
+"green": 0.026,
+"teal": 0.049,
+"blue": 0.016
+},
+"first": "112459,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-06.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5650705,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5648802
+],
+[
+"moov",
+5648830,
+1875
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.17,
+"step": 0.507,
+"move": 23.02,
+"dead": false,
+"far": 10.7,
+"ends": [
+173.5,
+168.5
+],
+"cambi": 0.37,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D9C2AA,F59162,D69E48",
+"fp": [
+"f8ffff3ff13c7c5e5e7e3d730fe33f3c",
+"f8ffff3f7b7d7c5e5e7c79f30fe33f7c",
+"e0feff3f7b7d7c5e5e7c7df30ff73ef0"
+],
+"tones": "E1CDB8,F49062,DEA142",
+"luma": 0.715,
+"colour": "orange",
+"mix": {
+"red": 0.062,
+"orange": 0.309,
+"gold": 0.053
+},
+"first": "121234,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1CLOaSy_FQi1_0YPWIYJ4plokqvFt986J&export=download&confirm=t#iphone-12-live-wallpaper-technastic-07.mov": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5356979,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5355100
+],
+[
+"moov",
+5355128,
+1851
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.5,
+"step": 0.46,
+"move": 20.99,
+"dead": false,
+"far": 12.8,
+"ends": [
+39.2,
+31.1
+],
+"cambi": 3.85,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "641216,2F0708,38060B",
+"fp": [
+"fc0ffc0f8335684c5c7c3d834ffc1f3c",
+"fc9fff0f8331684c4e7c3de30ffc3f3c",
+"f0feff0f033d6ccece4c3d834fff3ef0"
+],
+"tones": "691613,380A0A,3B070C",
+"luma": 0.124,
+"colour": "red",
+"mix": {
+"red": 0.224
+},
+"first": "108810,36,K__"
+},
+"https://drive.usercontent.google.com/download?id=1D9t0ed_prx6IT9AvyH_SPVTB4tyFq-Gh&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 22044268,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7761
+],
+[
+"uuid",
+7785,
+5936
+],
+[
+"free",
+13721,
+4254
+],
+[
+"mdat",
+17975,
+22026293
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 9.55,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 573,
+"gap": 0.49,
+"step": 0.59,
+"move": 13.75,
+"dead": false,
+"far": 24.9,
+"ends": [
+55.0,
+55.0
+],
+"cambi": 1.64,
+"stuck": [
+11,
+6,
+91,
+14
+],
+"end": "3D250B,8C6430,301E0D",
+"fp": [
+"0080c0e0f8c4e0e0e0e0c0c080000000",
+"00c0f8fcf8fcfcfcfcf8f0f0e0c08001",
+"0882c0e0f8c4e0e0e0e0c0c080000001"
+],
+"tones": "492B0F,B08C55,483418",
+"luma": 0.328,
+"colour": "orange",
+"mix": {
+"orange": 0.2,
+"gold": 0.048
+},
+"first": "85987,17991,K__",
+"pv": 200,
+"vz": 16998,
+"pvs": [
+400,
+857
+]
+},
+"https://drive.usercontent.google.com/download?id=1DA68qY6xE0uxJVqijwlXv8MYuuHon9Ag&export=download&confirm=t#Samsung-Galaxy-S21-Live-Wallpapers/S21_LWP_Technastic_Gray_Black.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 12176349,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3380
+],
+[
+"uuid",
+3404,
+25832
+],
+[
+"mdat",
+29236,
+12147113
+]
+],
+"w": 1440,
+"h": 3200,
+"s": 10.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 0.97,
+"step": 0.641,
+"move": 13.14,
+"dead": false,
+"far": 12.4,
+"ends": [
+171.8,
+171.8
+],
+"cambi": 0.04,
+"stuck": [
+725,
+11,
+34,
+8168
+],
+"end": "D6E3F1,7B8FA2,84949A",
+"fp": [
+"80f0f8fcffdfffffffffffff7f3e1c38",
+"68f8fcfffddd7eff7ebffff37f7e9c30",
+"80f0f8fcffdfffffffffffff7f3e1c38"
+],
+"tones": "D2DFEE,8297AD,86979D",
+"luma": 0.675,
+"colour": "blue",
+"mix": {
+"teal": 0.015,
+"blue": 0.063
+},
+"first": "201549,29252,K__"
+},
+"https://drive.usercontent.google.com/download?id=1DA68qY6xE0uxJVqijwlXv8MYuuHon9Ag&export=download&confirm=t#Samsung-Galaxy-S21-Live-Wallpapers/S21_LWP_Technastic_Silver.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 13111787,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3380
+],
+[
+"uuid",
+3404,
+29269
+],
+[
+"mdat",
+32673,
+13079114
+]
+],
+"w": 1440,
+"h": 3200,
+"s": 10.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 1.9,
+"step": 1.482,
+"move": 38.76,
+"dead": false,
+"far": 16.7,
+"ends": [
+69.4,
+70.1
+],
+"cambi": 1.69,
+"stuck": [
+194,
+7,
+23,
+4831
+],
+"end": "524E30,9A7F37,2A1E0D",
+"fp": [
+"1070f0f8e0c8d4ecf9f2febc78f07070",
+"7060e0f4ece8d6ccecfcce9c3cf870e8",
+"3070f0f8e0c8d4edf9f2febc78f070f0"
+],
+"tones": "5D5837,9C8039,2A1E0D",
+"luma": 0.323,
+"colour": "gold",
+"mix": {
+"orange": 0.091,
+"gold": 0.105,
+"green": 0.018
+},
+"first": "345303,32689,K__"
+},
+"https://drive.usercontent.google.com/download?id=1HqEj8LaxdaE7R2R3slVQ2fPyqGM8PTVp&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 8742202,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6697
+],
+[
+"uuid",
+6721,
+11154
+],
+[
+"mdat",
+17875,
+8724327
+]
+],
+"w": 1536,
+"h": 2152,
+"s": 6.5,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 390,
+"gap": 0.0,
+"step": 2.868,
+"move": 49.74,
+"dead": false,
+"far": 44.9,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.27,
+"stuck": [
+33,
+4,
+55,
+169
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"0000010786cccccce8cccccccc4c0000",
+"00000000000000000000000000000000"
+],
+"tones": "0D060E,5A2356,27091E",
+"luma": 0.116,
+"colour": "pink",
+"mix": {
+"purple": 0.039,
+"pink": 0.084
+},
+"first": "642,17891,K__",
+"pv": 200,
+"vz": 39711,
+"pvs": [
+400,
+560
+]
+},
+"https://drive.usercontent.google.com/download?id=1IjFiV5Z0E5ytP6QaWtM-vlbRCBlzwZmp&export=download&confirm=t#Samsung Galaxy S23 wallpapers [androidsage.com]/Live/Default_Video_Wallpaper_ZK.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 21046723,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7761
+],
+[
+"uuid",
+7785,
+5937
+],
+[
+"free",
+13722,
+4253
+],
+[
+"mdat",
+17975,
+21028748
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 9.55,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 573,
+"gap": 0.48,
+"step": 0.6,
+"move": 13.94,
+"dead": false,
+"far": 29.0,
+"ends": [
+56.9,
+56.9
+],
+"cambi": 1.5,
+"stuck": [
+3,
+1,
+89,
+3
+],
+"end": "1D1D3E,65596D,181927",
+"fp": [
+"0080c0f0f8ece0e0e0e0c0c080000000",
+"80e0f8fcfcfcfcfcfcf8f8f0e0e0c000",
+"0080c0f0f8ece0e0e0e0c0c080000000"
+],
+"tones": "222348,888094,2E304A",
+"luma": 0.293,
+"colour": "blue",
+"mix": {
+"blue": 0.078
+},
+"first": "92945,17991,K__"
+},
+"https://drive.usercontent.google.com/download?id=1JJSyz67pSYAh0sbqfmXyAWbmCjO9Jona&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 23350571,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+5109
+],
+[
+"mdat",
+5137,
+23345434
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.03,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 302,
+"gap": 99.9,
+"step": 1.025,
+"move": 33.79,
+"dead": false,
+"far": 94.4,
+"ends": [
+0.0,
+99.9
+],
+"cambi": 0.72,
+"stuck": [
+199,
+77,
+8,
+1469
+],
+"end": "495C88,4F6597,3C507C",
+"fp": [
+"00000000000000000000000000000000",
+"396ae2e6e0081cc054d8e97026303090",
+"3962e2e6c4881ec4f497c9e066323292"
+],
+"tones": "394B75,30416A,212E4E",
+"luma": 0.243,
+"colour": "blue",
+"mix": {
+"blue": 0.205
+},
+"first": "15266,5153,K__",
+"pv": 200,
+"vz": 46265,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1Jg9FznoDu5wn_i8ZX7jou4mvvtZzSRTr&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 19963802,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+8095
+],
+[
+"uuid",
+8119,
+5687
+],
+[
+"mdat",
+13806,
+19949996
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 10.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 601,
+"gap": 61.38,
+"step": 0.653,
+"move": 15.23,
+"dead": false,
+"far": 62.4,
+"ends": [
+0.0,
+61.4
+],
+"cambi": 0.22,
+"stuck": [
+98,
+32,
+47,
+1775
+],
+"end": "2F3139,686568,1B1C20",
+"fp": [
+"00000000000000000000000000000000",
+"000838f0faf4e0e0f0e0d07024383000",
+"000838f0faf4e0e0f0e0d07024383000"
+],
+"tones": "2F3139,686568,1B1C1F",
+"luma": 0.237,
+"colour": "blue",
+"mix": {
+"orange": 0.025,
+"blue": 0.04
+},
+"first": "942,13822,K__",
+"pv": 200,
+"vz": 4277,
+"pvs": [
+400,
+977
+]
+},
+"https://drive.usercontent.google.com/download?id=1JvaQGr9XiIKqnIvw8CXd9PeDjJ9tBTt1&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1788512,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3088
+],
+[
+"free",
+3112,
+8
+],
+[
+"mdat",
+3120,
+1785392
+]
+],
+"w": 888,
+"h": 1920,
+"s": 3.9,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1K3SWWypdXBwP5TTrSf2gIZJ1MtOpfACC&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 29355631,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+5210
+],
+[
+"uuid",
+5234,
+5939
+],
+[
+"mdat",
+11173,
+29344458
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 6.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 360,
+"gap": 10.91,
+"step": 0.432,
+"move": 20.53,
+"dead": false,
+"far": 10.3,
+"ends": [
+171.0,
+172.8
+],
+"cambi": 0.06,
+"stuck": [
+8,
+58,
+47,
+8
+],
+"end": "8EA0CC,9EADCC,AFA6A9",
+"fp": [
+"cfcf8f9e7e7ffefdf1e1874d11111120",
+"464ccc9ebfbf3cfff2e0851d30020800",
+"0c4c1c9e1fffffffe6c4060d79f1e104"
+],
+"tones": "8D9FCC,9EAECC,ABA2A8",
+"luma": 0.652,
+"colour": "blue",
+"mix": {
+"blue": 0.139
+},
+"first": "358343,11189,K__",
+"pv": 200,
+"vz": 21760,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1KuaqHFnnTA6q-X6MGLOJuJ2cfqT9H2Pu&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 22334762,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1278
+],
+[
+"uuid",
+1302,
+4492
+],
+[
+"free",
+5794,
+5698
+],
+[
+"mdat",
+11492,
+22323270
+]
+],
+"w": 2650,
+"h": 2208,
+"s": 1.62,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 97,
+"gap": 16.75,
+"step": 3.432,
+"move": 90.89,
+"dead": false,
+"far": 17.0,
+"ends": [
+96.7,
+104.3
+],
+"cambi": 4.55,
+"stuck": [
+49,
+62,
+31,
+96
+],
+"end": "50584C,5E675E,878D78",
+"fp": [
+"8f8f060e161c1d1f1f1f3f3b7b7bf5e9",
+"c58fc6968e9c1d1f1f1f1f3d3e7e6fe3",
+"c78f8686060c0d8f0f0f3e3f3f6fedc6"
+],
+"tones": "28342F,343E39,909479",
+"luma": 0.33,
+"colour": "grey",
+"mix": {
+"green": 0.021
+},
+"first": "188220,11508,K__",
+"pv": 200,
+"vz": 14889,
+"pvs": [
+400,
+333
+]
+},
+"https://drive.usercontent.google.com/download?id=1MpKPwC8U_9MCslfa521Tn6tdJWRS5RFs&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 23833720,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2244
+],
+[
+"uuid",
+2268,
+9851
+],
+[
+"free",
+12119,
+339
+],
+[
+"mdat",
+12458,
+23821262
+]
+],
+"w": 2400,
+"h": 2400,
+"s": 1.65,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 99,
+"gap": 7.02,
+"step": 0.455,
+"move": 9.91,
+"dead": false,
+"far": 8.0,
+"ends": [
+76.1,
+81.8
+],
+"cambi": 5.24,
+"stuck": [
+748,
+45,
+54,
+4247
+],
+"end": "152E8A,313D86,424791",
+"fp": [
+"000000010102b2f014d4e0c0c0800000",
+"000000010102b2f0148460c0c0c08000",
+"00000001010232f014040480c0800000"
+],
+"tones": "152E8A,38428B,434891",
+"luma": 0.263,
+"colour": "blue",
+"mix": {
+"red": 0.016,
+"blue": 0.399,
+"pink": 0.035
+},
+"first": "359290,12474,K__",
+"pv": 200,
+"vz": 16836,
+"pvs": [
+400,
+400
+]
+},
+"https://drive.usercontent.google.com/download?id=1O5KvjGI9YHmIUpuXtWpvRBhqXTTEA3-a&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2360100,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"free",
+24,
+8
+],
+[
+"moov",
+32,
+3025
+],
+[
+"mdat",
+3057,
+2357043
+]
+],
+"w": 540,
+"h": 1200,
+"s": 3.2,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1Opw6HhNe--pnzNKazbqBEcA_Ro-IzHHg&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4735047,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"free",
+24,
+8
+],
+[
+"moov",
+32,
+4973
+],
+[
+"mdat",
+5005,
+4730042
+]
+],
+"w": 540,
+"h": 1200,
+"s": 6.44,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1Q_Be6_YuRSxDWAdpINJX46t89YnDGJms&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1832223,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3188
+],
+[
+"free",
+3212,
+8
+],
+[
+"mdat",
+3220,
+1829003
+]
+],
+"w": 878,
+"h": 1920,
+"s": 4.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1QfbX9DnOe8ZJ1Ru_EhVjqFBBMbBN5dcp&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 15752507,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+9239
+],
+[
+"uuid",
+9263,
+22100
+],
+[
+"mdat",
+31363,
+15721144
+]
+],
+"w": 2208,
+"h": 2208,
+"s": 15.03,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 902,
+"gap": 0.29,
+"step": 0.319,
+"move": 4.52,
+"dead": false,
+"far": 17.8,
+"ends": [
+0.0,
+0.3
+],
+"cambi": 2.39,
+"stuck": [
+196,
+37,
+54,
+1737
+],
+"end": "000001,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"8286cccce8e8e8e828686868d4948600",
+"00824448482828102800000000000000"
+],
+"tones": "1B0737,0E0425,000605",
+"luma": 0.046,
+"colour": "purple",
+"mix": {
+"purple": 0.094
+},
+"first": "4051,31379,K__",
+"pv": 200,
+"vz": 13405,
+"pvs": [
+400,
+400
+]
+},
+"https://drive.usercontent.google.com/download?id=1TD4Cix_rgbUd6zXnnUnWrQWGXuCkEs8K&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 46711352,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6555
+],
+[
+"uuid",
+6579,
+5862
+],
+[
+"free",
+12441,
+4328
+],
+[
+"mdat",
+16769,
+46694583
+]
+],
+"w": 2400,
+"h": 2400,
+"s": 7.5,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 450,
+"gap": 6.8,
+"step": 8.691,
+"move": 172.23,
+"dead": false,
+"far": 12.1,
+"ends": [
+8.1,
+5.1
+],
+"cambi": 7.01,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "010102,080C0E,010101",
+"fp": [
+"262444c868e0e0f8f8ecec646c260600",
+"5030b0f1f1f0fcf0f0d0d838282a6262",
+"0828283270f0d8f8f0f0697020480101"
+],
+"tones": "0D0504,261713,0A0404",
+"luma": 0.054,
+"colour": "black",
+"mix": {
+"red": 0.012,
+"orange": 0.016
+},
+"first": "358254,16785,K__",
+"pv": 200,
+"vz": 36962,
+"pvs": [
+400,
+400
+]
+},
+"https://drive.usercontent.google.com/download?id=1TVm68k2XqAIbcDRuEC6FxIRwgn7L25Yd&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 32692508,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+4162
+],
+[
+"uuid",
+4186,
+96780
+],
+[
+"mdat",
+100966,
+32591542
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 52.95,
+"step": 2.095,
+"move": 29.55,
+"dead": false,
+"far": 52.9,
+"ends": [
+192.2,
+212.5
+],
+"cambi": 0.0,
+"stuck": [
+131,
+7,
+95,
+2345
+],
+"end": "FBFAFB,9CC8E7,CEA4C8",
+"fp": [
+"000000000031776f93e5c2f1b93c66e6",
+"0000000002233fce9be5e3f1b8bc66e7",
+"0000000000213bce9be5e3f1f8bc66e7"
+],
+"tones": "FCFBFB,BAB2EF,D99CDA",
+"luma": 0.811,
+"colour": "pink",
+"mix": {
+"blue": 0.069,
+"purple": 0.022,
+"pink": 0.075
+},
+"first": "1207800,100982,K__",
+"pv": 200,
+"vz": 102656,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=1VB2ARm1d6Sn0iuOD1pc1QI4sGrd3m_rU&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2838322,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2266
+],
+[
+"uuid",
+2290,
+45768
+],
+[
+"mdat",
+48058,
+2790264
+]
+],
+"w": 720,
+"h": 1600,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1WJQAop16L0eDgjfLPv1L0Zd0aVyS1paA&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 23329592,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+23325873
+],
+[
+"moov",
+23325913,
+3679
+]
+],
+"w": 2650,
+"h": 2208,
+"s": 2.1,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 126,
+"gap": 94.01,
+"step": 2.82,
+"move": 87.98,
+"dead": false,
+"far": 94.5,
+"ends": [
+11.5,
+105.4
+],
+"cambi": 4.5,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "656E7D,6E7787,49505C",
+"fp": [
+"70707070f8f0f0f0f0f0f07070707070",
+"3e7c7c7c787c78742438301010101819",
+"7979fbfbf3f3e5666e6c383038301818"
+],
+"tones": "5F6877,97A1B5,484E5A",
+"luma": 0.448,
+"colour": "grey",
+"mix": {},
+"first": "9862,48,K__",
+"pv": 200,
+"vz": 3991,
+"pvs": [
+400,
+333
+]
+},
+"https://drive.usercontent.google.com/download?id=1W_M3u8DoduFNhznY8MX-L4coh8Ie9v2F&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4039714,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"free",
+24,
+8
+],
+[
+"moov",
+32,
+3277
+],
+[
+"mdat",
+3309,
+4036405
+]
+],
+"w": 540,
+"h": 1200,
+"s": 3.7,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1YlnKBlvlBBroW87Av_xL2uwggH0cRGqL&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 23244967,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+5280
+],
+[
+"mdat",
+5308,
+23239659
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.3,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 318,
+"gap": 66.36,
+"step": 0.607,
+"move": 24.64,
+"dead": false,
+"far": 64.2,
+"ends": [
+0.0,
+66.4
+],
+"cambi": 2.86,
+"stuck": [
+56,
+77,
+77,
+207
+],
+"end": "323A54,384048,32425D",
+"fp": [
+"00000000000000000000000000000000",
+"79390d6fc3c307058c1a182ce6828898",
+"793919fbe2c3cf0d8c1a182ce6829898"
+],
+"tones": "262C42,2B3339,28344A",
+"luma": 0.192,
+"colour": "blue",
+"mix": {
+"blue": 0.095,
+"purple": 0.011
+},
+"first": "660,5324,K__",
+"pv": 200,
+"vz": 54676,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1ZQEua43aXeFHUppjftrXW_jXii1QSzlw&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 11293713,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+11290626
+],
+[
+"moov",
+11290654,
+3059
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 63.88,
+"step": 1.366,
+"move": 62.19,
+"dead": false,
+"far": 67.3,
+"ends": [
+59.3,
+100.2
+],
+"cambi": 2.38,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "C33789,481551,81448B",
+"fp": [
+"0707030381c1e13333787c7e3f3f1f0f",
+"f0f0f0f0f0f0700073f0f0f0f0f0e0b0",
+"fefffffffefcf8333160c08000000080"
+],
+"tones": "B25C86,692766,7F4A8B",
+"luma": 0.375,
+"colour": "pink",
+"mix": {
+"blue": 0.026,
+"purple": 0.037,
+"pink": 0.258
+},
+"first": "337056,36,K__",
+"pv": 200,
+"vz": 20332,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1_Vl7H79JnqpeydnMZkqYs4jMUk_aq_8i&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6118941,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+6116390
+],
+[
+"moov",
+6116430,
+2511
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 1.99,
+"fps": 90.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 179,
+"gap": 45.53,
+"step": 3.516,
+"move": 176.11,
+"dead": false,
+"far": 59.4,
+"ends": [
+89.0,
+63.5
+],
+"cambi": 9.84,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "3D3A56,574954,2A202D",
+"fp": [
+"e0c020b2999c0c0e06072525b53b3d1f",
+"00000040209010080815050c0a0e0606",
+"00f8f890e0702c3e170b83c7e3f9f9d8"
+],
+"tones": "654441,3E4659,22283B",
+"luma": 0.246,
+"colour": "blue",
+"mix": {
+"red": 0.029,
+"orange": 0.02,
+"blue": 0.067
+},
+"first": "133221,48,K__",
+"pv": 200,
+"vz": 31088,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=1bXxjJU6SUodaE902BenNUBfn7kyAtDFl&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5416517,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5414626
+],
+[
+"moov",
+5414654,
+1863
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 22.11,
+"step": 0.607,
+"move": 27.59,
+"dead": false,
+"far": 17.2,
+"ends": [
+119.6,
+112.1
+],
+"cambi": 2.13,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D76961,CE2F2F,BB3233",
+"fp": [
+"f83fff7ff33d7e5e5e7c3dc30fff3f7c",
+"f8ffff7fff3f7b5f5e7c3de3ffffff7c",
+"f0feff7fff3f7f5f5f7f3dc3fffffef0"
+],
+"tones": "E67B6D,D23434,B8232B",
+"luma": 0.437,
+"colour": "red",
+"mix": {
+"red": 0.54,
+"orange": 0.031
+},
+"first": "163663,36,K__",
+"pv": 200,
+"vz": 29470,
+"pvs": [
+400,
+864
+]
+},
+"https://drive.usercontent.google.com/download?id=1dZXhoV7ysuFhrAz2zaDIge80ByOhCZGY&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 9238647,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6697
+],
+[
+"uuid",
+6721,
+11154
+],
+[
+"mdat",
+17875,
+9220772
+]
+],
+"w": 1536,
+"h": 2152,
+"s": 6.5,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 390,
+"gap": 0.0,
+"step": 2.767,
+"move": 49.19,
+"dead": false,
+"far": 40.9,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.15,
+"stuck": [
+46,
+34,
+50,
+226
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"00000107868ecccccccccccccc4c0000",
+"00000000000000000000000000000000"
+],
+"tones": "0C1105,395A22,05281F",
+"luma": 0.155,
+"colour": "green",
+"mix": {
+"green": 0.077,
+"teal": 0.063
+},
+"first": "642,17891,K__",
+"pv": 200,
+"vz": 41430,
+"pvs": [
+400,
+560
+]
+},
+"https://drive.usercontent.google.com/download?id=1fCLF14kfFqv7tN6edPyyvAWGz-Z2dl9x&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 21082509,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+5169
+],
+[
+"mdat",
+5197,
+21077312
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.18,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 311,
+"gap": 81.76,
+"step": 0.645,
+"move": 24.11,
+"dead": false,
+"far": 78.6,
+"ends": [
+0.0,
+81.8
+],
+"cambi": 2.66,
+"stuck": [
+152,
+77,
+86,
+789
+],
+"end": "415C67,3F555C,37525E",
+"fp": [
+"00000000000000000000000000000000",
+"98cde1e040050d07030306cf0f1b38da",
+"98cde5e1696d1dd90b0d0eed3f0b38da"
+],
+"tones": "30424A,1C2325,2F4650",
+"luma": 0.21,
+"colour": "blue",
+"mix": {
+"blue": 0.085
+},
+"first": "660,5213,K__",
+"pv": 200,
+"vz": 52245,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1fhrSgIuegQQ3bpfwON7ACoA8aZPhAJFP&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 13288594,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+13285511
+],
+[
+"moov",
+13285539,
+3055
+]
+],
+"w": 1542,
+"h": 3334,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 13.2,
+"step": 0.252,
+"move": 9.52,
+"dead": false,
+"far": 12.1,
+"ends": [
+25.8,
+20.6
+],
+"cambi": 5.47,
+"stuck": [
+80,
+27,
+40,
+836
+],
+"end": "00140E,023A26,001E14",
+"fp": [
+"9fbf47e3e5e0c03070f0f0f0783c1e0f",
+"0f0f0f8580e0b03070f0f0f0ee0c0e0f",
+"040808c4e0e0e0e0e0e0e0f0e0c44808"
+],
+"tones": "00130F,023723,01271A",
+"luma": 0.102,
+"colour": "green",
+"mix": {
+"green": 0.069,
+"teal": 0.028
+},
+"first": "293519,36,K__",
+"pv": 200,
+"vz": 18064,
+"pvs": [
+400,
+864
+]
+},
+"https://drive.usercontent.google.com/download?id=1hL-IhVEAOI-W2I5KmPkq9L2P_T16hIaY&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 28595988,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2482
+],
+[
+"uuid",
+2506,
+5888
+],
+[
+"free",
+8394,
+4302
+],
+[
+"mdat",
+12696,
+28583292
+]
+],
+"w": 1240,
+"h": 2772,
+"s": 3.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 180,
+"gap": 0.59,
+"step": 0.812,
+"move": 44.04,
+"dead": false,
+"far": 10.3,
+"ends": [
+97.3,
+97.3
+],
+"cambi": 1.25,
+"stuck": [
+327,
+35,
+44,
+3277
+],
+"end": "6D4E59,895D47,8E4E4B",
+"fp": [
+"4602290c30e5462a656868eac9d95e6f",
+"8646290c30e5462a646868c9c9dfcf6f",
+"4602290c30e5462a656868eac9d95e6e"
+],
+"tones": "6E4F59,895D47,8B4F4C",
+"luma": 0.38,
+"colour": "red",
+"mix": {
+"red": 0.104,
+"orange": 0.071,
+"gold": 0.015,
+"purple": 0.01,
+"pink": 0.029
+},
+"first": "598681,12712,K__",
+"pv": 200,
+"vz": 64139,
+"pvs": [
+400,
+893
+]
+},
+"https://drive.usercontent.google.com/download?id=1hclpbn1ZmI0AyI_TK59R0__lhhPXNX_Y&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6130494,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"free",
+24,
+8
+],
+[
+"moov",
+32,
+5405
+],
+[
+"mdat",
+5437,
+6125057
+]
+],
+"w": 540,
+"h": 1200,
+"s": 7.11,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1kJ4oWbmNdtcyR9qp0JWMmcjVtrH9p9Wq&export=download&confirm=t#assets/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 5438400,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"free",
+24,
+8
+],
+[
+"moov",
+32,
+4542
+],
+[
+"mdat",
+4574,
+5433826
+]
+],
+"w": 584,
+"h": 1200,
+"s": 5.74,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://drive.usercontent.google.com/download?id=1lR0v-0u2zxyWdeS_jBNV-QnzCJd3Gjty&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 32335569,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+7368
+],
+[
+"uuid",
+7392,
+5912
+],
+[
+"mdat",
+13304,
+32322265
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 6.01,
+"fps": 90.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 541,
+"gap": 21.51,
+"step": 0.311,
+"move": 21.36,
+"dead": false,
+"far": 20.8,
+"ends": [
+145.6,
+137.0
+],
+"cambi": 4.05,
+"stuck": [
+3,
+18,
+50,
+3
+],
+"end": "DFACD1,8A78B0,322E62",
+"fp": [
+"c0c0c141e1e1303c3eef3e7e7efec7c7",
+"04c3c7e36161ec6c6efeff1fffff7f7f",
+"60e1e1e1e0e6cfcbe7feffffffa77f3f"
+],
+"tones": "E7ACCF,967FB3,352E63",
+"luma": 0.507,
+"colour": "blue",
+"mix": {
+"blue": 0.101,
+"purple": 0.033,
+"pink": 0.078
+},
+"first": "45027,13320,K__",
+"pv": 200,
+"vz": 8142,
+"pvs": [
+400,
+300
+]
+},
+"https://drive.usercontent.google.com/download?id=1mBIkX6uVrDtQ2lXiSa1InWcUdaey039Q&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7753034,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+7750593
+],
+[
+"moov",
+7750621,
+2413
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.02,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 181,
+"gap": 20.8,
+"step": 0.736,
+"move": 26.0,
+"dead": false,
+"far": 17.8,
+"ends": [
+17.7,
+11.7
+],
+"cambi": 4.76,
+"stuck": [
+120,
+0,
+96,
+488
+],
+"end": "050507,18161A,040304",
+"fp": [
+"0671e8693369b2f0b2b0f0f051697140",
+"040f71e87171d4b270f0f0b0f0707090",
+"0020d4f0f070d49696d470f0f0601000"
+],
+"tones": "0F1013,0A0A0C,0E0C0F",
+"luma": 0.052,
+"colour": "black",
+"mix": {},
+"first": "111521,36,K__",
+"pv": 200,
+"vz": 56201,
+"pvs": [
+332,
+720
+]
+},
+"https://drive.usercontent.google.com/download?id=1mSiz3BpUM744asQOy01hfibyVGGmcjhs&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6682473,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+6680634
+],
+[
+"moov",
+6680674,
+1799
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 3.03,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 91,
+"gap": 0.49,
+"step": 5.659,
+"move": 65.16,
+"dead": false,
+"far": 20.4,
+"ends": [
+21.2,
+21.2
+],
+"cambi": 3.84,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "0E0D16,1B171E,0D111B",
+"fp": [
+"0000001ab8f0e0c2e4e870c0e8200000",
+"0000089ab8f0e8c2e6e870e8e8900000",
+"0000001ab8f0e0c2e4e870a0e0000000"
+],
+"tones": "151018,383035,14242F",
+"luma": 0.135,
+"colour": "red",
+"mix": {
+"red": 0.03,
+"teal": 0.028,
+"blue": 0.015
+},
+"first": "346413,48,K__",
+"pv": 200,
+"vz": 44080,
+"pvs": [
+400,
+889
+]
+},
+"https://drive.usercontent.google.com/download?id=1r8rY4yPHhzDagyiDfSW8rq3PB3i4XxIk&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10982912,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+10979849
+],
+[
+"moov",
+10979877,
+3035
+]
+],
+"w": 1404,
+"h": 3040,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 57.55,
+"step": 2.029,
+"move": 75.61,
+"dead": false,
+"far": 49.6,
+"ends": [
+192.7,
+142.5
+],
+"cambi": 0.74,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "F798AF,80385C,AE659A",
+"fp": [
+"710f070381c12133137a7c7e7f3f3f0f",
+"f0f0f0f0f0300000f7f1f0f0f0f07030",
+"fefffffffefcf8f33060c08000000000"
+],
+"tones": "ECA7A8,B95F83,CC88C6",
+"luma": 0.626,
+"colour": "pink",
+"mix": {
+"red": 0.103,
+"orange": 0.021,
+"purple": 0.032,
+"pink": 0.162
+},
+"first": "287920,36,K__",
+"pv": 200,
+"vz": 17828,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1uvkrQB9dzbZHl_JovSlUFbj-V_Yqd6O0&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 28149141,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3405
+],
+[
+"uuid",
+3429,
+55924
+],
+[
+"mdat",
+59353,
+28089787
+]
+],
+"w": 2352,
+"h": 2352,
+"s": 6.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 180,
+"gap": 0.08,
+"step": 1.911,
+"move": 33.31,
+"dead": false,
+"far": 29.0,
+"ends": [
+164.0,
+164.0
+],
+"cambi": 1.94,
+"stuck": [
+429,
+18,
+26,
+2139
+],
+"end": "97949C,99999F,B3B7BE",
+"fp": [
+"fffffe7c791095cf6f6f6f6fcd8f4e4e",
+"fffefc7979550e8f8fcfcececece0f4f",
+"fffffe7c791095cf6f6f6f6fcd8f4e4e"
+],
+"tones": "8D7A9A,827E8E,ACAFB8",
+"luma": 0.571,
+"colour": "purple",
+"mix": {
+"purple": 0.051
+},
+"first": "268487,59369,K__",
+"pv": 200,
+"vz": 33852,
+"pvs": [
+400,
+400
+]
+},
+"https://drive.usercontent.google.com/download?id=1y6OEKN3HM9gtOxSIkhrdKjVvnDzc3lBc&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 169350535,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+16878
+],
+[
+"uuid",
+16902,
+6008
+],
+[
+"free",
+22910,
+4191
+],
+[
+"mdat",
+27101,
+169323434
+]
+],
+"w": 1440,
+"h": 3120,
+"s": 17.0,
+"fps": 120.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 2040,
+"gap": 25.69,
+"step": 0.377,
+"move": 40.24,
+"dead": false,
+"far": 23.3,
+"ends": [
+82.6,
+57.0
+],
+"cambi": 0.56,
+"stuck": [
+106,
+31,
+16,
+433
+],
+"end": "3F3B3C,312F34,3B3542",
+"fp": [
+"0000001c3030000001cdc9a183ecf0f1",
+"f8f8fc96fae8e8fce2e1612116ccc0e0",
+"f0f0c896f0f0e0fcf2e1612196ccf0f0"
+],
+"tones": "7D7662,57514D,725E58",
+"luma": 0.394,
+"colour": "orange",
+"mix": {
+"orange": 0.032
+},
+"first": "7403,27117,K__",
+"pv": 200,
+"vz": 11749,
+"pvs": [
+400,
+867
+]
+},
+"https://drive.usercontent.google.com/download?id=1yzS15Es0BW-HJyf61hb2X56KnMLbcpUH&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5650705,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5648802
+],
+[
+"moov",
+5648830,
+1875
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.17,
+"step": 0.507,
+"move": 23.02,
+"dead": false,
+"far": 10.7,
+"ends": [
+173.5,
+168.5
+],
+"cambi": 0.37,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D9C2AA,F59162,D69E48",
+"fp": [
+"f8ffff3ff13c7c5e5e7e3d730fe33f3c",
+"f8ffff3f7b7d7c5e5e7c79f30fe33f7c",
+"e0feff3f7b7d7c5e5e7c7df30ff73ef0"
+],
+"tones": "E1CDB8,F49062,DEA142",
+"luma": 0.715,
+"colour": "orange",
+"mix": {
+"red": 0.062,
+"orange": 0.309,
+"gold": 0.053
+},
+"first": "121234,36,K__",
+"pv": 200,
+"vz": 27939,
+"pvs": [
+400,
+864
+]
+},
+"https://drive.usercontent.google.com/download?id=1zDXDJxgwV0ql8gFzYfcRtIaFGNpzI_-W&export=download&confirm=t": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 15095554,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+17384
+],
+[
+"uuid",
+17408,
+5896
+],
+[
+"free",
+23304,
+4294
+],
+[
+"mdat",
+27598,
+15067956
+]
+],
+"w": 1440,
+"h": 3040,
+"s": 30.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 1800,
+"gap": 0.43,
+"step": 0.594,
+"move": 22.65,
+"dead": false,
+"far": 15.7,
+"ends": [
+228.4,
+228.4
+],
+"cambi": 0.0,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D8EBF3,DEEFF5,CED8E5",
+"fp": [
+"fffddfbb3e7c3c7a26e2e2d3f7f1f8fc",
+"f5eccad89cbdbc7c7c6d7d3cafcff3fc",
+"fffddfbf3e7c3c7a26e2e2d3f7f1f8fc"
+],
+"tones": "E9F5F6,E1F3F6,C1D8E3",
+"luma": 0.904,
+"colour": "white",
+"mix": {
+"blue": 0.026
+},
+"first": "82405,27614,K__",
+"pv": 200,
+"vz": 21512,
+"pvs": [
+400,
+844
+]
+},
+"https://videos.files.wordpress.com/0IFGsN84/apple-iphone-12-live-wallpaper-androidsage.com-7.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5507484,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5505380
+],
+[
+"moov",
+5505408,
+2076
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 28.11,
+"step": 0.784,
+"move": 35.65,
+"dead": false,
+"far": 23.6,
+"ends": [
+124.7,
+117.0
+],
+"cambi": 0.98,
+"stuck": [
+8,
+37,
+83,
+8
+],
+"end": "6F9F93,6D9C6C,366964",
+"fp": [
+"f8fffe7fe3397c7c7c3c39c37fff3f7c",
+"f8ffff7fe339785c5c7c39e3ffff7ffc",
+"f0feffffe33d7c5e5e7c39e3fffffef0"
+],
+"tones": "84B1A3,6D9C6B,27585A",
+"luma": 0.487,
+"colour": "green",
+"mix": {
+"green": 0.088,
+"teal": 0.084,
+"blue": 0.043
+},
+"first": "153710,36,K__"
+},
+"https://videos.files.wordpress.com/3rwPjHxf/oneplus-9-live-wallpapers-androidsage.com-2.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3006570,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2301
+],
+[
+"uuid",
+2325,
+10169
+],
+[
+"free",
+12494,
+21
+],
+[
+"mdat",
+12515,
+2994055
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 2.67,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 160,
+"gap": 40.34,
+"step": 3.36,
+"move": 92.66,
+"dead": false,
+"far": 40.4,
+"ends": [
+162.3,
+167.5
+],
+"cambi": 0.4,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "6EDBB4,57D0AF,84D2B7",
+"fp": [
+"df1f7f3f9f4f0f270703030101000000",
+"074f0e0f1d19193272746848670c4741",
+"5217a7270e2c1c19537270216f3848a4"
+],
+"tones": "6FDBBC,53CCAF,76CBAE",
+"luma": 0.685,
+"colour": "teal",
+"mix": {
+"green": 0.126,
+"teal": 0.232
+},
+"first": "31678,12531,K__"
+},
+"https://videos.files.wordpress.com/5OkjEmne/oneplus-ce-5g-video-wallpapers-3_mp4_hd.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 491957,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"moov",
+32,
+2707
+],
+[
+"free",
+2739,
+8
+],
+[
+"mdat",
+2747,
+489210
+]
+],
+"w": 576,
+"h": 1280,
+"s": 1.99,
+"fps": 90.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://videos.files.wordpress.com/9MDxg6F6/oneplus-ce-5g-video-wallpapers-1_mp4_hd.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 389550,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"moov",
+32,
+2955
+],
+[
+"free",
+2987,
+8
+],
+[
+"mdat",
+2995,
+386555
+]
+],
+"w": 576,
+"h": 1280,
+"s": 1.99,
+"fps": 90.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://videos.files.wordpress.com/EybPIjgx/oneplus-ce-5g-video-wallpapers-2_mp4_hd.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 577659,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"moov",
+32,
+2907
+],
+[
+"free",
+2939,
+8
+],
+[
+"mdat",
+2947,
+574712
+]
+],
+"w": 576,
+"h": 1280,
+"s": 1.99,
+"fps": 90.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://videos.files.wordpress.com/HSN6unue/s22-live-wallpaper-androidsage.com-6.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 24765350,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6362
+],
+[
+"uuid",
+6386,
+11185
+],
+[
+"mdat",
+17571,
+24747779
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 1.58,
+"step": 0.49,
+"move": 22.57,
+"dead": false,
+"far": 11.0,
+"ends": [
+206.5,
+206.2
+],
+"cambi": 0.0,
+"stuck": [
+5,
+77,
+35,
+23
+],
+"end": "EEF6FA,CEE9F2,47ACC5",
+"fp": [
+"0000000400000000000011214fcfcffc",
+"000000000000000020001041cfcf5fbc",
+"00000a0400000400800011214fcfcffc"
+],
+"tones": "EAF7FA,C0E4EF,40A8C2",
+"luma": 0.787,
+"colour": "blue",
+"mix": {
+"teal": 0.095,
+"blue": 0.121
+},
+"first": "394770,17587,K__"
+},
+"https://videos.files.wordpress.com/ZfpWzVq9/oneplus-9-live-wallpapers-androidsage.com-4.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2685607,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2306
+],
+[
+"uuid",
+2330,
+10169
+],
+[
+"free",
+12499,
+21
+],
+[
+"mdat",
+12520,
+2673087
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 2.68,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 161,
+"gap": 35.57,
+"step": 3.33,
+"move": 110.0,
+"dead": false,
+"far": 34.9,
+"ends": [
+178.5,
+185.2
+],
+"cambi": 1.34,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "7AC6DF,7BD3F2,6EC6ED",
+"fp": [
+"30989ccccee662633391b1d14a6a2434",
+"b4b8ee9693f3a3f37373f3e76762cec6",
+"e2f0fc6f63f3f9f9fbfbf3f3f7e7e6ce"
+],
+"tones": "79C6DF,7ACFEF,68BFE9",
+"luma": 0.698,
+"colour": "blue",
+"mix": {
+"teal": 0.021,
+"blue": 0.405
+},
+"first": "60685,12536,K__"
+},
+"https://videos.files.wordpress.com/q1aX0UKl/2041.light_beams_green_light-428w-926h403xiphone.mov": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 13135200,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+13132069
+],
+[
+"moov",
+13132097,
+3103
+]
+],
+"w": 1542,
+"h": 3334,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 28.74,
+"step": 0.503,
+"move": 20.28,
+"dead": false,
+"far": 26.8,
+"ends": [
+63.9,
+38.9
+],
+"cambi": 3.68,
+"stuck": [
+80,
+27,
+40,
+682
+],
+"end": "012418,136940,063723",
+"fp": [
+"bf7fffe7e7e1c1b131f1f1f9f8381e1f",
+"7f3f5f4fece0b0b0307171f0ee0e3e3f",
+"080c0ccce8f0f0f0f0f0f0f0e0c88c0c"
+],
+"tones": "052D1F,1B7A4C,105636",
+"luma": 0.239,
+"colour": "green",
+"mix": {
+"green": 0.232,
+"teal": 0.026
+},
+"first": "368295,36,K__"
+},
+"https://videos.files.wordpress.com/xKUboopp/s22-live-wallpaper-androidsage.com-5.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 25015339,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6346
+],
+[
+"uuid",
+6370,
+5692
+],
+[
+"free",
+12062,
+4498
+],
+[
+"mdat",
+16560,
+24998779
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 1.07,
+"step": 0.54,
+"move": 21.26,
+"dead": false,
+"far": 10.9,
+"ends": [
+181.5,
+181.1
+],
+"cambi": 0.0,
+"stuck": [
+166,
+77,
+0,
+418
+],
+"end": "E5D08D,DAC37B,D1B877",
+"fp": [
+"20040c0400000002060f0703393c78e0",
+"30080c00000000020b07070f19357870",
+"3000080400000002070f0703393c78e0"
+],
+"tones": "E4CE8A,DBC47C,CDB26D",
+"luma": 0.757,
+"colour": "gold",
+"mix": {
+"gold": 0.327
+},
+"first": "688649,16576,K__"
+},
+"https://www.droidviews.com/wp-content/uploads/2019/05/samsung-galaxy-a80-motor.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 17847557,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"moov",
+32,
+3065
+],
+[
+"free",
+3097,
+8
+],
+[
+"wide",
+3105,
+8
+],
+[
+"mdat",
+3113,
+17844444
+]
+],
+"w": 720,
+"h": 1280,
+"s": 10.67,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"https://www.droidviews.com/wp-content/uploads/2019/10/OP7TPROMcLare-LWP.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 427327,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"beam",
+24,
+24
+],
+[
+"moov",
+48,
+1917
+],
+[
+"uuid",
+1965,
+6005
+],
+[
+"free",
+7970,
+4185
+],
+[
+"mdat",
+12155,
+415172
+]
+],
+"w": 540,
+"h": 1170,
+"s": 3.3,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+}
+}
