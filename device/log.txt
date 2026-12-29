@@ -1,3 +1,24 @@
-PASS opens TotalTime: 2672
-PASS home lists brands Wallpapers, Samsung, OPPO, Apple, OnePlus, Xiaomi, New, See all, Browse with no internet, Save the 296 previews that aren't in the app, about 17 MB. This line then goes away., Interactive, 14 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and 
+PASS opens TotalTime: 2839
+PASS home lists brands Wallpapers, Samsung, Sony, Apple, OnePlus, Xiaomi, New, See all, Browse with no internet, Save the 528 previews that aren't in the app, about 36 MB. This line then goes away., Interactive, 25 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and 
 PASS browse shows every wallpaper 
+PASS scrolls the full list to its end 108 flings, 641 frames, median 117 ms, 90% 150 ms, 99% 150 ms
+PASS nothing crashed while scrolling 
+memory after scrolling 83 MB
+PASS search finds nebulae typed nebula, box holds ['nebula'], ['118 wallpapers']
+PASS interactive list 
+PASS interactive page 
+PASS stock: downloads "Blue S curve" 3 s
+PASS stock: plays and moves change 6.75, light 172
+PASS stock_once: downloads "Blue and violet galaxy swirl" 4 s
+PASS stock_once: plays and moves change 4.82, light 50
+PASS stock_webm: downloads "Violet glass ribbon" 3 s
+PASS stock_webm: plays and moves change 4.24, light 189
+PASS apple: downloads "Caribbean at night 2" 6 s
+PASS apple: plays and moves change 24.73, light 95
+PASS apple_2: downloads "Nile Delta" 6 s
+PASS apple_2: plays and moves change 40.44, light 153
+PASS webb: downloads "Red heart of NGC 602" 9 s
+PASS webb: plays and moves change 18.02, light 106
+PASS eso: downloads "Golden star" 11 s
+PASS eso: plays and moves change 0.81, light 165
+PASS noirlab: downloads "Moonrise over Tucson" 7 s
