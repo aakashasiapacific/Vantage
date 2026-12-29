@@ -1,5 +1,5 @@
 name: on a device
-on: { push: { paths: ['tests/**', 'app/**', 'build.sh', 'catalog/catalog.json', '.github/workflows/device.yml'] } }
+on: { workflow_dispatch: { inputs: { ids: { default: '' } } }, push: { paths: ['tests/**', 'app/**', 'build.sh', 'catalog/catalog.json', '.github/workflows/device.yml'] } }
 permissions: { contents: write }
 concurrency: { group: device, cancel-in-progress: true }
 jobs:
@@ -22,6 +22,7 @@ jobs:
       - name: Drive the app
         run: |
           export PATH=$ANDROID_HOME/platform-tools:$PATH; pip -q install numpy pillow; sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg >/dev/null; adb root; sleep 3; adb wait-for-device; adb install -r build/app.apk; adb shell pm grant app.vantage android.permission.POST_NOTIFICATIONS || true
-          cd tests; python3 -u run.py ../device ../${LIST:-catalog/catalog.json} 2>&1 | tee ../device-log.txt
+          cd tests; if [ -n "${{ inputs.ids }}" ]; then python3 -u one.py ../$LIST "${{ inputs.ids }}" 2>&1 | tee ../device-log.txt; exit; fi
+          python3 -u run.py ../device ../${LIST:-catalog/catalog.json} 2>&1 | tee ../device-log.txt
       - if: always()
         run: mkdir -p device; cp device-log.txt device/log.txt || true; tools/catalog/keep.sh "Tried on Android 16" device
