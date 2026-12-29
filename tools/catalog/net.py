@@ -21,6 +21,9 @@ def fetch(url, method='GET', headers=None, limit=None, tries=3, timeout=40):
                 return r.status, dict((k.lower(), v) for k, v in r.headers.items()), r.read(limit) if method != 'HEAD' else b'', r.geturl()
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504) and n + 1 < tries: time.sleep(min(60, float(e.headers.get('Retry-After') or 5*(n+1)))); continue
+            if method == 'HEAD' and e.code in (403, 404, 405) and 'Range' not in h:      # some servers answer this wrongly for a file that is there: ask for its first byte instead
+                c, k, b, u = fetch(url, 'GET', {**(headers or {}), 'Range': 'bytes=0-0'}, 1, tries, timeout)
+                if c in (200, 206): return 200, {**k, 'content-length': k.get('content-range', '').rpartition('/')[2] or k.get('content-length', '0'), 'accept-ranges': 'bytes' if c == 206 else ''}, b'', u
             return e.code, dict((k.lower(), v) for k, v in e.headers.items()), b'', url
         except Exception as e:
             if n + 1 == tries: return 0, {}, str(e).encode(), url
