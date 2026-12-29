@@ -3,7 +3,7 @@ banding, and whether the end meets the start. Results are kept in catalog/checke
 Pictures and videos are looked at in a temporary folder and thrown away."""
 import concurrent.futures as cf, io, json, math, os, re, subprocess, sys, tempfile, time, urllib.parse
 from net import HERE, fetch
-ROOT = os.path.dirname(os.path.dirname(HERE)); STORE = os.path.join(ROOT, 'catalog', 'checked.json')
+ROOT = os.path.dirname(os.path.dirname(HERE)); STORE = os.environ.get('CHECKED') or os.path.join(ROOT, 'catalog', 'checked.json')
 try: import imageio_ffmpeg; FF = imageio_ffmpeg.get_ffmpeg_exe()
 except ImportError: FF = 'ffmpeg'
 import numpy as np
@@ -97,3 +97,14 @@ def run(items, workers=6, minutes=300, redo=lambda r: r.get('status') in (0, 429
     with cf.ThreadPoolExecutor(workers) as ex: list(ex.map(host, todo.values()))
     save(seen); return seen
 def save(seen): t = STORE + '.tmp'; json.dump(dict(sorted(seen.items())), open(t, 'w'), indent=0, ensure_ascii=False); os.replace(t, STORE)
+
+def want(source, lists):
+    """The links of one source that need opening."""
+    r = json.load(open(os.path.join(lists, source + '.json'))); out = []
+    if source == 'binarycores': out = [{'url': x['url'], 'pv': x['pv'], 'whole': True} for x in r]
+    if source == 'apple':
+        for x in r:
+            for k in ('url-1080-H264', 'url-4K-SDR'): out += [{'url': u, 'pv': x.get('previewImage') if k == 'url-1080-H264' else None} for u in x.get(k, [])]
+    return out
+if __name__ == '__main__':
+    source, lists = sys.argv[1:3]; got = run(want(source, lists), minutes=float(sys.argv[3]) if len(sys.argv) > 3 else 300); ok = [r for r in got.values() if r.get('status') in (200, 206) and 'bad' not in r]; print(source, len(got), 'opened,', len(ok), 'good')

@@ -1,0 +1,16 @@
+name: check links
+on: { push: { paths: ['tools/catalog/check.py', '.github/workflows/check.yml'] } }
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { source: [binarycores, apple] } }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg && git fetch -q origin lists && git worktree add -q ../lists FETCH_HEAD
+      - run: |
+          [ -f ../lists/checked-${{ matrix.source }}.json ] && cp ../lists/checked-${{ matrix.source }}.json . || true
+          CHECKED=$PWD/checked-${{ matrix.source }}.json python3 -u tools/catalog/check.py ${{ matrix.source }} ../lists 100
+      - if: always()
+        run: tools/catalog/keep.sh "${{ matrix.source }} links opened" checked-${{ matrix.source }}.json
