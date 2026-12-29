@@ -7,7 +7,7 @@ if src0.endswith('.txt'):      # phone | id | the page that lists it
     P = {}; page = ''
     for n, l in enumerate(open(src0)):
         if l.startswith('@'): page = l[1:].strip()
-        elif '|' in l and l[0] != '#': t, i = [x.strip() for x in l.split('|')[:2]]; P[f'{page}#{n}'] = {'title': t + ' wallpapers', 'site': urllib.parse.urlsplit(page).hostname, 'date': f'{9999-n:04d}', 'links': [f'https://drive.google.com/open?id={i}'], 'phone': t}
+        elif '|' in l and l[0] != '#': t, i = [x.strip() for x in l.split('|')[:2]]; P[f'{page}#{n}'] = {'title': t + ' wallpapers', 'site': urllib.parse.urlsplit(page).hostname, 'date': f'{9999-n:04d}', 'links': [i if i.startswith('https:') else f'https://drive.google.com/open?id={i}'], 'phone': t}
 else: P = json.load(open(src0))
 VID = re.compile(r'\.(mp4|webm|mov|mkv|m4v)$', re.I)
 def save(): json.dump({'files': rows, 'bad': bad}, open(out, 'w'), indent=0, ensure_ascii=False)
@@ -79,7 +79,7 @@ def forge(u, src):
 t0 = time.time(); todo = sorted(P.items(), key=lambda k: k[1]['date'], reverse=True)
 for post, x in todo:
     if not re.search(r'wallpaper|sfondi|sfondo', x['title'], re.I): continue
-    src = {'post': post.split('#')[0], 'title': x['title'], 'site': x['site'], 'date': x['date'], **({'phone': x['phone']} if 'phone' in x else {})}; l = [u for u in x['links'] if re.search(r'drive\.google\.com|sourceforge\.net|appmifile|\.(mp4|webm|mov|zip)(\?|#|$)', u, re.I) and not re.search(r'miui_|ota|factory', u, re.I)]
+    src = {'post': post.split('#')[0], 'title': x['title'], 'site': x['site'], 'date': x['date'], **({'phone': x['phone']} if 'phone' in x else {})}; l = [u for u in x['links'] if re.search(r'drive\.google\.com|sourceforge\.net|appmifile|archive\.org/download|\.(mp4|webm|mov|zip)(\?|#|$)', u, re.I) and not re.search(r'miui_|ota|factory', u if 'phone' not in x else '', re.I)]
     if not l: continue
     print(x['date'], x['site'], x['title'][:90], len(l), flush=True)
     for u in l:
@@ -87,7 +87,7 @@ for post, x in todo:
             m = re.search(r'/folders/([\w-]+)', u); f = re.search(r'/file/d/([\w-]+)|[?&]id=([\w-]+)', u)
             if 'drive.google.com' in u and m: drive(m[1], src)
             elif 'drive.google.com' in u and f: file(direct(f[1] or f[2]), src)
-            elif 'sourceforge.net' in u: forge(u, src)
+            elif 'sourceforge.net/projects' in u: forge(u, src)
             elif 'drive.google' not in u: file(u.split('#')[0].split('?_=')[0], src)
         except Exception as e: bad[u] = f'{type(e).__name__} {e}'[:160]
     save()
