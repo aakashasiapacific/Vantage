@@ -1,4 +1,11 @@
 {
+"galaxy-a31-231b09c8": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 559114,
+"frame": 131.9
+},
 "galaxy-a33-5g-23f198ad": {
 "v": "https://drive.google.com/thumbnail?id=1TVm68k2XqAIbcDRuEC6FxIRwgn7L25Yd&sz=w400",
 "status": 200,
@@ -9,6 +16,20 @@
 889
 ]
 },
+"galaxy-a34-ebfb86b8": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 215549,
+"frame": 156.6
+},
+"galaxy-a35-d69baf08": {
+"v": "frame",
+"keys": 6,
+"at": 3.0,
+"kz": 401844,
+"frame": 210.1
+},
 "galaxy-a36-d5a6b853": {
 "v": "https://drive.google.com/thumbnail?id=1_8cWTXXrrUSQfCU5xpOW7y1WW8C2GSV2&sz=w400",
 "status": 200,
@@ -18,6 +39,27 @@
 400,
 867
 ]
+},
+"galaxy-a41-3e1e3970": {
+"v": "frame",
+"keys": 6,
+"at": 3.0,
+"kz": 417340,
+"frame": 162.0
+},
+"galaxy-a50s-076feaa7": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 337710,
+"frame": 95.2
+},
+"galaxy-a51-5g-41626dba": {
+"v": "frame",
+"keys": 10,
+"at": 2.5,
+"kz": 253466,
+"frame": 147.0
 },
 "galaxy-a51-a55807fd": {
 "v": "https://drive.google.com/thumbnail?id=1209gIF8xG6zO-IkgV7HQBbnvmmQVXJGG&sz=w400",
@@ -39,6 +81,48 @@
 889
 ]
 },
+"galaxy-a52-5g-cfed6a59": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 169182,
+"frame": 134.5
+},
+"galaxy-a52-b2e29005": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 674846,
+"frame": 110.9
+},
+"galaxy-a53-8f82b9b5": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 1251999,
+"frame": 190.5
+},
+"galaxy-a54-3da265a5": {
+"v": "frame",
+"keys": 3,
+"at": 2.0,
+"kz": 209954,
+"frame": 153.7
+},
+"galaxy-a55-00c24c15": {
+"v": "frame",
+"keys": 6,
+"at": 3.0,
+"kz": 334842,
+"frame": 181.4
+},
+"galaxy-a70s-90f0fb8e": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 273400,
+"frame": 113.6
+},
 "galaxy-a71-3516d498": {
 "v": "https://drive.google.com/thumbnail?id=12Kp-z487e6GNPaGgxSYuOVYEUshhcFjO&sz=w400",
 "status": 200,
@@ -49,6 +133,13 @@
 889
 ]
 },
+"galaxy-a71-b88a4bde": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 791177,
+"frame": 166.1
+},
 "galaxy-a71-f572522f": {
 "v": "https://drive.google.com/thumbnail?id=1wk5PEWu8zh67SCtxLQmkoSFQ2_IMzLCl&sz=w400",
 "status": 200,
@@ -58,6 +149,13 @@
 400,
 889
 ]
+},
+"galaxy-a72-ff2a310e": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 447124,
+"frame": 148.1
 },
 "galaxy-a73-3c812c4c": {
 "v": "https://drive.google.com/thumbnail?id=13p8hyI921hgh5VCyHd_Cy8KPuZT8Ri2B&sz=w400",
@@ -109,6 +207,27 @@
 560
 ]
 },
+"galaxy-m30s-3310cad2": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 287698,
+"frame": 156.6
+},
+"galaxy-m31-e4bb63bc": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 490775,
+"frame": 159.3
+},
+"galaxy-m31s-f84c1977": {
+"v": "frame",
+"keys": 41,
+"at": 2.0,
+"kz": 150065,
+"frame": 96.6
+},
 "galaxy-m33-5g-6b52edfc": {
 "v": "https://drive.google.com/thumbnail?id=1sHEyYaZGMm0eX5Bqk7zMfz2j5bX4T-SV&sz=w400",
 "status": 200,
@@ -119,6 +238,13 @@
 893
 ]
 },
+"galaxy-m35-113bc57c": {
+"v": "frame",
+"keys": 10,
+"at": 2.5,
+"kz": 253815,
+"frame": 158.3
+},
 "galaxy-m53-5g-8cee65c6": {
 "v": "https://drive.google.com/thumbnail?id=1-FNtrAT5rwSrtkNyzYfUoGheA1kSYt_b&sz=w400",
 "status": 200,
@@ -128,6 +254,20 @@
 400,
 889
 ]
+},
+"galaxy-m54-fa020fd1": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 328121,
+"frame": 151.9
+},
+"galaxy-m55-c7622661": {
+"v": "frame",
+"keys": 5,
+"at": 2.0,
+"kz": 207384,
+"frame": 150.3
 },
 "galaxy-m56-9612afcf": {
 "v": "https://drive.google.com/thumbnail?id=1F47UYewoPPZyLCrx1ZWMAvG2DHA2UVqy&sz=w400",
@@ -361,7 +501,14 @@
 "frame": 55.7
 },
 "galaxy-z-flip4-68ab5fef": {
-"v": "frame",
+"v": "https://drive.google.com/thumbnail?id=1RbfHfz0uORQkZoubtC0dPvOkmEgxCWJ8&sz=w400",
+"status": 200,
+"pic": 0.6,
+"z": 4365,
+"size": [
+400,
+977
+],
 "keys": 11,
 "at": 5.0,
 "kz": 295741,
@@ -930,6 +1077,48 @@
 1558
 ]
 },
+"miui-11-03c31f44": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 343400,
+"frame": 128.8
+},
+"miui-11-3ea336f4": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 319685,
+"frame": 121.5
+},
+"miui-11-44636594": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 236713,
+"frame": 97.8
+},
+"miui-11-79034c24": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 247530,
+"frame": 114.9
+},
+"miui-11-8c83eae4": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 287722,
+"frame": 88.7
+},
+"miui-11-b1e3c354": {
+"v": "frame",
+"keys": 1,
+"at": 0.0,
+"kz": 350249,
+"frame": 134.3
+},
 "miui-12-48c4d68d": {
 "v": "https://drive.google.com/thumbnail?id=1S1IqazrTDt9lVguHXyfHoi6rYHk6tCsd&sz=w400",
 "status": 200,
@@ -1382,7 +1571,14 @@
 ]
 },
 "pixel-10-pro-fold-2c0b71d2": {
-"v": "frame",
+"v": "https://drive.google.com/thumbnail?id=1TjRP_NIAoKVUfqczZ1EyqYZuSaUaxZS8&sz=w400",
+"status": 200,
+"pic": 7.0,
+"z": 3408,
+"size": [
+400,
+333
+],
 "keys": 126,
 "at": 1.05,
 "kz": 102115,
@@ -1399,7 +1595,14 @@
 ]
 },
 "pixel-10-pro-fold-fb754ae9": {
-"v": "frame",
+"v": "https://drive.google.com/thumbnail?id=1WJQAop16L0eDgjfLPv1L0Zd0aVyS1paA&sz=w400",
+"status": 200,
+"pic": 11.2,
+"z": 3991,
+"size": [
+400,
+333
+],
 "keys": 126,
 "at": 1.05,
 "kz": 302656,
@@ -1496,14 +1699,28 @@
 ]
 },
 "w24-51558877": {
-"v": "frame",
+"v": "https://drive.google.com/thumbnail?id=1AoSyVsvT9O868CrsydCmwLDvyY2EF44T&sz=w400",
+"status": 200,
+"pic": 0.1,
+"z": 1656,
+"size": [
+400,
+400
+],
 "keys": 181,
 "at": 1.52,
 "kz": 86304,
 "frame": 26.0
 },
 "w24-b80c4d66": {
-"v": "frame",
+"v": "https://drive.google.com/thumbnail?id=1E39fINyiEK2ZZTAd8PJI3s9THAGlAc9P&sz=w400",
+"status": 200,
+"pic": 2.3,
+"z": 7641,
+"size": [
+400,
+977
+],
 "keys": 181,
 "at": 1.52,
 "kz": 56445,
@@ -2230,7 +2447,14 @@
 ]
 },
 "xperia-xz3-6d05fda6": {
-"v": "frame",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%20XZ3/cid64/unlocked_000003.jpg",
+"status": 200,
+"pic": 3.7,
+"z": 29412,
+"size": [
+720,
+1440
+],
 "keys": 4,
 "at": 1.94,
 "kz": 178910,
@@ -2255,6 +2479,13 @@
 400,
 400
 ]
+},
+"zenfone-8-1384a485": {
+"v": "frame",
+"keys": 90,
+"at": 2.25,
+"kz": 578258,
+"frame": 124.4
 },
 "zenfone-9-081d456a": {
 "v": "frame",
