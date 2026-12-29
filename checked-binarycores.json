@@ -716,7 +716,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-01.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5976178,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -725,7 +725,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 5976178 of 0 bytes"
+"n": 91,
+"gap": 16.38,
+"step": 0.58,
+"move": 29.23,
+"dead": false,
+"cambi": 1.35,
+"end": "8867BF,6D3190,421B92",
+"fp": [
+"000ec40fe379787c7c7c3d8307c03f38",
+"080e46076339785c5c7c39e303e01f14",
+"e0eec707e3797cdcce6c39e107e00280"
+],
+"tones": "9274C7,6D338F,44209B",
+"luma": 0.354,
+"colour": "purple",
+"mix": {
+"blue": 0.042,
+"purple": 0.298,
+"pink": 0.049
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -744,7 +765,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-02.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5783367,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -753,7 +774,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 5783367 of 0 bytes"
+"n": 91,
+"gap": 18.9,
+"step": 0.534,
+"move": 24.03,
+"dead": false,
+"cambi": 4.64,
+"end": "2C1655,210834,22064B",
+"fp": [
+"000fc00ff375785c5c7c3c8307e01f1c",
+"000f860f333568cc4c6c3d3103f01f3c",
+"c00e0f07333468cece4e341003f01e90"
+],
+"tones": "2E1859,1F0732,23074D",
+"luma": 0.107,
+"colour": "purple",
+"mix": {
+"blue": 0.024,
+"purple": 0.185,
+"pink": 0.012
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -828,7 +870,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-05.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6813161,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -837,7 +879,24 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 6813161 of 0 bytes"
+"n": 181,
+"gap": 17.89,
+"step": 0.957,
+"move": 31.45,
+"dead": false,
+"cambi": 4.81,
+"end": "030507,0D1115,030506",
+"fp": [
+"8431714d3133698e323371b270f0f030",
+"f0867186316154f0546132b0f0300000",
+"002050e8b071d480b2d470b2f0200000"
+],
+"tones": "050C0E,010405,03080B",
+"luma": 0.028,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-06-preview.mp4": {
 "seen": "2026-12-29",
@@ -856,7 +915,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-06.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6503559,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -865,7 +924,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 6503559 of 0 bytes"
+"n": 181,
+"gap": 16.31,
+"step": 0.814,
+"move": 27.9,
+"dead": false,
+"cambi": 4.9,
+"end": "01050A,060D16,000207",
+"fp": [
+"0671f13331f0b271c4f0f0f071717112",
+"031733f13270d41345f0f071f0711312",
+"000070e0f0f0d4b2aad470f070201000"
+],
+"tones": "000810,02070F,000C19",
+"luma": 0.033,
+"colour": "black",
+"mix": {
+"blue": 0.032
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-07-preview.mp4": {
 "seen": "2026-12-29",
@@ -884,7 +962,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-07.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6020513,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -893,7 +971,24 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 6020513 of 0 bytes"
+"n": 181,
+"gap": 17.14,
+"step": 0.615,
+"move": 24.4,
+"dead": false,
+"cambi": 4.84,
+"end": "060402,1A120D,070403",
+"fp": [
+"8e3371d07070d4b280c4d4f071693107",
+"0703717070703000007070705133070f",
+"02002070f070cc96b2f070f0f0301002"
+],
+"tones": "0B0704,040302,0B0704",
+"luma": 0.027,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-08-preview.mp4": {
 "seen": "2026-12-29",
@@ -912,7 +1007,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-08.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 11465038,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -921,7 +1016,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 11465038 of 0 bytes"
+"n": 181,
+"gap": 21.68,
+"step": 0.946,
+"move": 36.97,
+"dead": false,
+"cambi": 4.66,
+"end": "0A1F3E,13223C,071834",
+"fp": [
+"0070f0b270f0f0f04dd4787071f07030",
+"504031f0f071d4960f4d7171d4322203",
+"4020f0e0f0f0d4b292d471f071491707"
+],
+"tones": "081B35,061022,04162E",
+"luma": 0.079,
+"colour": "blue",
+"mix": {
+"blue": 0.124
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-09-preview.mp4": {
 "seen": "2026-12-29",
@@ -940,7 +1054,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-09.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 11379832,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -949,7 +1063,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 11379832 of 0 bytes"
+"n": 181,
+"gap": 20.41,
+"step": 0.786,
+"move": 31.1,
+"dead": false,
+"cambi": 5.32,
+"end": "20140B,2E2016,20130A",
+"fp": [
+"b2f0f0f07170d4b2a844717171e8f082",
+"40e1f171717133333371717171f0d086",
+"c0a17171f07154b0f0f071f071f09086"
+],
+"tones": "1E1107,180D06,21140A",
+"luma": 0.078,
+"colour": "black",
+"mix": {
+"orange": 0.032
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-10-preview.mp4": {
 "seen": "2026-12-29",
@@ -968,7 +1101,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-10.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 11463870,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -977,7 +1110,24 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 11463870 of 0 bytes"
+"n": 181,
+"gap": 25.09,
+"step": 0.96,
+"move": 37.7,
+"dead": false,
+"cambi": 3.67,
+"end": "202028,25252E,1C1B23",
+"fp": [
+"0171e8a8b2e8b2b2b070f0f0b2e8f094",
+"080571e83171d09696717170f0f03114",
+"00320671b270d4b292d47171710b1180"
+],
+"tones": "1F1F26,17171B,28272F",
+"luma": 0.127,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-11-preview.mp4": {
 "seen": "2026-12-29",
@@ -996,7 +1146,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-11.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 7753034,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -1005,7 +1155,24 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 7753034 of 0 bytes"
+"n": 181,
+"gap": 20.8,
+"step": 0.736,
+"move": 26.0,
+"dead": false,
+"cambi": 4.76,
+"end": "050507,18161A,040304",
+"fp": [
+"0671e8693369b2f0b2b0f0f051697140",
+"040f71e87171d4b270f0f0b0f0707090",
+"0020d4f0f070d49696d470f0f0601000"
+],
+"tones": "0F1013,0A0A0C,0E0C0F",
+"luma": 0.052,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-12-preview.mp4": {
 "seen": "2026-12-29",
@@ -1024,7 +1191,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-12.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 11556374,
 "type": "video/quicktime",
 "w": 1404,
 "h": 3040,
@@ -1033,7 +1200,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 11556374 of 0 bytes"
+"n": 181,
+"gap": 19.7,
+"step": 1.421,
+"move": 47.25,
+"dead": false,
+"cambi": 4.59,
+"end": "121D22,1A252A,131D21",
+"fp": [
+"c4f0f0d43071e0c4b2f0e8f0f0f0f008",
+"cc8271c4316950f0556170b0f0320000",
+"ccb255e8b271f0ccf0d471b2f0000000"
+],
+"tones": "121E23,070F12,0B1216",
+"luma": 0.076,
+"colour": "black",
+"mix": {
+"blue": 0.021
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-12-series/live/apple-iphone-12-series-live-13-preview.mp4": {
 "seen": "2026-12-29",
@@ -1276,7 +1462,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6182166,
 "type": "video/mp4",
 "w": 1176,
 "h": 2544,
@@ -1285,7 +1471,30 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 6182166 of 0 bytes"
+"n": 149,
+"gap": 0.94,
+"step": 3.475,
+"move": 64.98,
+"dead": false,
+"cambi": 11.74,
+"end": "4AA1A5,2A3F60,514A7F",
+"fp": [
+"0301010180c0603133f9fcfeffff4f37",
+"fffffffffefcf8f23060c08000000000",
+"0301010180c0603133f9fcfeffff6f37"
+],
+"tones": "59BA9A,313E5E,8B486F",
+"luma": 0.41,
+"colour": "pink",
+"mix": {
+"green": 0.071,
+"teal": 0.062,
+"blue": 0.078,
+"purple": 0.014,
+"pink": 0.098
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -1304,7 +1513,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-02.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5054303,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1313,7 +1522,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 5054303 of 0 bytes"
+"n": 180,
+"gap": 27.22,
+"step": 0.425,
+"move": 16.52,
+"dead": false,
+"cambi": 5.6,
+"end": "1E0123,610F4F,31052D",
+"fp": [
+"9f7ffffefcf838800050f0f0f0f0c800",
+"7fdf5f3e3e0e0830303070f0f0f8c800",
+"e0e0c8ccf8f8f8f8f8f8f8f8f8e8c8e0"
+],
+"tones": "30053C,43083E,300431",
+"luma": 0.105,
+"colour": "purple",
+"mix": {
+"red": 0.017,
+"purple": 0.145,
+"pink": 0.067
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -1332,7 +1562,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-03.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13325330,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1341,7 +1571,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 13325330 of 0 bytes"
+"n": 180,
+"gap": 34.73,
+"step": 0.73,
+"move": 28.99,
+"dead": false,
+"cambi": 2.68,
+"end": "301400,916301,4C2900",
+"fp": [
+"ff9f0f0f0e8ce4e0e4c2e0f0f0f0f0e8",
+"0f0f0f0f0f076ee8f0f0f0f0f0f0e8cc",
+"0d84cccce8f0f0f0f0f0f0f0e0cccc8c"
+],
+"tones": "683505,6F3C01,643D01",
+"luma": 0.26,
+"colour": "orange",
+"mix": {
+"red": 0.019,
+"orange": 0.264,
+"gold": 0.119
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-04-preview.mp4": {
 "seen": "2026-12-29",
@@ -1360,7 +1611,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-04.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 11321114,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1369,7 +1620,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 11321114 of 0 bytes"
+"n": 180,
+"gap": 19.93,
+"step": 0.449,
+"move": 14.27,
+"dead": false,
+"cambi": 5.47,
+"end": "00042A,0E296D,040E3E",
+"fp": [
+"00000080c0e0f0e0e0f0f0f0f0e0e040",
+"00000080c0a0e0f0f0f0f0f0f0e0c000",
+"000084e0e0f0f0f0f0f0f0f0e0e08000"
+],
+"tones": "071548,07174C,05103D",
+"luma": 0.087,
+"colour": "blue",
+"mix": {
+"blue": 0.238
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-05-preview.mp4": {
 "seen": "2026-12-29",
@@ -1388,7 +1658,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-05.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13481715,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1397,7 +1667,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 13481715 of 0 bytes"
+"n": 180,
+"gap": 29.86,
+"step": 0.472,
+"move": 20.02,
+"dead": false,
+"cambi": 3.28,
+"end": "002231,108C8D,043C49",
+"fp": [
+"feffffcfeff3f3f2f2f0e0e0e0c08101",
+"3fbfcfcfe8f1f1f1f0f0f0e080c08100",
+"0e0e8eccc8f0f0f0f0f0f0f0e0c88808"
+],
+"tones": "012C34,138884,083D3F",
+"luma": 0.234,
+"colour": "teal",
+"mix": {
+"green": 0.036,
+"teal": 0.165,
+"blue": 0.11
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-06-preview.mp4": {
 "seen": "2026-12-29",
@@ -1416,7 +1707,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-06.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13422749,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1425,7 +1716,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 13422749 of 0 bytes"
+"n": 180,
+"gap": 19.93,
+"step": 0.354,
+"move": 14.24,
+"dead": false,
+"cambi": 4.98,
+"end": "00111E,0A4650,021F2A",
+"fp": [
+"feffbfcfe7e7e7e7e3e0e0e0e0c08000",
+"5f0f8fcde0e1e1e1e0e0e0e080c08000",
+"0048c0c8e0e0e0e0e0e0e0f0e0c84800"
+],
+"tones": "001620,09474C,052A34",
+"luma": 0.135,
+"colour": "teal",
+"mix": {
+"green": 0.02,
+"teal": 0.098,
+"blue": 0.064
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-07-preview.mp4": {
 "seen": "2026-12-29",
@@ -1444,7 +1756,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-07.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2965999,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1453,7 +1765,27 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 2965999 of 0 bytes"
+"n": 180,
+"gap": 25.25,
+"step": 0.341,
+"move": 13.14,
+"dead": false,
+"cambi": 5.95,
+"end": "0F0012,46083C,21021F",
+"fp": [
+"2f5ffffefcf8b0000010f0f0f070485c",
+"1f3f5f7e3c5a08703070f0f0f0f8080c",
+"0e0c0c0c78f0f8f8f8f8f8f0f8481c1c"
+],
+"tones": "1D012B,280230,1F0128",
+"luma": 0.064,
+"colour": "purple",
+"mix": {
+"purple": 0.109,
+"pink": 0.027
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-08-preview.mp4": {
 "seen": "2026-12-29",
@@ -1472,7 +1804,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-08.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 9618444,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1481,7 +1813,27 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 9618444 of 0 bytes"
+"n": 180,
+"gap": 21.85,
+"step": 0.365,
+"move": 13.98,
+"dead": false,
+"cambi": 5.44,
+"end": "1A0300,571E01,2B0A00",
+"fp": [
+"0103070706cce4f0f8e6e0e0e0e0e0e0",
+"0103070707876fe7e0e0e0e0e0e0e0c8",
+"480004c0e0e0e0e0e0e0e0e0e0c80c00"
+],
+"tones": "391100,390F00,371100",
+"luma": 0.106,
+"colour": "orange",
+"mix": {
+"red": 0.064,
+"orange": 0.126
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-09-preview.mp4": {
 "seen": "2026-12-29",
@@ -1500,7 +1852,7 @@
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-13-series/live/apple-iphone-13-series-live-09.mov": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13404317,
 "type": "video/quicktime",
 "w": 1542,
 "h": 3334,
@@ -1509,7 +1861,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 13404317 of 0 bytes"
+"n": 180,
+"gap": 22.78,
+"step": 0.695,
+"move": 23.18,
+"dead": false,
+"cambi": 4.65,
+"end": "060D3A,234E95,0D2054",
+"fp": [
+"00000000c0e0e0e0e0f0f0f0f0e0cc08",
+"000000008080c8f0f0f0f0f0f0e8cc04",
+"0c0a0ccce8f0f0f0f0f0f0f0e0cc8c0c"
+],
+"tones": "0C1D62,132A6F,0C1E56",
+"luma": 0.141,
+"colour": "blue",
+"mix": {
+"blue": 0.326
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/apple/apple-iphone-6s/live/apple-iphone-6s-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -1808,7 +2179,7 @@
 "https://binarycores.com/stock-wallpapers/asus/asus-rog-phone-9-fe/live/rog-phone-9-fe-particle-burst-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 46711352,
 "type": "video/mp4",
 "w": 2400,
 "h": 2400,
@@ -1817,12 +2188,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 46711352 of 0 bytes"
+"n": 450,
+"gap": 6.8,
+"step": 8.691,
+"move": 172.23,
+"dead": false,
+"cambi": 7.01,
+"end": "010102,080C0E,010101",
+"fp": [
+"262444c868e0e0f8f8ecec646c260600",
+"5030b0f1f1f0fcf0f0d0d838282a6262",
+"0828283270f0d8f8f0f0697020480101"
+],
+"tones": "0D0504,261713,0A0404",
+"luma": 0.054,
+"colour": "black",
+"mix": {
+"red": 0.012,
+"orange": 0.016
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/google-pixel-10-pro-fold/live/bc-live-1902-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1718611,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1831,12 +2222,29 @@
 "codec": "h264",
 "pix": null,
 "hdr": false,
-"bad": "sent 1718611 of 0 bytes"
+"n": 126,
+"gap": 71.27,
+"step": 2.627,
+"move": 79.05,
+"dead": false,
+"cambi": 12.07,
+"end": "464F43,63705F,636F5F",
+"fp": [
+"303070f0f0e0e0c0c081010000008088",
+"d0707070f0f0f1e3e9dccc9c9cbcbc3c",
+"cfef6fefe7e3e1e1c9868e9e9e3e3e3c"
+],
+"tones": "606A5D,74806F,546051",
+"luma": 0.414,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/google-pixel-10-pro-fold/live/bc-live-1902-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1662062,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1845,12 +2253,29 @@
 "codec": "h264",
 "pix": null,
 "hdr": false,
-"bad": "sent 1662062 of 0 bytes"
+"n": 126,
+"gap": 90.63,
+"step": 3.354,
+"move": 100.45,
+"dead": false,
+"cambi": 7.79,
+"end": "697667,8C9C88,8C9A88",
+"fp": [
+"347070f0f0e0e0e0c08100000000808c",
+"d0707070f0f0f1e3e9dccc9c9cbcbc3c",
+"cfef6fefe7e3e1e1c9868e9e9e3e3e3c"
+],
+"tones": "8B9787,A1AE9C,7D8A78",
+"luma": 0.584,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/google-pixel-10-pro-fold/live/bc-live-1902-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1649194,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1859,12 +2284,31 @@
 "codec": "h264",
 "pix": null,
 "hdr": false,
-"bad": "sent 1649194 of 0 bytes"
+"n": 126,
+"gap": 65.1,
+"step": 2.123,
+"move": 64.65,
+"dead": false,
+"cambi": 13.97,
+"end": "424956,49505E,2C313B",
+"fp": [
+"30303030787070707070707030303030",
+"3e7c7c7c787c78742428301010101819",
+"7979fbfbf3f3e5666e6c383038301818"
+],
+"tones": "3C4350,6B7486,2D323B",
+"luma": 0.305,
+"colour": "grey",
+"mix": {
+"blue": 0.044
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/google-pixel-10-pro-fold/live/bc-live-1902-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1760549,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1873,12 +2317,29 @@
 "codec": "h264",
 "pix": null,
 "hdr": false,
-"bad": "sent 1760549 of 0 bytes"
+"n": 126,
+"gap": 94.0,
+"step": 2.824,
+"move": 87.72,
+"dead": false,
+"cambi": 9.8,
+"end": "656E7D,6E7787,49505C",
+"fp": [
+"70707070f8f0f0f0f0f0f07070707070",
+"3e7c7c7c787c78742438301010101819",
+"7979fbfbf3f3e5666e6c383038301818"
+],
+"tones": "5F6877,98A1B6,484F5A",
+"luma": 0.449,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/pixel-11-pro-fold/live/bc-live-479-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5598818,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1887,12 +2348,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5598818 of 0 bytes"
+"n": 92,
+"gap": 58.3,
+"step": 3.723,
+"move": 131.54,
+"dead": false,
+"cambi": 1.88,
+"end": "42484E,3C4248,5A6167",
+"fp": [
+"c7c7c78e97274f9f3fefffbfbffbe0e4",
+"2e0f47070f0e1227c797efaf9f9f85c5",
+"0f4f4f07070f1f1b175757a797cec24c"
+],
+"tones": "22262D,31353C,6A7078",
+"luma": 0.266,
+"colour": "grey",
+"mix": {
+"blue": 0.018
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/pixel-11-pro-fold/live/bc-live-479-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2941115,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1901,12 +2381,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 2941115 of 0 bytes"
+"n": 92,
+"gap": 32.03,
+"step": 2.207,
+"move": 76.58,
+"dead": false,
+"cambi": 6.69,
+"end": "27272B,242427,333438",
+"fp": [
+"c7c7878e97274f9f2fef6fbf3b7b6064",
+"2e0f47070f0e1227c7976faf9f9f85c5",
+"0f4f0f07070f0f1b175757a797cec24c"
+],
+"tones": "131518,1B1C20,3A3C40",
+"luma": 0.145,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/pixel-11-pro-fold/live/bc-live-479-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2630344,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1915,12 +2412,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 2630344 of 0 bytes"
+"n": 97,
+"gap": 16.77,
+"step": 3.238,
+"move": 84.12,
+"dead": false,
+"cambi": 5.29,
+"end": "51584C,5F675F,888D79",
+"fp": [
+"8f8f060e161c1d1f1f1f3f3b7b7df5c9",
+"c787c6968e9c0d1f1f1f1f3d3e6f67eb",
+"c78f86860e0c0d8f0f0f3e3f3f6febc7"
+],
+"tones": "28332F,343E39,909479",
+"luma": 0.33,
+"colour": "grey",
+"mix": {
+"green": 0.021
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/google/pixel-11-pro-fold/live/bc-live-479-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1470164,
 "type": "video/mp4",
 "w": 2650,
 "h": 2208,
@@ -1929,12 +2445,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1470164 of 0 bytes"
+"n": 97,
+"gap": 8.73,
+"step": 1.681,
+"move": 44.49,
+"dead": false,
+"cambi": 12.46,
+"end": "253028,2C3932,404B40",
+"fp": [
+"8f0f0e0e0e1c1d1f1f1f3b397479e5c9",
+"c7c7c6868e8c0d1f1f1f1f3c3e6a69e1",
+"c78786860e0c0d8f0f0f3e3b39656ac2"
+],
+"tones": "111D17,17231D,454E40",
+"luma": 0.171,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/honor/honor-magic-v6/live/bc-live-1819-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5126246,
 "type": "video/mp4",
 "w": 1080,
 "h": 2424,
@@ -1943,12 +2476,33 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5126246 of 0 bytes"
+"n": 211,
+"gap": 1.4,
+"step": 4.679,
+"move": 151.74,
+"dead": false,
+"cambi": 10.14,
+"end": "020508,282E3C,04060B",
+"fp": [
+"202020000040f0f078beeffb3f8fa228",
+"000080c0f0f8fcf9e8d8fcfeffffffff",
+"000000000040f0f078beeffb3f97a3b0"
+],
+"tones": "6C2926,72413A,1B1726",
+"luma": 0.219,
+"colour": "red",
+"mix": {
+"red": 0.132,
+"orange": 0.051,
+"blue": 0.029
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/honor/honor-magic8-pro/live/bc-live-789-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 918747,
 "type": "video/mp4",
 "w": 1256,
 "h": 2808,
@@ -1957,12 +2511,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 918747 of 0 bytes"
+"n": 90,
+"gap": 63.11,
+"step": 2.597,
+"move": 78.77,
+"dead": false,
+"cambi": 8.84,
+"end": "324E6F,5F84A9,5F7384",
+"fp": [
+"ddbcdcfdffbebebc8c9c9ebf7fffffff",
+"fcfcfcfcfcfcf8f9faf0f8fc7efeffff",
+"9cfcfcfcfcfcfcf9f3f7f4f878fcfcfe"
+],
+"tones": "3B5575,738CAE,4D5664",
+"luma": 0.397,
+"colour": "blue",
+"mix": {
+"blue": 0.159
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/honor/honor-magic8-pro/live/bc-live-789-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 841040,
 "type": "video/mp4",
 "w": 1256,
 "h": 2808,
@@ -1971,12 +2544,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 841040 of 0 bytes"
+"n": 90,
+"gap": 72.34,
+"step": 2.609,
+"move": 79.23,
+"dead": false,
+"cambi": 8.37,
+"end": "8B4E2B,BC8663,89776A",
+"fp": [
+"cd9c9cbdbfbebefc8c9c9ebf7fffffff",
+"fcfcfcfcfcfcf8f9fbf0f8fc7efeffff",
+"fcfcfcfcfcfcfdf9f3f7f4f878fcfcfe"
+],
+"tones": "865234,BB8F70,705F55",
+"luma": 0.454,
+"colour": "orange",
+"mix": {
+"orange": 0.216
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/honor/honor-magic8-pro/live/bc-live-789-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 901953,
 "type": "video/mp4",
 "w": 1256,
 "h": 2808,
@@ -1985,7 +2577,26 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 901953 of 0 bytes"
+"n": 90,
+"gap": 69.99,
+"step": 2.558,
+"move": 78.71,
+"dead": false,
+"cambi": 8.43,
+"end": "4A7540,7EA96D,6F8373",
+"fp": [
+"8dbcdcbdbfbebebcac9cbebfffffffff",
+"fcfcfcfcfcfcf8f9f2f0f8fc7efeffff",
+"fcfcfcfcfcfcfcf9f3f7e4f878fcfeff"
+],
+"tones": "4A6D3E,86A677,5C655A",
+"luma": 0.448,
+"colour": "green",
+"mix": {
+"green": 0.12
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-11/live/oneplus-11-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -2004,7 +2615,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-11/live/oneplus-11-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 9621923,
 "type": "video/mp4",
 "w": 1440,
 "h": 3216,
@@ -2013,7 +2624,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 9621923 of 0 bytes"
+"n": 190,
+"gap": 124.56,
+"step": 9.47,
+"move": 188.33,
+"dead": false,
+"cambi": 2.29,
+"end": "2F5D61,9EBEBA,649592",
+"fp": [
+"8080c0800000200d0301000101000000",
+"a3f3f3f3f792fefefefe7e7ef6e7c7c7",
+"7cfc3e7e1ec6fcfeff3f7efef6e7cf8f"
+],
+"tones": "3A7476,B5CFCB,578986",
+"luma": 0.55,
+"colour": "teal",
+"mix": {
+"teal": 0.151
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-11/live/oneplus-11-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -2032,7 +2662,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-11/live/oneplus-11-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 8955466,
 "type": "video/mp4",
 "w": 1440,
 "h": 3216,
@@ -2041,12 +2671,31 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 8955466 of 0 bytes"
+"n": 190,
+"gap": 143.18,
+"step": 8.375,
+"move": 174.72,
+"dead": false,
+"cambi": 2.88,
+"end": "7034B1,BD94EA,9B61E2",
+"fp": [
+"008080800000202d0301010303034504",
+"a3f3f3f3f792fefefefe7c7ef6e7c7c7",
+"7cfc7efe1ee6fcfeff3f7efef6e7cf8f"
+],
+"tones": "8E42D2,CDA7ED,9857DA",
+"luma": 0.542,
+"colour": "purple",
+"mix": {
+"purple": 0.421
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15/live/bc-live-909-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1006357,
 "type": "video/mp4",
 "w": 1272,
 "h": 2800,
@@ -2055,12 +2704,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1006357 of 0 bytes"
+"n": 111,
+"gap": 52.64,
+"step": 3.045,
+"move": 73.24,
+"dead": false,
+"cambi": 8.39,
+"end": "4D2240,7F5475,9A7596",
+"fp": [
+"e0c0808080808081c3e7f1debf3f3f3f",
+"fff8e0c08008102020a0b0b0bccee7f8",
+"fffce0c08410204040a0a0b0d8cee3fc"
+],
+"tones": "4B1F3F,774D6E,946F8F",
+"luma": 0.351,
+"colour": "pink",
+"mix": {
+"pink": 0.141
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15/live/bc-live-909-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1138151,
 "type": "video/mp4",
 "w": 1272,
 "h": 2800,
@@ -2069,12 +2737,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1138151 of 0 bytes"
+"n": 111,
+"gap": 52.45,
+"step": 3.062,
+"move": 74.27,
+"dead": false,
+"cambi": 5.31,
+"end": "294F21,5F8054,7E9D72",
+"fp": [
+"e0c0808080808282c3e7f1debf3f3f3f",
+"fff8e0c08008102020a0b0b0bccee7f8",
+"fffce0c08410204040a0a0b0d8cee3fc"
+],
+"tones": "274D1E,58784D,78966D",
+"luma": 0.398,
+"colour": "green",
+"mix": {
+"green": 0.153
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15/live/bc-live-909-20261014-3-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 581335,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2083,12 +2770,31 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 581335 of 0 bytes"
+"n": 116,
+"gap": 49.73,
+"step": 2.868,
+"move": 66.75,
+"dead": false,
+"cambi": 2.77,
+"end": "182651,3F4C87,676F9F",
+"fp": [
+"e0c0808080848282c1e3f1de9f3f3f3f",
+"fff8e0c08108102060a0b0b09ccee7f8",
+"fffce0c08410204040e0a0b0d8cee3fc"
+],
+"tones": "16224E,3A447E,636A96",
+"luma": 0.284,
+"colour": "blue",
+"mix": {
+"blue": 0.221
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15/live/bc-live-909-20261014-4-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 555173,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2097,12 +2803,31 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 555173 of 0 bytes"
+"n": 116,
+"gap": 50.86,
+"step": 2.959,
+"move": 68.6,
+"dead": false,
+"cambi": 2.43,
+"end": "4B2133,7B5167,98738A",
+"fp": [
+"e0c0808082828181c3e3f1de9f3f3f3f",
+"fff8e0c08008102060a0b0b09ccee7f8",
+"fffce0c08410204040e0a0b0d8cef3fc"
+],
+"tones": "481E32,72495E,906D82",
+"luma": 0.335,
+"colour": "pink",
+"mix": {
+"pink": 0.135
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15/live/bc-live-909-20261014-5-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 688844,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2111,12 +2836,31 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 688844 of 0 bytes"
+"n": 116,
+"gap": 50.1,
+"step": 2.95,
+"move": 68.34,
+"dead": false,
+"cambi": 1.34,
+"end": "533818,8C683F,A18568",
+"fp": [
+"e0c08080828383c3c1e7f1de9f3f3f3f",
+"fff8e0c08008102060a0b0b09ccee7f8",
+"fffce0c08490204040e0a0b0d8cef3fc"
+],
+"tones": "4F3517,825F38,9A7F62",
+"luma": 0.382,
+"colour": "orange",
+"mix": {
+"orange": 0.234
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15t/live/bc-live-913-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1757696,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2125,12 +2869,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1757696 of 0 bytes"
+"n": 161,
+"gap": 22.54,
+"step": 3.172,
+"move": 97.98,
+"dead": false,
+"cambi": 0.0,
+"end": "412E2C,A88A88,C8B7B4",
+"fp": [
+"00010386610301c00000000000000000",
+"010101010101010184050730c0000000",
+"0100030306060c18279c304081010103"
+],
+"tones": "402D2C,AD8E8D,DAC9C8",
+"luma": 0.536,
+"colour": "red",
+"mix": {
+"red": 0.056
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15t/live/bc-live-913-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1905531,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2139,12 +2902,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1905531 of 0 bytes"
+"n": 161,
+"gap": 21.23,
+"step": 3.116,
+"move": 99.81,
+"dead": false,
+"cambi": 0.0,
+"end": "263719,839E62,B7C89D",
+"fp": [
+"00010306610303c00000000000000000",
+"0101010101010101040d0710c0000000",
+"0301030307060c18679c304080010101"
+],
+"tones": "243418,85A165,C5D5AA",
+"luma": 0.517,
+"colour": "green",
+"mix": {
+"green": 0.125
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-15t/live/bc-live-913-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1760256,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2153,12 +2935,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1760256 of 0 bytes"
+"n": 161,
+"gap": 20.81,
+"step": 3.083,
+"move": 98.33,
+"dead": false,
+"cambi": 0.01,
+"end": "3B3126,A1907D,C6BCAF",
+"fp": [
+"00010306610103c00000000000000000",
+"010101010101010184050730c0000000",
+"0101030307060c18279c304081010101"
+],
+"tones": "382F24,A59380,D6CDC1",
+"luma": 0.533,
+"colour": "orange",
+"mix": {
+"orange": 0.066
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-16/live/oneplus-16-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3556439,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2167,12 +2968,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3556439 of 0 bytes"
+"n": 180,
+"gap": 47.17,
+"step": 1.051,
+"move": 31.81,
+"dead": false,
+"cambi": 9.01,
+"end": "040D1B,66564C,362822",
+"fp": [
+"00000000020c183061e2800000000000",
+"000000063c7cf8e1c284000000000080",
+"000000073c7cf9f0c280808000000084"
+],
+"tones": "040D1B,564949,2B1F1A",
+"luma": 0.162,
+"colour": "orange",
+"mix": {
+"orange": 0.054,
+"blue": 0.026
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-16/live/oneplus-16-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3407074,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2181,12 +3002,33 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3407074 of 0 bytes"
+"n": 180,
+"gap": 43.75,
+"step": 0.979,
+"move": 29.52,
+"dead": false,
+"cambi": 5.95,
+"end": "050D1A,694845,391D21",
+"fp": [
+"00000000020c183061e2a00000000000",
+"000000061c7cf9f1c284808000000080",
+"000000061c7cf9f0c2c0808000000084"
+],
+"tones": "050C1A,5A3C3F,2E161A",
+"luma": 0.147,
+"colour": "red",
+"mix": {
+"red": 0.065,
+"orange": 0.025,
+"blue": 0.03
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-16/live/oneplus-16-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3573631,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2195,7 +3037,26 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3573631 of 0 bytes"
+"n": 180,
+"gap": 48.92,
+"step": 1.028,
+"move": 32.28,
+"dead": false,
+"cambi": 8.26,
+"end": "040E1C,43547F,1B2543",
+"fp": [
+"00000000000c183061e2800000000000",
+"000000061c7cf9f1c284808000000080",
+"000000071c7cf9f0c2c0808000000084"
+],
+"tones": "030D1B,3A476F,151C35",
+"luma": 0.149,
+"colour": "blue",
+"mix": {
+"blue": 0.108
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -2242,7 +3103,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 29467201,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2251,7 +3112,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 29467201 of 0 bytes"
+"n": 360,
+"gap": 15.13,
+"step": 0.279,
+"move": 12.99,
+"dead": false,
+"cambi": 5.31,
+"end": "C9C7DB,7D87B8,243859",
+"fp": [
+"decee37b7ffefcfcffff7f3edfcfdbf9",
+"e6e3f3f9fffcfcfeffffff3fdccdebf1",
+"e3e3b1f9ffdcfcfe7fffff7f5fdfdbf3"
+],
+"tones": "C8C6DB,7581B0,1F3351",
+"luma": 0.497,
+"colour": "blue",
+"mix": {
+"blue": 0.128
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -2270,7 +3150,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-03.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 30666202,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2279,7 +3159,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 30666202 of 0 bytes"
+"n": 540,
+"gap": 15.16,
+"step": 0.202,
+"move": 14.06,
+"dead": false,
+"cambi": 5.34,
+"end": "C9C7DB,7D87B8,243859",
+"fp": [
+"decee37b7ffefcfcffff7f3edfcfdbe9",
+"e6e3f1f9fffcfcfeffffff3fdccdebf1",
+"e3e3b1f9ffdcfcfe7fffff7f5fdfdbf3"
+],
+"tones": "C8C6DB,7581B0,1F3351",
+"luma": 0.497,
+"colour": "blue",
+"mix": {
+"blue": 0.128
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-04-preview.mp4": {
 "seen": "2026-12-29",
@@ -2298,7 +3197,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-04.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 29355631,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2307,7 +3206,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 29355631 of 0 bytes"
+"n": 360,
+"gap": 10.91,
+"step": 0.432,
+"move": 20.53,
+"dead": false,
+"cambi": 0.06,
+"end": "8EA0CC,9EADCC,AFA6A9",
+"fp": [
+"cfcf8f9e7e7ffefdf1e1874d11111120",
+"464ccc9ebfbf3cfff2e0851d30020800",
+"0c4c1c9e1fffffffe6c4060d79f1e104"
+],
+"tones": "8D9FCC,9EAECC,ABA2A8",
+"luma": 0.652,
+"colour": "blue",
+"mix": {
+"blue": 0.139
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-05-preview.mp4": {
 "seen": "2026-12-29",
@@ -2326,7 +3244,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-05.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 30312107,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2335,7 +3253,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 30312107 of 0 bytes"
+"n": 540,
+"gap": 10.93,
+"step": 0.313,
+"move": 22.58,
+"dead": false,
+"cambi": 0.07,
+"end": "8EA0CC,9EADCC,AFA6A9",
+"fp": [
+"4fcf8f9e7e7ffefdf1e1874d11111120",
+"464ccc9cbfbf3cfff2e0851d30020800",
+"0c4c1c9e1fffffffe684060d79f1e104"
+],
+"tones": "8D9FCC,9EAECD,ABA2A8",
+"luma": 0.652,
+"colour": "blue",
+"mix": {
+"blue": 0.139
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-06-preview.mp4": {
 "seen": "2026-12-29",
@@ -2354,7 +3291,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-06.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 29624420,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2363,7 +3300,28 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 29624420 of 0 bytes"
+"n": 360,
+"gap": 21.5,
+"step": 0.437,
+"move": 20.2,
+"dead": false,
+"cambi": 4.13,
+"end": "DFACD1,8A78AF,322E62",
+"fp": [
+"c0c1c141e1e1303c3eef3e7e7efec7c7",
+"04c3c7e36161ec6c6efeff1fffff3f7f",
+"62e1e1e1e0e6cfcbe7feffffffa77f3f"
+],
+"tones": "E7ACCF,967FB3,352E63",
+"luma": 0.507,
+"colour": "blue",
+"mix": {
+"blue": 0.101,
+"purple": 0.033,
+"pink": 0.078
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-07-preview.mp4": {
 "seen": "2026-12-29",
@@ -2382,7 +3340,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-07.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 32335569,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2391,7 +3349,28 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 32335569 of 0 bytes"
+"n": 541,
+"gap": 21.51,
+"step": 0.311,
+"move": 21.36,
+"dead": false,
+"cambi": 4.05,
+"end": "DFACD1,8A78B0,322E62",
+"fp": [
+"c0c0c141e1e1303c3eef3e7e7efec7c7",
+"04c3c7e36161ec6c6efeff1fffff7f7f",
+"60e1e1e1e0e6cfcbe7feffffffa77f3f"
+],
+"tones": "E7ACCF,967FB3,352E63",
+"luma": 0.507,
+"colour": "blue",
+"mix": {
+"blue": 0.101,
+"purple": 0.033,
+"pink": 0.078
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-08-preview.mp4": {
 "seen": "2026-12-29",
@@ -2410,7 +3389,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-08.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 29813271,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2419,7 +3398,27 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 29813271 of 0 bytes"
+"n": 360,
+"gap": 17.69,
+"step": 0.766,
+"move": 35.52,
+"dead": false,
+"cambi": 2.69,
+"end": "B86C80,BB6D8D,7D2E3D",
+"fp": [
+"7078381c088cf2fcfc78040080000000",
+"7078181808c8f0f4fc18260808000000",
+"7038180888c8f0f0f0560e0302000000"
+],
+"tones": "B76B7F,BF7593,813241",
+"luma": 0.458,
+"colour": "pink",
+"mix": {
+"red": 0.1,
+"pink": 0.185
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-09-preview.mp4": {
 "seen": "2026-12-29",
@@ -2438,7 +3437,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-7-pro/live/oneplus-7-pro-live-09.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 30343377,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -2447,7 +3446,27 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 30343377 of 0 bytes"
+"n": 540,
+"gap": 17.66,
+"step": 0.543,
+"move": 37.78,
+"dead": false,
+"cambi": 2.65,
+"end": "B86C7F,BB6D8D,7D2E3D",
+"fp": [
+"7078381c088cf2fcfc78040080000000",
+"7078181808c8f0f4fc18260808000000",
+"7038180888c8f0f0f0560e0302000000"
+],
+"tones": "B76B7F,BF7593,813241",
+"luma": 0.458,
+"colour": "pink",
+"mix": {
+"red": 0.099,
+"pink": 0.185
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-8-pro/live/oneplus-8-pro-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -2564,7 +3583,7 @@
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-turbo-6-series/live/bc-live-1948-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1350017,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2573,12 +3592,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1350017 of 0 bytes"
+"n": 70,
+"gap": 91.34,
+"step": 6.381,
+"move": 186.4,
+"dead": false,
+"cambi": 2.2,
+"end": "242F18,809968,B8C6A6",
+"fp": [
+"ffffff9f833c3f01013f7f0ff3fffefe",
+"0c070ffef28cfefefefefefcc23e7e7e",
+"08fbfefcf08cfefefefefef8e61e3e3c"
+],
+"tones": "242D19,52683D,A7B993",
+"luma": 0.404,
+"colour": "green",
+"mix": {
+"green": 0.097
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oneplus/oneplus-turbo-6-series/live/bc-live-1948-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1162105,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2587,12 +3625,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1162105 of 0 bytes"
+"n": 70,
+"gap": 88.48,
+"step": 6.116,
+"move": 177.79,
+"dead": false,
+"cambi": 4.34,
+"end": "1B182F,706898,A9A6C5",
+"fp": [
+"ffffff9f837c2f81812d3d0ff3fffefe",
+"0c030ffee28cfefefefefefcc03e7e7e",
+"08fafefce28cfefefefefef8e61e3e3c"
+],
+"tones": "1C192D,443C67,9893B8",
+"luma": 0.326,
+"colour": "blue",
+"mix": {
+"blue": 0.089
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/coloros-15/live/bc-live-2108-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1691425,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -2601,12 +3658,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1691425 of 0 bytes"
+"n": 200,
+"gap": 50.67,
+"step": 1.992,
+"move": 60.74,
+"dead": false,
+"cambi": 6.16,
+"end": "1BCD71,3AAB50,35A23E",
+"fp": [
+"fcfcfcffbfeef77b3dddcfeee6fdf8f8",
+"000f03e1f13c1ecee77678b8f8f0f0e0",
+"001800e0f03e1ecee77738bcf8f8f0e0"
+],
+"tones": "24975D,409A4A,4AA43F",
+"luma": 0.463,
+"colour": "green",
+"mix": {
+"green": 0.372,
+"teal": 0.073
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/coloros-15/live/bc-live-2108-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1626779,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -2615,12 +3692,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1626779 of 0 bytes"
+"n": 200,
+"gap": 40.47,
+"step": 1.799,
+"move": 48.03,
+"dead": false,
+"cambi": 7.78,
+"end": "686583,484868,30374A",
+"fp": [
+"f0f8fc7ebecef67b3bddfdecfcfcf8b8",
+"000003c1f0381ccee7763cbcf8f0f0e0",
+"000000e0f0381ccee7f278b8f8f8f0e0"
+],
+"tones": "474666,515171,3C3F55",
+"luma": 0.293,
+"colour": "blue",
+"mix": {
+"blue": 0.09,
+"purple": 0.015
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/coloros-15/live/bc-live-2108-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1605850,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -2629,12 +3726,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1605850 of 0 bytes"
+"n": 200,
+"gap": 41.37,
+"step": 1.221,
+"move": 32.02,
+"dead": false,
+"cambi": 5.41,
+"end": "80949E,7E8E9E,6C7D8C",
+"fp": [
+"f1f1f9fcfcfef67b399dcdef66fcbcb8",
+"000000e0f0781ccee77632b8d8d8fcfc",
+"000000e0f0381ccee7763298d8d8f8f8"
+],
+"tones": "657782,808E9D,728290",
+"luma": 0.5,
+"colour": "blue",
+"mix": {
+"blue": 0.062
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/coloros-15/live/bc-live-2108-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1634796,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -2643,12 +3759,33 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1634796 of 0 bytes"
+"n": 200,
+"gap": 41.42,
+"step": 1.786,
+"move": 48.82,
+"dead": false,
+"cambi": 4.72,
+"end": "C77C5D,AF4E4C,963D4D",
+"fp": [
+"fefefcfefefef67b39ddedecfefcf8f8",
+"000003c1f1381ccee7763898d8d8f0f0",
+"000080e0f0381ccee7733a98d8dcf8f8"
+],
+"tones": "B96B54,B15962,9F485E",
+"luma": 0.453,
+"colour": "red",
+"mix": {
+"red": 0.184,
+"orange": 0.085,
+"pink": 0.108
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/coloros-17/live/coloros-17-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2758591,
 "type": "video/mp4",
 "w": 1080,
 "h": 1080,
@@ -2657,12 +3794,35 @@
 "codec": "h264",
 "pix": null,
 "hdr": false,
-"bad": "sent 2758591 of 0 bytes"
+"n": 95,
+"gap": 93.95,
+"step": 5.606,
+"move": 58.14,
+"dead": false,
+"cambi": 4.94,
+"end": "3F2F79,A75C78,A7628D",
+"fp": [
+"00000000040387273e2c00180c060301",
+"0f1f1f1f1f1f9fd1e171ccb0f8b08000",
+"1f1f1f1f1f1f9fd1e171ccb0f8f0c080"
+],
+"tones": "3D2E78,A65C78,A6628C",
+"luma": 0.394,
+"colour": "red",
+"mix": {
+"red": 0.109,
+"orange": 0.024,
+"blue": 0.089,
+"purple": 0.092,
+"pink": 0.039
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x10-pro-max/live/bc-live-1283-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1000697,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2671,12 +3831,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1000697 of 0 bytes"
+"n": 102,
+"gap": 40.77,
+"step": 1.366,
+"move": 40.73,
+"dead": false,
+"cambi": 2.32,
+"end": "E7A991,F2C2B3,C98168",
+"fp": [
+"800000000081e39ffff1e0c000008000",
+"0000000023c1d3cff9f0e0c0a0c0c080",
+"0000000001c1c3ce1830401020408000"
+],
+"tones": "E7AD98,EEBAAA,C47E67",
+"luma": 0.697,
+"colour": "orange",
+"mix": {
+"red": 0.089,
+"orange": 0.217
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x10-pro-max/live/bc-live-1283-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 948983,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2685,12 +3865,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 948983 of 0 bytes"
+"n": 102,
+"gap": 91.35,
+"step": 2.365,
+"move": 65.06,
+"dead": false,
+"cambi": 4.2,
+"end": "BBBBBB,CCCCCC,8A8A8A",
+"fp": [
+"983000010303679fff93608000010000",
+"0020000023fbf3cff9e2c08800408000",
+"10000001034393cff9a1c0883060c071"
+],
+"tones": "C3C3C3,B5B5B5,747474",
+"luma": 0.644,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9-ultra/live/oppo-find-x9-ultra-live-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1635688,
 "type": "video/mp4",
 "w": 1440,
 "h": 3168,
@@ -2699,12 +3896,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1635688 of 0 bytes"
+"n": 91,
+"gap": 79.37,
+"step": 3.157,
+"move": 83.1,
+"dead": false,
+"cambi": 1.49,
+"end": "9F6F54,BE8E71,704934",
+"fp": [
+"0e0e0c18306020d060c89860707072b0",
+"070606060c1870ac3870707070704827",
+"878786068c1870ac3870707060704827"
+],
+"tones": "936247,B68567,77503B",
+"luma": 0.451,
+"colour": "orange",
+"mix": {
+"orange": 0.267
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9-ultra/live/oppo-find-x9-ultra-live-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1362902,
 "type": "video/mp4",
 "w": 1440,
 "h": 3168,
@@ -2713,12 +3929,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1362902 of 0 bytes"
+"n": 91,
+"gap": 59.83,
+"step": 2.496,
+"move": 70.2,
+"dead": false,
+"cambi": 2.08,
+"end": "7B563F,976A4C,553320",
+"fp": [
+"0e0c1c183040206060d8986070707330",
+"060604040818102cf8f0707060704827",
+"868684048a18303cf8f0707060704827"
+],
+"tones": "704B35,906245,5E3A26",
+"luma": 0.34,
+"colour": "orange",
+"mix": {
+"orange": 0.248
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9/live/oppo-find-x9-live-1-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 378121,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2727,12 +3962,32 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 378121 of 0 bytes"
+"n": 150,
+"gap": 39.15,
+"step": 1.852,
+"move": 34.81,
+"dead": false,
+"cambi": 1.29,
+"end": "82655C,896C61,6C514A",
+"fp": [
+"7f3f3edef6f2fafafbf3e1e1e0c08000",
+"7f7f3e1e9ee6e8f4faf9fdf0e0e0e0e0",
+"7f7f3e1e1ee6e8f4faf9fdf5e0e0e0e0"
+],
+"tones": "7E6259,7F665B,614D46",
+"luma": 0.388,
+"colour": "orange",
+"mix": {
+"red": 0.028,
+"orange": 0.071
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9/live/oppo-find-x9-live-2-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 271666,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2741,12 +3996,31 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 271666 of 0 bytes"
+"n": 150,
+"gap": 31.66,
+"step": 1.61,
+"move": 29.63,
+"dead": false,
+"cambi": 2.71,
+"end": "434C6F,455075,27314D",
+"fp": [
+"3f3f3edef6f6fafafbf3f3e3e0c08000",
+"7f3f3e1e9ee7f8f4faf9fdf5e0e0e0e0",
+"7f3f3e1e1ee6f8f4faf9fdf5e0e0e0e0"
+],
+"tones": "404A6B,414B6C,242D45",
+"luma": 0.258,
+"colour": "blue",
+"mix": {
+"blue": 0.145
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9/live/oppo-find-x9-live-3-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 321868,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2755,12 +4029,31 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 321868 of 0 bytes"
+"n": 150,
+"gap": 32.33,
+"step": 1.467,
+"move": 29.68,
+"dead": false,
+"cambi": 2.79,
+"end": "A44850,9E4750,882A32",
+"fp": [
+"7f3f3ecef6fefefafafff3e3e0c08010",
+"7f3f3e1e9ee6f8f4faf9fdf4e0e0e0e0",
+"7f3f3e1e9ee6f8f4fafdfdfde0e0e0e0"
+],
+"tones": "A3454E,95424B,7A262E",
+"luma": 0.335,
+"colour": "red",
+"mix": {
+"red": 0.342
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/find-x9/live/oppo-find-x9-live-4-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 452884,
 "type": "video/webm",
 "w": 1272,
 "h": 2772,
@@ -2769,12 +4062,29 @@
 "codec": "vp9",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 452884 of 0 bytes"
+"n": 150,
+"gap": 35.27,
+"step": 1.646,
+"move": 30.37,
+"dead": false,
+"cambi": 1.28,
+"end": "6F7780,6F7882,5C636C",
+"fp": [
+"7f3f3edef6f2fafafbf3e1e1e0c08000",
+"7f3f3e1e1ee6e0f0faf9fdf0e0e0e0c0",
+"7f3f3e1e0ee6e0f4faf9fdf5e0e0e0e0"
+],
+"tones": "6C747D,69707A,585D64",
+"luma": 0.418,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-find-n6/live/bc-live-1825-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3434774,
 "type": "video/mp4",
 "w": 2248,
 "h": 2480,
@@ -2783,12 +4093,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3434774 of 0 bytes"
+"n": 235,
+"gap": 8.06,
+"step": 2.514,
+"move": 73.11,
+"dead": false,
+"cambi": 2.07,
+"end": "2A2B2F,666770,B9B9BE",
+"fp": [
+"c0a0e0e0e0e0f0f0e0f0f0e0f0e0f0e0",
+"e871f0f0f0f0b2f0e8f0d4cce8d0f0e0",
+"8669c4b2f071e0e0f0e0ccccc0c8e8f0"
+],
+"tones": "2E2E32,6E6E77,BABAC0",
+"luma": 0.455,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-find-n6/live/bc-live-1825-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3854284,
 "type": "video/mp4",
 "w": 2248,
 "h": 2480,
@@ -2797,12 +4124,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3854284 of 0 bytes"
+"n": 235,
+"gap": 9.48,
+"step": 2.813,
+"move": 82.43,
+"dead": false,
+"cambi": 2.01,
+"end": "64260D,B96234,E7B38D",
+"fp": [
+"c0c0c0e0e0f0f0e0e0e0e0f0f0e0e0e0",
+"e871f0e8cc9692b2a2f0d4cce8d0f0f0",
+"866944a2e8f0f0e0f0d4cccccce8e8f0"
+],
+"tones": "682810,BC663A,E1B08C",
+"luma": 0.483,
+"colour": "orange",
+"mix": {
+"orange": 0.393
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-find-n6/live/bc-live-1825-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3787907,
 "type": "video/mp4",
 "w": 2248,
 "h": 2480,
@@ -2811,12 +4157,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3787907 of 0 bytes"
+"n": 235,
+"gap": 8.99,
+"step": 3.012,
+"move": 87.49,
+"dead": false,
+"cambi": 2.39,
+"end": "521A1E,AD595B,E0B1B6",
+"fp": [
+"a0c0c8e0e0f0f0f0f0e0e0e0e0e0e0e0",
+"6871f0e8cc9692b2a2b0d4cce8d0f0e0",
+"866944b2e071f0e0f0d4ccccc8e8e8e0"
+],
+"tones": "571E22,B26063,DBB0B5",
+"luma": 0.472,
+"colour": "red",
+"mix": {
+"red": 0.205
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno-14/live/bc-live-2055-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1473256,
 "type": "video/mp4",
 "w": 1272,
 "h": 2800,
@@ -2825,12 +4190,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1473256 of 0 bytes"
+"n": 180,
+"gap": 39.12,
+"step": 2.402,
+"move": 48.47,
+"dead": false,
+"cambi": 6.93,
+"end": "A7CBD0,6AAAB1,33666D",
+"fp": [
+"f0f0f8f8f8f818302060c08000000000",
+"000000000000c4701c0c060202020604",
+"000000002010c87c1c0e060602020604"
+],
+"tones": "A8CBD0,6CABB2,34666D",
+"luma": 0.568,
+"colour": "teal",
+"mix": {
+"teal": 0.172,
+"blue": 0.013
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno-14/live/bc-live-2055-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1421203,
 "type": "video/mp4",
 "w": 1272,
 "h": 2800,
@@ -2839,12 +4224,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1421203 of 0 bytes"
+"n": 180,
+"gap": 39.09,
+"step": 2.372,
+"move": 47.62,
+"dead": false,
+"cambi": 5.84,
+"end": "A6D5C3,69BA9A,32745C",
+"fp": [
+"f0f0f8f8f8f818302060c08000000000",
+"000000000000c0701c0c060202020604",
+"002000002010c83c1c0e060602020604"
+],
+"tones": "A8D5C3,6BBA9C,33745C",
+"luma": 0.589,
+"colour": "green",
+"mix": {
+"green": 0.161,
+"teal": 0.066
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno-14/live/bc-live-2055-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1256898,
 "type": "video/mp4",
 "w": 1272,
 "h": 2800,
@@ -2853,12 +4258,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1256898 of 0 bytes"
+"n": 180,
+"gap": 36.24,
+"step": 2.281,
+"move": 45.08,
+"dead": false,
+"cambi": 6.6,
+"end": "B6A6CC,8D7FB5,4D3F75",
+"fp": [
+"f0f0f8f8f8f818302060c08000000000",
+"000000000000c8701c0c060602020604",
+"002000002010cc3c1c0e060202020605"
+],
+"tones": "B7A7CD,8F81B5,4D4074",
+"luma": 0.509,
+"colour": "purple",
+"mix": {
+"blue": 0.04,
+"purple": 0.082
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno15-pro-5g/live/bc-live-1006-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1522737,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2867,12 +4292,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1522737 of 0 bytes"
+"n": 180,
+"gap": 8.27,
+"step": 2.219,
+"move": 49.09,
+"dead": false,
+"cambi": 1.87,
+"end": "875232,DBB196,E1CAB5",
+"fp": [
+"fffffffffffffffffffffbffffff3fce",
+"cf9fbfbfbfffdfefe7765e4b014080a0",
+"ffbfbfbfbfbfdfcfffef9d0703818040"
+],
+"tones": "875333,DBB196,E1CAB6",
+"luma": 0.641,
+"colour": "orange",
+"mix": {
+"orange": 0.218
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno15-pro-5g/live/bc-live-1006-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1611971,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2881,12 +4325,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1611971 of 0 bytes"
+"n": 180,
+"gap": 9.38,
+"step": 2.413,
+"move": 53.53,
+"dead": false,
+"cambi": 3.39,
+"end": "77313F,D59AA5,DDB8BD",
+"fp": [
+"fffffffffffffffffffdfbffffff3fdf",
+"cf9f3fbfbfffffffff7e4e0b89008010",
+"feffbfbfbfbfdfefffef9f878301c0a0"
+],
+"tones": "773241,D49AA6,DDB8BD",
+"luma": 0.579,
+"colour": "red",
+"mix": {
+"red": 0.149,
+"pink": 0.027
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno15-pro-5g/live/bc-live-1006-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1663195,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2895,12 +4359,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1663195 of 0 bytes"
+"n": 180,
+"gap": 9.3,
+"step": 2.421,
+"move": 53.65,
+"dead": false,
+"cambi": 2.79,
+"end": "304077,99A6D5,B8BDDD",
+"fp": [
+"fffffffffffffffffffdfbffffff3fde",
+"cf9f3fbfbfffffffff7e4e0b09008010",
+"ffffbfbfbfbfdfffffef9f87830140a0"
+],
+"tones": "324177,99A5D5,B8BDDD",
+"luma": 0.558,
+"colour": "blue",
+"mix": {
+"blue": 0.178
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno15-pro-5g/live/bc-live-1006-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1479244,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2909,12 +4392,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1479244 of 0 bytes"
+"n": 180,
+"gap": 8.13,
+"step": 2.175,
+"move": 48.42,
+"dead": false,
+"cambi": 1.83,
+"end": "525268,AFAFC2,C6C5D1",
+"fp": [
+"fffffffffffffffffffdfbfffffb3ddf",
+"ce9fbfffbffffffff77e4e0b89408010",
+"feffbfffbfbfdfefffef9f8703818040"
+],
+"tones": "535368,B0B0C1,C7C6D0",
+"luma": 0.607,
+"colour": "grey",
+"mix": {
+"blue": 0.012
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno16-pro-5g/live/oppo-reno16-blue-glass-spheres-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 42132969,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2923,12 +4425,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 42132969 of 0 bytes"
+"n": 180,
+"gap": 50.01,
+"step": 3.379,
+"move": 87.91,
+"dead": false,
+"cambi": 0.0,
+"end": "4D9ECE,6EAADB,6AB1DA",
+"fp": [
+"f0f0f8e8f0f0f0f0f0f0f0e0c281c0e1",
+"fefcfcfc7c3e88c18003c7c75f1f0f00",
+"fcfcfc7c3c1e89c008c0c1633f1f0700"
+],
+"tones": "4C9CCC,67A0D2,65A5D6",
+"luma": 0.574,
+"colour": "blue",
+"mix": {
+"blue": 0.439
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno16-pro-5g/live/oppo-reno16-coral-glass-spheres-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 33151908,
 "type": "video/mp4",
 "w": 1216,
 "h": 2640,
@@ -2937,12 +4458,32 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 33151908 of 0 bytes"
+"n": 180,
+"gap": 41.55,
+"step": 3.128,
+"move": 78.82,
+"dead": false,
+"cambi": 0.0,
+"end": "D87F76,E59292,EB9192",
+"fp": [
+"f0f0f0f0f0f0f0f0f0f8f0e0c2c1e1e1",
+"fcfcfcfc7e3e88c3878381a33f1f0f00",
+"fcfcfc7c3c1e89c0c890e0631f0f0700"
+],
+"tones": "D7857B,DF8189,E3828F",
+"luma": 0.622,
+"colour": "red",
+"mix": {
+"red": 0.325,
+"pink": 0.034
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno16-pro-5g/live/oppo-reno16-pink-glass-spheres-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 43625643,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2951,12 +4492,32 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 43625643 of 0 bytes"
+"n": 180,
+"gap": 30.38,
+"step": 2.818,
+"move": 68.73,
+"dead": false,
+"cambi": 0.0,
+"end": "F097CA,E69BDA,E495E2",
+"fp": [
+"f0f0f0e8f0e8f0f0f0f0f0e0c6d1e1e0",
+"fefcfcfe7e3e88c78f27a73f3f1f0f00",
+"fcfcfc7e7c1e89c088d9f37f1f1f0700"
+],
+"tones": "EE95C9,DE8FD7,D890E6",
+"luma": 0.697,
+"colour": "pink",
+"mix": {
+"purple": 0.085,
+"pink": 0.211
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/oppo/oppo-reno16-pro-5g/live/oppo-reno16-violet-glass-spheres-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 39460825,
 "type": "video/mp4",
 "w": 1272,
 "h": 2772,
@@ -2965,12 +4526,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 39460825 of 0 bytes"
+"n": 180,
+"gap": 48.74,
+"step": 2.85,
+"move": 78.81,
+"dead": false,
+"cambi": 0.0,
+"end": "8E72BF,A28ED1,B198D9",
+"fp": [
+"f0f0f0e0f0f0f0f0f0f0f8e086938c8f",
+"fffffffe7e3e88c78f9f9f3f1f1f8f00",
+"ffffff7e3c1e89c08c9c18191f1f0700"
+],
+"tones": "9C86C2,A591C9,A991CD",
+"luma": 0.608,
+"colour": "purple",
+"mix": {
+"purple": 0.185
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/realme/realme-gt8-pro/live/bc-live-1880-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 933393,
 "type": "video/mp4",
 "w": 1080,
 "h": 2352,
@@ -2979,12 +4559,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 933393 of 0 bytes"
+"n": 171,
+"gap": 33.49,
+"step": 1.343,
+"move": 39.78,
+"dead": false,
+"cambi": 10.97,
+"end": "253E6B,21355C,1D3254",
+"fp": [
+"dfffff7f2f1f0ff0f1c0000000000000",
+"fcfefefefefefefcfcf0c00080c0c0e0",
+"f8fcfefefefefefefcf8f0e080f0f0f8"
+],
+"tones": "1D355F,1F345B,172C4D",
+"luma": 0.187,
+"colour": "blue",
+"mix": {
+"blue": 0.236
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/realme/realme-gt8-pro/live/bc-live-1880-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1015419,
 "type": "video/mp4",
 "w": 1080,
 "h": 2352,
@@ -2993,12 +4592,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1015419 of 0 bytes"
+"n": 171,
+"gap": 32.46,
+"step": 1.047,
+"move": 31.93,
+"dead": false,
+"cambi": 0.12,
+"end": "ABC4E1,B8D1E7,C3CEE9",
+"fp": [
+"e0e0e0f0f0f0610f8f3ffefffffefffe",
+"0703010101010303070e78e868242094",
+"0e0703030303030307060c3cfa746caa"
+],
+"tones": "AEC6E2,B0CCE3,CCD3EA",
+"luma": 0.792,
+"colour": "blue",
+"mix": {
+"blue": 0.106
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/realme/realme-gt8-pro/live/bc-live-1880-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 798615,
 "type": "video/mp4",
 "w": 1080,
 "h": 2352,
@@ -3007,12 +4625,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 798615 of 0 bytes"
+"n": 171,
+"gap": 38.91,
+"step": 1.591,
+"move": 43.73,
+"dead": false,
+"cambi": 9.69,
+"end": "383537,312E30,232122",
+"fp": [
+"2fef6f1f0f0f0ff0f7c3000000000000",
+"fcfefefefefefefcf8f0c0008080c0e0",
+"f9fcfefefefefefefcf8f0c000c0e078"
+],
+"tones": "343133,3B383A,1A1819",
+"luma": 0.174,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/realme/realme-gt8-pro/live/bc-live-1880-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1173837,
 "type": "video/mp4",
 "w": 1080,
 "h": 2352,
@@ -3021,12 +4656,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1173837 of 0 bytes"
+"n": 171,
+"gap": 33.39,
+"step": 1.529,
+"move": 45.37,
+"dead": false,
+"cambi": 4.67,
+"end": "1B493A,143A2C,122821",
+"fp": [
+"1f3f3f3f1f1f1ff84483000000000000",
+"fcfefefefefefefcf8f0c0008080c0e0",
+"f8fcfefefefefefefcf8f0c000c0e0f0"
+],
+"tones": "143E30,123729,0A1C16",
+"luma": 0.148,
+"colour": "teal",
+"mix": {
+"green": 0.027,
+"teal": 0.06
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/realme/realme-gt8-pro/live/bc-live-1880-20261014-5-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1070039,
 "type": "video/mp4",
 "w": 1080,
 "h": 2352,
@@ -3035,12 +4690,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1070039 of 0 bytes"
+"n": 171,
+"gap": 31.51,
+"step": 1.09,
+"move": 34.74,
+"dead": false,
+"cambi": 0.07,
+"end": "C3BBB5,D6D0CB,C0BDBA",
+"fp": [
+"e8f0f0f0f0e0610f0e3ffefdf6f8fcf4",
+"0703030101010303070e78e000000000",
+"0f0703030303030307060c38e0000000"
+],
+"tones": "C8C2BD,CFC8C3,D0CDCC",
+"luma": 0.79,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-a36/live/bc-live-47-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1342873,
 "type": "video/mp4",
 "w": 1080,
 "h": 2340,
@@ -3049,12 +4721,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1342873 of 0 bytes"
+"n": 160,
+"gap": 8.17,
+"step": 0.356,
+"move": 5.57,
+"dead": false,
+"cambi": 9.06,
+"end": "8487E5,99BBD6,7E81ED",
+"fp": [
+"1f87e3e3e3e3e67ce0c0c0f0e0e0c000",
+"1f0743e3e1e3e2fcf8f0e0e0e0e0c080",
+"1f0703030103069cf8f0e0e0e0e0c080"
+],
+"tones": "8484E7,98B5DB,7D7FED",
+"luma": 0.602,
+"colour": "blue",
+"mix": {
+"teal": 0.012,
+"blue": 0.358
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-a37/live/bc-live-50-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2584275,
 "type": "video/mp4",
 "w": 1080,
 "h": 2340,
@@ -3063,12 +4755,34 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 2584275 of 0 bytes"
+"n": 301,
+"gap": 20.78,
+"step": 0.48,
+"move": 14.8,
+"dead": false,
+"cambi": 0.0,
+"end": "D7A4CE,CEA5DD,C5AEF0",
+"fp": [
+"e050300f0f0371f0cc84f0f033070500",
+"03336104040771f08e86b2ccf0e0f060",
+"0b334982040f71f08c8e338ef0e0f070"
+],
+"tones": "D8A4CE,CDA4DE,C0B0F7",
+"luma": 0.729,
+"colour": "blue",
+"mix": {
+"red": 0.024,
+"blue": 0.115,
+"purple": 0.057,
+"pink": 0.067
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-a56/live/bc-live-53-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1520067,
 "type": "video/mp4",
 "w": 1080,
 "h": 2340,
@@ -3077,12 +4791,34 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1520067 of 0 bytes"
+"n": 160,
+"gap": 10.63,
+"step": 0.471,
+"move": 6.64,
+"dead": false,
+"cambi": 0.04,
+"end": "8AC574,E4C4AC,D1C492",
+"fp": [
+"f8f8fcfefefef4f4f8fcf8c080000000",
+"bcf8fafcfcf8f8f0e0c28ece80000000",
+"bcf4f8fcf8f8f0f0c1830f8f21410100"
+],
+"tones": "86C66F,E0C7A3,D0C691",
+"luma": 0.742,
+"colour": "green",
+"mix": {
+"red": 0.023,
+"orange": 0.042,
+"gold": 0.058,
+"green": 0.162
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-a57/live/bc-live-56-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2319793,
 "type": "video/mp4",
 "w": 1080,
 "h": 2340,
@@ -3091,12 +4827,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 2319793 of 0 bytes"
+"n": 305,
+"gap": 13.77,
+"step": 0.405,
+"move": 11.83,
+"dead": false,
+"cambi": 0.47,
+"end": "909AF9,8BB7F6,90A6F6",
+"fp": [
+"88f0b0f0e08771cc868a868e06000000",
+"0007c040060733cd0f0f332317ccf070",
+"00074040050733cc0f07317133ccf070"
+],
+"tones": "909AF9,87B6F9,8BA3F7",
+"luma": 0.66,
+"colour": "blue",
+"mix": {
+"blue": 0.424,
+"purple": 0.014
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4719238,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3105,12 +4861,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4719238 of 0 bytes"
+"n": 361,
+"gap": 0.4,
+"step": 0.902,
+"move": 24.32,
+"dead": false,
+"cambi": 3.44,
+"end": "97988E,A9AA93,B1B3A1",
+"fp": [
+"467f3f3fffffff771e1e38c0c0a6c381",
+"070f0e1e7f777e7e1e1c70c0e0c18080",
+"467f3f3f7fffff771e1e38c0c0a6c383"
+],
+"tones": "A2A399,A9AA97,A8AA9B",
+"luma": 0.651,
+"colour": "grey",
+"mix": {
+"gold": 0.023
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4719450,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3119,12 +4894,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4719450 of 0 bytes"
+"n": 361,
+"gap": 0.44,
+"step": 0.986,
+"move": 26.73,
+"dead": false,
+"cambi": 5.3,
+"end": "88897E,9D9E85,A3A591",
+"fp": [
+"467d3f3f7fffff771e1e38c0d0e6c383",
+"070f0c1e7e767efe1c1c70c0e0c08080",
+"467d3f3f7fffff771e1e38c0d0e6c381"
+],
+"tones": "8F9088,959683,97998B",
+"luma": 0.578,
+"colour": "grey",
+"mix": {
+"gold": 0.026
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4624774,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3133,12 +4927,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4624774 of 0 bytes"
+"n": 361,
+"gap": 0.48,
+"step": 0.808,
+"move": 22.64,
+"dead": false,
+"cambi": 0.94,
+"end": "BEC0D6,CACCD1,BEC0C5",
+"fp": [
+"c6f97c1e1f37f7d7060e18008060c081",
+"070f1e0e2676f6f68c9cf0c060c08080",
+"c6f97c1e1f77f7d7060e18008060c081"
+],
+"tones": "BCBDD5,CBCED5,B2B5BF",
+"luma": 0.758,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4599704,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3147,12 +4958,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4599704 of 0 bytes"
+"n": 361,
+"gap": 0.4,
+"step": 0.746,
+"move": 21.45,
+"dead": false,
+"cambi": 0.18,
+"end": "DAD6A7,E1D9A1,DAD0AF",
+"fp": [
+"007ffbf979313103070300063060c281",
+"030f4f5f77773f370d04008060c08080",
+"007ffbf979713103070100063060c281"
+],
+"tones": "DDDAB5,E4DDB3,D0C6A4",
+"luma": 0.825,
+"colour": "gold",
+"mix": {
+"gold": 0.099
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-5-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6012101,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3161,12 +4991,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 6012101 of 0 bytes"
+"n": 269,
+"gap": 80.27,
+"step": 1.175,
+"move": 26.72,
+"dead": false,
+"cambi": 4.85,
+"end": "6D797D,697479,808A8E",
+"fp": [
+"4e6e9fe7f3f27267cf8f0f0c4c7cfcfd",
+"1098188ce7cfcf9d9cdcd485752d1c38",
+"c090985e139b3d3c1ce4f6e6c2060606"
+],
+"tones": "626E71,666F72,919A9C",
+"luma": 0.482,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-6-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4920293,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3175,12 +5022,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4920293 of 0 bytes"
+"n": 269,
+"gap": 58.7,
+"step": 1.035,
+"move": 21.92,
+"dead": false,
+"cambi": 3.85,
+"end": "787277,7D7771,908A7B",
+"fp": [
+"4ee687e7f3f27367cf8f0f0c0d1d3f7f",
+"1c9a1b8fe7cfcb8d9f9c8485050f1f3f",
+"c8d49e5e139b3d3c1cfea68606060707"
+],
+"tones": "7C767D,7D7870,ADA798",
+"luma": 0.536,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-7-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4900127,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3189,12 +5053,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4900127 of 0 bytes"
+"n": 269,
+"gap": 76.93,
+"step": 1.134,
+"move": 25.66,
+"dead": false,
+"cambi": 7.49,
+"end": "5B586C,666471,747481",
+"fp": [
+"0c2e9fe7f3f27267c78f0d2c4c7cfcfc",
+"9498188de5cfcb8d9cdcd484f42c1c38",
+"c090985e129b383c1cfcf4e6e2060606"
+],
+"tones": "564F67,5E5A68,7D7B89",
+"luma": 0.397,
+"colour": "grey",
+"mix": {
+"purple": 0.015
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s24-ultra/live/bc-live-903-20261014-8-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4563687,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3203,12 +5086,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4563687 of 0 bytes"
+"n": 269,
+"gap": 76.57,
+"step": 1.155,
+"move": 25.92,
+"dead": false,
+"cambi": 3.73,
+"end": "877F62,8B846B,928A6F",
+"fp": [
+"4e6e9fe7f3f27667cf8f0f0fccfcfcfc",
+"1c9a1b8fe7cfcb9d9fdedc847d2f1c38",
+"c0909c5e139bb93c1cfcf6e6c6060706"
+],
+"tones": "7F765A,857C65,AA9F7F",
+"luma": 0.526,
+"colour": "gold",
+"mix": {
+"orange": 0.018,
+"gold": 0.078
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4686033,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3217,12 +5120,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4686033 of 0 bytes"
+"n": 1020,
+"gap": 45.66,
+"step": 0.399,
+"move": 8.78,
+"dead": false,
+"cambi": 0.14,
+"end": "768099,607088,727397",
+"fp": [
+"c080409838307030b2c181c1437c3dff",
+"fcfcec96f2f0703e9fe36123178cc0e0",
+"0570cc963230603c06c36131968c80e0"
+],
+"tones": "A4ADB7,8B9BAD,9DA2A8",
+"luma": 0.635,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5425360,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3231,12 +5151,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5425360 of 0 bytes"
+"n": 1020,
+"gap": 46.83,
+"step": 0.655,
+"move": 11.21,
+"dead": false,
+"cambi": 0.03,
+"end": "6E9BA2,48968C,618697",
+"fp": [
+"e0c0c0983030707090c1a1e142381dff",
+"3f7c4c9632f0733f87c16121170c7cf0",
+"0ee0cc963270703c87c1c10192ccf0f0"
+],
+"tones": "AAD3C0,8BD9BD,98C5B1",
+"luma": 0.745,
+"colour": "teal",
+"mix": {
+"green": 0.065,
+"teal": 0.124
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5840896,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3245,12 +5185,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5840896 of 0 bytes"
+"n": 1020,
+"gap": 57.83,
+"step": 0.584,
+"move": 12.22,
+"dead": false,
+"cambi": 0.0,
+"end": "677ABF,4965BD,636BBB",
+"fp": [
+"e0c0c0983030703033c181e1437d7fff",
+"fcfcec96f2f0603c8601612306cc80e0",
+"f0f0cc963af0603c03c1613193ccc0f0"
+],
+"tones": "B9C9E6,93B5EF,ADBAD8",
+"luma": 0.737,
+"colour": "blue",
+"mix": {
+"blue": 0.22
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5775522,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3259,12 +5218,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5775522 of 0 bytes"
+"n": 1020,
+"gap": 39.96,
+"step": 0.416,
+"move": 9.64,
+"dead": false,
+"cambi": 0.55,
+"end": "7F84C2,6774BF,7B79BE",
+"fp": [
+"e080809830307038b38189e1437dffff",
+"fcfcec96f2f0603e3f83416192cce0e0",
+"e8f0cc9632f0603c0381613193ccc0f0"
+],
+"tones": "A6A6D8,7B89E0,9899D3",
+"luma": 0.622,
+"colour": "blue",
+"mix": {
+"blue": 0.254
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-5-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5645451,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3273,12 +5251,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5645451 of 0 bytes"
+"n": 1020,
+"gap": 40.0,
+"step": 0.441,
+"move": 10.21,
+"dead": false,
+"cambi": 0.0,
+"end": "AD7BA0,AC6581,AA6F99",
+"fp": [
+"e0c0c098303070383ad9c9c1473d3dfd",
+"7e7ccc96b2f0703c87c14161320c80e0",
+"0f71cc9632381e1f83c16131138f8ee0"
+],
+"tones": "E5ADB3,E28DA0,D89A9C",
+"luma": 0.697,
+"colour": "red",
+"mix": {
+"red": 0.21,
+"pink": 0.025
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-6-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4646132,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3287,12 +5285,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4646132 of 0 bytes"
+"n": 1020,
+"gap": 30.14,
+"step": 0.333,
+"move": 8.93,
+"dead": false,
+"cambi": 18.8,
+"end": "2E2E29,242524,2B292D",
+"fp": [
+"0000c09c3030000008899d9182ecf0f1",
+"f8f8fc96faece0fce7c1513196cce0e0",
+"f0f0c896686064f8f2e1612186ccf0e0"
+],
+"tones": "515143,30312F,4E433C",
+"luma": 0.26,
+"colour": "grey",
+"mix": {
+"orange": 0.017,
+"gold": 0.012
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-7-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4786865,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3301,12 +5319,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4786865 of 0 bytes"
+"n": 1020,
+"gap": 28.48,
+"step": 0.426,
+"move": 9.53,
+"dead": false,
+"cambi": 17.61,
+"end": "4E4639,373128,3F3736",
+"fp": [
+"0000801c303000010189498983ecf0f0",
+"fcf8ec967ae8687e8341613116c4c0e0",
+"1070cc963268703c87e3693196cce0e0"
+],
+"tones": "746D56,514C40,6C5A46",
+"luma": 0.365,
+"colour": "orange",
+"mix": {
+"orange": 0.058,
+"gold": 0.039
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-8-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 4945317,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3315,12 +5353,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 4945317 of 0 bytes"
+"n": 1020,
+"gap": 29.71,
+"step": 0.491,
+"move": 10.23,
+"dead": false,
+"cambi": 17.91,
+"end": "403F4E,303243,3C3544",
+"fp": [
+"0000001c30300000008d9d9183ecf0f1",
+"fcf8ec9632e4703c82c1612196cce0e0",
+"3370cc963260603c8fc9616192ccf0f0"
+],
+"tones": "6F717B,4C4E64,62555F",
+"luma": 0.373,
+"colour": "grey",
+"mix": {
+"blue": 0.035
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s25-ultra/live/bc-live-14-20261014-9-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5024426,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -3329,12 +5386,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5024426 of 0 bytes"
+"n": 1020,
+"gap": 25.58,
+"step": 0.432,
+"move": 10.19,
+"dead": false,
+"cambi": 17.84,
+"end": "3E3C3B,2F3032,393540",
+"fp": [
+"0000001c303000000189999183ecf0f1",
+"f8f8fc96faf8e0fce2e1612116ccc0e0",
+"f0f0c89668f0f0fce2e1612196ccf0f0"
+],
+"tones": "7B7862,56524D,6F5E57",
+"luma": 0.393,
+"colour": "grey",
+"mix": {
+"orange": 0.021,
+"gold": 0.016
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-coral-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1360453,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3343,12 +5420,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1360453 of 0 bytes"
+"n": 810,
+"gap": 6.49,
+"step": 0.153,
+"move": 5.01,
+"dead": false,
+"cambi": 0.01,
+"end": "E9A791,EDC6B3,DE958F",
+"fp": [
+"208e1f7f5ecce470f0d8c88481030e00",
+"001f3f5fdaecf4f0b088c88485030f0f",
+"011f3f5fd8cce4e07098c8840503070f"
+],
+"tones": "E9A791,EDC7B4,DF958F",
+"luma": 0.738,
+"colour": "red",
+"mix": {
+"red": 0.144,
+"orange": 0.129
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-dark-grey-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 896969,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3357,12 +5454,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 896969 of 0 bytes"
+"n": 810,
+"gap": 7.2,
+"step": 0.109,
+"move": 3.69,
+"dead": false,
+"cambi": 13.98,
+"end": "6F696B,A98D84,4B4D5E",
+"fp": [
+"000e3f5f5ecce4f0f0d8cc8401030e00",
+"000f3f5fdeece0f0f0d8cc8405030f1d",
+"000f3f5fdecce0f0f0d8cca40503071d"
+],
+"tones": "6F6A6C,A98D83,4C4E5F",
+"luma": 0.44,
+"colour": "orange",
+"mix": {
+"orange": 0.033,
+"blue": 0.019
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-grey-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1578024,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3371,12 +5488,29 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1578024 of 0 bytes"
+"n": 810,
+"gap": 8.39,
+"step": 0.214,
+"move": 6.58,
+"dead": false,
+"cambi": 4.74,
+"end": "A8A6A8,D9C2BF,7C7B91",
+"fp": [
+"000e1f5fdecee4f0f0988c8401078e80",
+"000f3f5fdeece0f0f0d8888405030f3f",
+"000f3f5fdeece0f0f0d8888405030f1f"
+],
+"tones": "A9A7A9,DAC3BF,7D7C92",
+"luma": 0.65,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-pale-silver-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1790956,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3385,12 +5519,29 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1790956 of 0 bytes"
+"n": 810,
+"gap": 4.04,
+"step": 0.267,
+"move": 8.76,
+"dead": false,
+"cambi": 0.0,
+"end": "D3D4D7,F0E1E2,C6C8DD",
+"fp": [
+"000e1f5cd8c8e470b1d8ccc485078fff",
+"000e3f58d8cce271b0d8cce485030fbf",
+"000f3f54d8cce07170d8cce4850307bf"
+],
+"tones": "D4D4D7,F1E1E2,C8C8DD",
+"luma": 0.845,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-teal-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 938369,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3399,12 +5550,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 938369 of 0 bytes"
+"n": 810,
+"gap": 7.91,
+"step": 0.126,
+"move": 4.15,
+"dead": false,
+"cambi": 0.49,
+"end": "8FB9C0,DCCECE,77A8C7",
+"fp": [
+"000e1f5f5ecee470f198cc8485038ed0",
+"000f3f5fdfece2f0f098cc8485030fff",
+"000f3f5fdbcce2f0f098cc8485030fff"
+],
+"tones": "91BAC0,DECDCD,7AA9C7",
+"luma": 0.711,
+"colour": "blue",
+"mix": {
+"teal": 0.033,
+"blue": 0.101
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-fe/live/galaxy-s26-violet-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1535763,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3413,12 +5584,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1535763 of 0 bytes"
+"n": 810,
+"gap": 7.0,
+"step": 0.162,
+"move": 5.15,
+"dead": false,
+"cambi": 0.04,
+"end": "AD8CDD,D9B6D7,8679D6",
+"fp": [
+"008e1f5fdecee67070988c8405038e40",
+"000f3f5fdecee2f1f0988c8405030f78",
+"000f3f57decee2f070988c8405030f79"
+],
+"tones": "AE8DDE,DAB6D6,887AD5",
+"luma": 0.646,
+"colour": "purple",
+"mix": {
+"blue": 0.091,
+"purple": 0.139
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-coral-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1360453,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3427,12 +5618,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1360453 of 0 bytes"
+"n": 810,
+"gap": 6.49,
+"step": 0.153,
+"move": 5.01,
+"dead": false,
+"cambi": 0.01,
+"end": "E9A791,EDC6B3,DE958F",
+"fp": [
+"208e1f7f5ecce470f0d8c88481030e00",
+"001f3f5fdaecf4f0b088c88485030f0f",
+"011f3f5fd8cce4e07098c8840503070f"
+],
+"tones": "E9A791,EDC7B4,DF958F",
+"luma": 0.738,
+"colour": "red",
+"mix": {
+"red": 0.144,
+"orange": 0.129
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-dark-grey-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 896969,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3441,12 +5652,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 896969 of 0 bytes"
+"n": 810,
+"gap": 7.2,
+"step": 0.109,
+"move": 3.69,
+"dead": false,
+"cambi": 13.98,
+"end": "6F696B,A98D84,4B4D5E",
+"fp": [
+"000e3f5f5ecce4f0f0d8cc8401030e00",
+"000f3f5fdeece0f0f0d8cc8405030f1d",
+"000f3f5fdecce0f0f0d8cca40503071d"
+],
+"tones": "6F6A6C,A98D83,4C4E5F",
+"luma": 0.44,
+"colour": "orange",
+"mix": {
+"orange": 0.033,
+"blue": 0.019
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-grey-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1578024,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3455,12 +5686,29 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1578024 of 0 bytes"
+"n": 810,
+"gap": 8.39,
+"step": 0.214,
+"move": 6.58,
+"dead": false,
+"cambi": 4.74,
+"end": "A8A6A8,D9C2BF,7C7B91",
+"fp": [
+"000e1f5fdecee4f0f0988c8401078e80",
+"000f3f5fdeece0f0f0d8888405030f3f",
+"000f3f5fdeece0f0f0d8888405030f1f"
+],
+"tones": "A9A7A9,DAC3BF,7D7C92",
+"luma": 0.65,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-pale-silver-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1790956,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3469,12 +5717,29 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1790956 of 0 bytes"
+"n": 810,
+"gap": 4.04,
+"step": 0.267,
+"move": 8.76,
+"dead": false,
+"cambi": 0.0,
+"end": "D3D4D7,F0E1E2,C6C8DD",
+"fp": [
+"000e1f5cd8c8e470b1d8ccc485078fff",
+"000e3f58d8cce271b0d8cce485030fbf",
+"000f3f54d8cce07170d8cce4850307bf"
+],
+"tones": "D4D4D7,F1E1E2,C8C8DD",
+"luma": 0.845,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-teal-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 938369,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3483,12 +5748,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 938369 of 0 bytes"
+"n": 810,
+"gap": 7.91,
+"step": 0.126,
+"move": 4.15,
+"dead": false,
+"cambi": 0.49,
+"end": "8FB9C0,DCCECE,77A8C7",
+"fp": [
+"000e1f5f5ecee470f198cc8485038ed0",
+"000f3f5fdfece2f0f098cc8485030fff",
+"000f3f5fdbcce2f0f098cc8485030fff"
+],
+"tones": "91BAC0,DECDCD,7AA9C7",
+"luma": 0.711,
+"colour": "blue",
+"mix": {
+"teal": 0.033,
+"blue": 0.101
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-s26-ultra/live/galaxy-s26-violet-glass-ribbon-live.webm": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1535763,
 "type": "video/webm",
 "w": 1440,
 "h": 3120,
@@ -3497,12 +5782,32 @@
 "codec": "vp9",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1535763 of 0 bytes"
+"n": 810,
+"gap": 7.0,
+"step": 0.162,
+"move": 5.15,
+"dead": false,
+"cambi": 0.04,
+"end": "AD8CDD,D9B6D7,8679D6",
+"fp": [
+"008e1f5fdecee67070988c8405038e40",
+"000f3f5fdecee2f1f0988c8405030f78",
+"000f3f57decee2f070988c8405030f79"
+],
+"tones": "AE8DDE,DAB6D6,887AD5",
+"luma": 0.646,
+"colour": "purple",
+"mix": {
+"blue": 0.091,
+"purple": 0.139
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-flip7/live/galaxy-z-flip7-live-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1628556,
 "type": "video/mp4",
 "w": 1080,
 "h": 2520,
@@ -3511,12 +5816,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1628556 of 0 bytes"
+"n": 263,
+"gap": 73.23,
+"step": 1.545,
+"move": 28.02,
+"dead": false,
+"cambi": 12.53,
+"end": "8BABB1,56698E,444A82",
+"fp": [
+"000103070706448c1e1c1d170f070a23",
+"fffffdfefcf1fefefcfdf9fbfbf7ffff",
+"fbfcfefefef0fefefefdf9fbf3f7ffff"
+],
+"tones": "8CA9B3,5A6990,464A82",
+"luma": 0.454,
+"colour": "blue",
+"mix": {
+"blue": 0.173
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-flip7/live/galaxy-z-flip7-live-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1318118,
 "type": "video/mp4",
 "w": 1080,
 "h": 2520,
@@ -3525,12 +5849,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1318118 of 0 bytes"
+"n": 263,
+"gap": 48.03,
+"step": 1.236,
+"move": 22.02,
+"dead": false,
+"cambi": 20.27,
+"end": "5B5457,353233,2C292D",
+"fp": [
+"0001070707060e0c1c1c1a3b2b569bab",
+"fefdfefaf8f0fefefcfcf9fbf3f7ffff",
+"bcfdfafcf8f0fefefcfdf9fbf3f7ffff"
+],
+"tones": "5B5457,393538,302E32",
+"luma": 0.248,
+"colour": "grey",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-flip7/live/galaxy-z-flip7-live-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1603566,
 "type": "video/mp4",
 "w": 1080,
 "h": 2520,
@@ -3539,12 +5880,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1603566 of 0 bytes"
+"n": 263,
+"gap": 88.28,
+"step": 1.824,
+"move": 30.1,
+"dead": false,
+"cambi": 10.46,
+"end": "F4B38A,D6766B,CF6461",
+"fp": [
+"0001070707060c0d0f0f1f1f0f0f0e0a",
+"fffffefcf8f0fefefcfdf9fbf3f7e7ff",
+"fffffefcf8f0fffefcfdf9fbf3f7efff"
+],
+"tones": "F4B78A,D57567,CD665E",
+"luma": 0.619,
+"colour": "red",
+"mix": {
+"red": 0.259,
+"orange": 0.173
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-flip7/live/galaxy-z-flip7-live-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1483145,
 "type": "video/mp4",
 "w": 1080,
 "h": 2520,
@@ -3553,12 +5914,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1483145 of 0 bytes"
+"n": 263,
+"gap": 83.24,
+"step": 1.761,
+"move": 29.95,
+"dead": false,
+"cambi": 11.1,
+"end": "99BBA3,618F8C,4A7E84",
+"fp": [
+"000103070706468e1e1d1b1f0f070506",
+"fd7bfefcfaf0fefefcfdf9fbf3f7ffff",
+"fb7efefcf9f0fefefcfdf9fbf3f7efff"
+],
+"tones": "99BBA4,618F8E,4E8289",
+"luma": 0.548,
+"colour": "teal",
+"mix": {
+"teal": 0.13,
+"blue": 0.012
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-fold8-ultra/live/galaxy-z-fold8-green-ribbon-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 60599658,
 "type": "video/mp4",
 "w": 2504,
 "h": 2504,
@@ -3567,12 +5948,33 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 60599658 of 0 bytes"
+"n": 545,
+"gap": 27.63,
+"step": 0.606,
+"move": 27.74,
+"dead": false,
+"cambi": 0.03,
+"end": "A9C1A1,C5C198,E3C397",
+"fp": [
+"400c94960202084c4c0c1e1617161c0c",
+"0c0d070f1f1f0f171f4f5bbbabaf2727",
+"0c1d070f1f1f0f170f0f1fbbbbafafa7"
+],
+"tones": "AEC2A5,CCC39A,E6C399",
+"luma": 0.757,
+"colour": "orange",
+"mix": {
+"orange": 0.133,
+"gold": 0.023,
+"green": 0.012
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-fold8-ultra/live/galaxy-z-fold8-grey-and-beige-loop-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 61256928,
 "type": "video/mp4",
 "w": 2504,
 "h": 2504,
@@ -3581,12 +5983,31 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 61256928 of 0 bytes"
+"n": 545,
+"gap": 33.98,
+"step": 0.637,
+"move": 23.76,
+"dead": false,
+"cambi": 0.95,
+"end": "90918F,9C958E,BDA594",
+"fp": [
+"000c1412020200c4dc8cac1616161c0c",
+"fcdd8f9f9fdfef9d0f6fdfde9e8d870f",
+"fcdd938f9fdfefcf0f0f5fbebeede6b7"
+],
+"tones": "90908E,9B958D,C1A998",
+"luma": 0.613,
+"colour": "grey",
+"mix": {
+"orange": 0.033
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-fold8-ultra/live/galaxy-z-fold8-pink-and-violet-loop-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 61158064,
 "type": "video/mp4",
 "w": 2504,
 "h": 2504,
@@ -3595,12 +6016,33 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 61158064 of 0 bytes"
+"n": 545,
+"gap": 25.65,
+"step": 0.558,
+"move": 24.44,
+"dead": false,
+"cambi": 0.17,
+"end": "D9A2C2,E4A2B0,EBABA5",
+"fp": [
+"000c1616160606c44c8c0c1616161c0c",
+"1d0d070f1b1f07170f0f5f1f8f0f0f2f",
+"0c1d030f1f4f6fc70f0f1f3f3f2f2f2f"
+],
+"tones": "D8A2C1,E1A2AF,EBACA6",
+"luma": 0.726,
+"colour": "pink",
+"mix": {
+"red": 0.1,
+"orange": 0.032,
+"pink": 0.116
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/galaxy-z-fold8-ultra/live/galaxy-z-fold8-violet-peach-loop-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 62236394,
 "type": "video/mp4",
 "w": 2504,
 "h": 2504,
@@ -3609,7 +6051,24 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 62236394 of 0 bytes"
+"n": 545,
+"gap": 13.79,
+"step": 0.343,
+"move": 15.96,
+"dead": false,
+"cambi": 0.0,
+"end": "CCC9CD,D7C7CA,E5CAC8",
+"fp": [
+"000c161616028ecccc0c8c1616160c0c",
+"3c0d070f130f0d150d4f589888ac2621",
+"7c5d838e9fcbe3c58f0f1a38382c2623"
+],
+"tones": "CBC6C9,D3C1C5,E6CAC7",
+"luma": 0.798,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -3628,7 +6087,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 25088392,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3637,7 +6096,27 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 25088392 of 0 bytes"
+"n": 1200,
+"gap": 1.0,
+"step": 0.674,
+"move": 19.4,
+"dead": false,
+"cambi": 0.11,
+"end": "7F69BA,505699,405095",
+"fp": [
+"f1f9713332b6a424686848584952931b",
+"f1f9313336b6242c6868585849529313",
+"f1f9713332b6a424686848584952931b"
+],
+"tones": "7A65B8,4A5296,3D4F95",
+"luma": 0.375,
+"colour": "blue",
+"mix": {
+"blue": 0.192,
+"purple": 0.141
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -3656,7 +6135,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 24821959,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3665,7 +6144,30 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 24821959 of 0 bytes"
+"n": 1200,
+"gap": 0.87,
+"step": 0.697,
+"move": 20.05,
+"dead": false,
+"cambi": 0.01,
+"end": "BA8388,7C5071,634671",
+"fp": [
+"e1f1713132b0a2a0e421011243638313",
+"e1f1713032b0a220e421011253638313",
+"e1f1713132b0a2a2e421011253638313"
+],
+"tones": "BE7F84,7D4C6D,64416E",
+"luma": 0.421,
+"colour": "red",
+"mix": {
+"red": 0.115,
+"orange": 0.02,
+"blue": 0.023,
+"purple": 0.087,
+"pink": 0.018
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -3684,7 +6186,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-03.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 25008782,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -3693,7 +6195,27 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 25008782 of 0 bytes"
+"n": 1200,
+"gap": 0.57,
+"step": 0.561,
+"move": 18.24,
+"dead": false,
+"cambi": 1.22,
+"end": "221E4D,504578,8576B6",
+"fp": [
+"77ffffbf2e1c39d3f7ce9e1c85604041",
+"f7ff7f7f3e3c79d3e7ce8e1c0d604041",
+"f7ffbfbf2e1c39d3f7ce9e1c85604041"
+],
+"tones": "252150,5D5284,8777B8",
+"luma": 0.346,
+"colour": "purple",
+"mix": {
+"blue": 0.092,
+"purple": 0.099
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-04-preview.mp4": {
 "seen": "2026-12-29",
@@ -3712,7 +6234,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-04.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 25056893,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -3721,7 +6243,27 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 25056893 of 0 bytes"
+"n": 1200,
+"gap": 0.39,
+"step": 0.53,
+"move": 17.84,
+"dead": false,
+"cambi": 1.96,
+"end": "23121E,6A4235,A9755E",
+"fp": [
+"f7ffff7f6e3e39dbf7ee9c3c85a040a0",
+"e7ff7fff7f7c79dbf7ee8e3c07a04020",
+"f7ffffff7e7e39dbf7ee9c3c85c04020"
+],
+"tones": "251420,734A3C,AA765F",
+"luma": 0.32,
+"colour": "orange",
+"mix": {
+"red": 0.043,
+"orange": 0.136
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-05-preview.mp4": {
 "seen": "2026-12-29",
@@ -3740,7 +6282,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-note20-ultra/live/samsung-galaxy-note20-ultra-live-05.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 25201418,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -3749,7 +6291,28 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 25201418 of 0 bytes"
+"n": 1200,
+"gap": 1.09,
+"step": 0.739,
+"move": 21.33,
+"dead": false,
+"cambi": 0.01,
+"end": "62ADBA,34779C,2D6A95",
+"fp": [
+"f171733236b4a4e4e868485849528313",
+"f179533236b4a4ac2828481849728113",
+"f171733236b4a4e46868485849528313"
+],
+"tones": "5CADB8,2E7498,2A6792",
+"luma": 0.445,
+"colour": "blue",
+"mix": {
+"green": 0.013,
+"teal": 0.151,
+"blue": 0.225
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s20/live/samsung-galaxy-s20-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -3768,7 +6331,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s20/live/samsung-galaxy-s20-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12615752,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3777,7 +6340,24 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12615752 of 0 bytes"
+"n": 1200,
+"gap": 1.15,
+"step": 3.431,
+"move": 110.35,
+"dead": false,
+"cambi": 0.26,
+"end": "030303,393939,333332",
+"fp": [
+"01010000614765f4a5b8a572707273d9",
+"900000c060c04c9994c9f5f3a7060301",
+"01010000614765f4a5b8a572707273d9"
+],
+"tones": "141413,494849,252525",
+"luma": 0.171,
+"colour": "black",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s20/live/samsung-galaxy-s20-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -3796,7 +6376,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s20/live/samsung-galaxy-s20-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12561864,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3805,7 +6385,27 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12561864 of 0 bytes"
+"n": 1200,
+"gap": 1.08,
+"step": 0.409,
+"move": 10.99,
+"dead": false,
+"cambi": 0.03,
+"end": "DDD7E3,6D5486,8F6598",
+"fp": [
+"000004000000030fcfc76b39182d0c06",
+"000004000000010fc7e74b791a2d1c86",
+"080004400000030fcfc76b39182d0c86"
+],
+"tones": "D0DCE5,417891,5F9EA2",
+"luma": 0.607,
+"colour": "blue",
+"mix": {
+"teal": 0.074,
+"blue": 0.121
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -3824,7 +6424,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12247955,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3833,7 +6433,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12247955 of 0 bytes"
+"n": 600,
+"gap": 1.09,
+"step": 0.701,
+"move": 14.21,
+"dead": false,
+"cambi": 0.08,
+"end": "D3D4EE,7E8BB7,8B95B0",
+"fp": [
+"80f0f8fcfedf7ffffffffbfffffe1c38",
+"68f8fcfffddd7ebf7e9feffffffe3c30",
+"80f0f8fcfedf7ffffffffbfffffe1c38"
+],
+"tones": "CFD1ED,8593C3,8D99B3",
+"luma": 0.67,
+"colour": "blue",
+"mix": {
+"blue": 0.145
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -3852,7 +6471,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13111787,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3861,7 +6480,28 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 13111787 of 0 bytes"
+"n": 600,
+"gap": 1.9,
+"step": 1.482,
+"move": 38.76,
+"dead": false,
+"cambi": 1.69,
+"end": "524E30,9A7F37,2A1E0D",
+"fp": [
+"1070f0f8e0c8d4ecf9f2febc78f07070",
+"7060e0f4ece8d6ccecfcce9c3cf870e8",
+"3070f0f8e0c8d4edf9f2febc78f070f0"
+],
+"tones": "5D5837,9C8039,2A1E0D",
+"luma": 0.323,
+"colour": "gold",
+"mix": {
+"orange": 0.091,
+"gold": 0.105,
+"green": 0.018
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -3880,7 +6520,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-03.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 13039427,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3889,7 +6529,26 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 13039427 of 0 bytes"
+"n": 600,
+"gap": 2.13,
+"step": 1.415,
+"move": 37.07,
+"dead": false,
+"cambi": 1.82,
+"end": "4B3A31,8E4E4C,291615",
+"fp": [
+"1070f0f0e0cad56fefdefebc58707070",
+"7060e0f4e4c8d6ceeeeece9c3cf8f0e8",
+"3070f0f0e0cad46fefdecebc5870f0e0"
+],
+"tones": "554138,914F4E,281514",
+"luma": 0.258,
+"colour": "red",
+"mix": {
+"red": 0.134
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-04-preview.mp4": {
 "seen": "2026-12-29",
@@ -3908,7 +6567,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-04.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12244110,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3917,7 +6576,27 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12244110 of 0 bytes"
+"n": 600,
+"gap": 1.05,
+"step": 0.675,
+"move": 13.75,
+"dead": false,
+"cambi": 0.26,
+"end": "DDD7EB,8F88B5,918DB3",
+"fp": [
+"80f0f8fcfedfbfbffffffbff7f3e1c38",
+"68f8fcfffdddbebf7ebfefff7ffe1c30",
+"80f0f8fcfedfbfbffffffbff7f3e1c38"
+],
+"tones": "DBD3E9,988FBF,9390B7",
+"luma": 0.676,
+"colour": "blue",
+"mix": {
+"blue": 0.074,
+"purple": 0.049
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-05-preview.mp4": {
 "seen": "2026-12-29",
@@ -3936,7 +6615,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-05.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12561216,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3945,7 +6624,28 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12561216 of 0 bytes"
+"n": 600,
+"gap": 1.11,
+"step": 0.698,
+"move": 14.84,
+"dead": false,
+"cambi": 0.54,
+"end": "E9E3E2,D0847E,BC7F97",
+"fp": [
+"80f0f8fcfedf3fbbfbffffff7ffe1c38",
+"78fcbcdffddf3ebb7fbfffff7ffe1c30",
+"80f0f8fcfedf3fbbffffffff7fbe1c38"
+],
+"tones": "E8DEDD,D98F85,BF819A",
+"luma": 0.706,
+"colour": "red",
+"mix": {
+"red": 0.089,
+"orange": 0.049,
+"pink": 0.075
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-06-preview.mp4": {
 "seen": "2026-12-29",
@@ -3964,7 +6664,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s21/live/samsung-galaxy-s21-live-06.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 12176349,
 "type": "video/mp4",
 "w": 1440,
 "h": 3200,
@@ -3973,7 +6673,27 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 12176349 of 0 bytes"
+"n": 600,
+"gap": 0.97,
+"step": 0.641,
+"move": 13.14,
+"dead": false,
+"cambi": 0.04,
+"end": "D6E3F1,7B8FA2,84949A",
+"fp": [
+"80f0f8fcffdfffffffffffff7f3e1c38",
+"68f8fcfffddd7eff7ebffff37f7e9c30",
+"80f0f8fcffdfffffffffffff7f3e1c38"
+],
+"tones": "D2DFEE,8297AD,86979D",
+"luma": 0.675,
+"colour": "blue",
+"mix": {
+"teal": 0.015,
+"blue": 0.063
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-01-preview.mp4": {
 "seen": "2026-12-29",
@@ -3992,7 +6712,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-01.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 22044268,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -4001,7 +6721,27 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 22044268 of 0 bytes"
+"n": 573,
+"gap": 0.49,
+"step": 0.59,
+"move": 13.75,
+"dead": false,
+"cambi": 1.64,
+"end": "3D250B,8C6430,301E0D",
+"fp": [
+"0080c0e0f8c4e0e0e0e0c0c080000000",
+"00c0f8fcf8fcfcfcfcf8f0f0e0c08001",
+"0882c0e0f8c4e0e0e0e0c0c080000001"
+],
+"tones": "492B0F,B08C55,483418",
+"luma": 0.328,
+"colour": "orange",
+"mix": {
+"orange": 0.2,
+"gold": 0.048
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-02-preview.mp4": {
 "seen": "2026-12-29",
@@ -4020,7 +6760,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-02.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 19051059,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -4029,7 +6769,27 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 19051059 of 0 bytes"
+"n": 573,
+"gap": 0.49,
+"step": 0.591,
+"move": 13.77,
+"dead": false,
+"cambi": 1.45,
+"end": "1E1E09,726336,242213",
+"fp": [
+"0080c0e0f8c4e0e0e0e0c0c080000000",
+"80c0f0ecf4fcfcfcf8f8f0e0e0c0c080",
+"0080c0e0f8c4e0e0e0e0c0c080000000"
+],
+"tones": "2B280E,9B8F63,3D3F26",
+"luma": 0.315,
+"colour": "gold",
+"mix": {
+"gold": 0.104,
+"green": 0.02
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-03-preview.mp4": {
 "seen": "2026-12-29",
@@ -4048,7 +6808,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-03.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 19866917,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -4057,7 +6817,28 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 19866917 of 0 bytes"
+"n": 573,
+"gap": 0.65,
+"step": 0.672,
+"move": 15.19,
+"dead": false,
+"cambi": 1.66,
+"end": "3D2241,885C6E,2C202F",
+"fp": [
+"0082c0e0f8cce0e0e0e0c0c080000000",
+"00c0f0fcfcfcfcfcf8f8f0e0e0c0c000",
+"0081c1e0f8cce0e0e0e0c0c080000000"
+],
+"tones": "452949,A68393,40324E",
+"luma": 0.335,
+"colour": "purple",
+"mix": {
+"red": 0.016,
+"purple": 0.056,
+"pink": 0.034
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-04-preview.mp4": {
 "seen": "2026-12-29",
@@ -4076,7 +6857,7 @@
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s23-series/live/samsung-galaxy-s23-series-live-04.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 21046723,
 "type": "video/mp4",
 "w": 1440,
 "h": 3088,
@@ -4085,12 +6866,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 21046723 of 0 bytes"
+"n": 573,
+"gap": 0.48,
+"step": 0.6,
+"move": 13.94,
+"dead": false,
+"cambi": 1.5,
+"end": "1D1D3E,65596D,181927",
+"fp": [
+"0080c0f0f8ece0e0e0e0c0c080000000",
+"80e0f8fcfcfcfcfcfcf8f8f0e0e0c000",
+"0080c0f0f8ece0e0e0e0c0c080000000"
+],
+"tones": "222348,888094,2E304A",
+"luma": 0.293,
+"colour": "blue",
+"mix": {
+"blue": 0.078
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s25-edge/live/bc-live-2178-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3683789,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -4099,12 +6899,29 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3683789 of 0 bytes"
+"n": 700,
+"gap": 9.78,
+"step": 0.349,
+"move": 7.74,
+"dead": false,
+"cambi": 0.0,
+"end": "B3989E,AC9B9F,AD939A",
+"fp": [
+"e0e0e0c0c2c0e0c0c2c3818240010f0c",
+"f0f0f8cececee4ecc283c0c0e07070e0",
+"f2f1f8c6c2c0e0f4e2e1a080e160e0e0"
+],
+"tones": "CBBCBB,C3C0C0,C6B6B5",
+"luma": 0.749,
+"colour": "white",
+"mix": {},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/samsung/samsung-galaxy-s25-edge/live/bc-live-2178-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5600180,
 "type": "video/mp4",
 "w": 1440,
 "h": 3120,
@@ -4113,12 +6930,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 5600180 of 0 bytes"
+"n": 700,
+"gap": 16.01,
+"step": 0.423,
+"move": 10.51,
+"dead": false,
+"cambi": 0.55,
+"end": "867EB6,878DBD,8A83B9",
+"fp": [
+"c0c0c0c4c8d0f0f0f0f0f0f6fc7c3efc",
+"fef8f8cec6c0e0e4e2e3e0c0e0f0e0e0",
+"f8f0f8e4f0d0e0f0f2f1f0e0e0f0e0e0"
+],
+"tones": "A7A5CE,A6B0D9,A9A8D0",
+"luma": 0.683,
+"colour": "blue",
+"mix": {
+"blue": 0.092
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x-fold-5/live/bc-live-1912-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1583781,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4127,12 +6963,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1583781 of 0 bytes"
+"n": 83,
+"gap": 135.32,
+"step": 4.074,
+"move": 125.04,
+"dead": false,
+"cambi": 10.08,
+"end": "7684AE,727FA6,737DA5",
+"fp": [
+"000080444c4c68686868282840000000",
+"07078e8e8eccc8e8e8cc8e8e8e96a261",
+"d4c4cccccce8e8e8f0f0e8cccc8e8655"
+],
+"tones": "5C668F,8086AA,45496D",
+"luma": 0.416,
+"colour": "blue",
+"mix": {
+"blue": 0.154
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x-fold-5/live/bc-live-1912-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1641438,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4141,12 +6996,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1641438 of 0 bytes"
+"n": 83,
+"gap": 72.1,
+"step": 2.955,
+"move": 102.62,
+"dead": false,
+"cambi": 7.94,
+"end": "303B7C,27397B,2F397C",
+"fp": [
+"0000000048e8e8f8f868280000000000",
+"070f0f8e8eccc8e0e0c88e8e0f0f0707",
+"8f8ececccce8e8e8f0e8e8cccc8e8e0f"
+],
+"tones": "2F2864,2A3992,12134C",
+"luma": 0.181,
+"colour": "blue",
+"mix": {
+"blue": 0.251,
+"purple": 0.038
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x-fold-5/live/bc-live-1912-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 1657756,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4155,12 +7030,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 1657756 of 0 bytes"
+"n": 83,
+"gap": 62.07,
+"step": 2.809,
+"move": 94.8,
+"dead": false,
+"cambi": 7.03,
+"end": "435731,3A5129,3A4E2C",
+"fp": [
+"00000000086868707030280800000000",
+"070f0f8e8ecce8e8f0cc8e8e0f0f0f07",
+"8e8e8ecccce8e8e8f0e8e8cccc8e8e0f"
+],
+"tones": "3A462E,485F33,212D18",
+"luma": 0.245,
+"colour": "green",
+"mix": {
+"green": 0.107
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x-fold-5/live/bc-live-1912-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 2481901,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4169,12 +7063,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 2481901 of 0 bytes"
+"n": 119,
+"gap": 21.17,
+"step": 0.828,
+"move": 29.53,
+"dead": false,
+"cambi": 11.05,
+"end": "102839,2F616E,122130",
+"fp": [
+"e8f0f0f0f0f0f0f0f0e8a8a0d0b06070",
+"f0f0f0f0f0f8f8f8f0f8b8b0d0b0f8d0",
+"f8e8f0f0f0e0d898c0f0f8b0d8b0f8c0"
+],
+"tones": "0D1D35,275367,121F2F",
+"luma": 0.169,
+"colour": "blue",
+"mix": {
+"teal": 0.025,
+"blue": 0.145
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200-ultra-blue-loops-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 35958376,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4183,12 +7097,31 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 35958376 of 0 bytes"
+"n": 260,
+"gap": 0.25,
+"step": 0.544,
+"move": 23.08,
+"dead": false,
+"cambi": 0.86,
+"end": "7C8EAC,324155,778398",
+"fp": [
+"e0f0f0f07133078e8e173371f0f0f0f0",
+"e8f0f0f071338ecc8e173371f0f0f0f0",
+"e0f0f0f071330f8e8e173371f0f0f0f0"
+],
+"tones": "7688A7,2D3B4F,727F94",
+"luma": 0.416,
+"colour": "blue",
+"mix": {
+"blue": 0.11
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200-ultra-rose-loops-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 35996142,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4197,12 +7130,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 35996142 of 0 bytes"
+"n": 260,
+"gap": 0.25,
+"step": 0.542,
+"move": 22.34,
+"dead": false,
+"cambi": 0.88,
+"end": "9E7773,4A3230,917470",
+"fp": [
+"e0f0f0f07133078e8e073371f0f0f0f0",
+"f0f0f0f071338ecccc073371f0f0f0f0",
+"e8f0f0f07133078e8e073371f0f0f0f0"
+],
+"tones": "98716D,442D2B,8D706C",
+"luma": 0.39,
+"colour": "red",
+"mix": {
+"red": 0.084
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200s-blue-fold-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 24727144,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4211,12 +7163,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 24727144 of 0 bytes"
+"n": 260,
+"gap": 0.2,
+"step": 0.285,
+"move": 12.5,
+"dead": false,
+"cambi": 0.12,
+"end": "97B1CD,6893B1,7FAFBE",
+"fp": [
+"fcfcfc7dfdfaf8f0f870a06040c0c0c0",
+"fcfcfc7cfdf8f8f0f870a060c0c0c0c0",
+"fcfcfc7dfdfaf8f0f870a06040c0c0c0"
+],
+"tones": "A2B7D1,6F99B7,80B0C0",
+"luma": 0.638,
+"colour": "blue",
+"mix": {
+"blue": 0.184
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200s-gold-fold-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 24719713,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4225,12 +7196,32 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 24719713 of 0 bytes"
+"n": 260,
+"gap": 0.18,
+"step": 0.262,
+"move": 10.71,
+"dead": false,
+"cambi": 0.14,
+"end": "D5B894,C69F6D,CEAC85",
+"fp": [
+"fcfcfc7dfdf8f8f0f870a04040c0c0c0",
+"fcfcfc7cfdf8f8f8f870a040c0c0c0c0",
+"fcfcfc7dfdf8f8f0f870a04040c0c0c0"
+],
+"tones": "DBBF9B,CAA46E,CFAE86",
+"luma": 0.713,
+"colour": "orange",
+"mix": {
+"orange": 0.249,
+"gold": 0.013
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200s-lavender-curves-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 24505188,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4239,12 +7230,32 @@
 "codec": "hevc",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 24505188 of 0 bytes"
+"n": 260,
+"gap": 0.23,
+"step": 0.254,
+"move": 10.77,
+"dead": false,
+"cambi": 0.75,
+"end": "A491CB,BC9CD6,9787C6",
+"fp": [
+"e0c0c0c0c0f060e0e0e1f1e0c6cefefe",
+"e0c0c08090d070f0c0e1f1e0c6cefefe",
+"e0c0c0c0c0f060e0e0e1f1e0c6cefefe"
+],
+"tones": "A894CE,BE9CD7,9A89C7",
+"luma": 0.633,
+"colour": "purple",
+"mix": {
+"blue": 0.018,
+"purple": 0.173
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/vivo-x200-ultra-x200s/live/vivo-x200s-violet-fold-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 24467426,
 "type": "video/mp4",
 "w": 1080,
 "h": 2400,
@@ -4253,12 +7264,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 24467426 of 0 bytes"
+"n": 260,
+"gap": 0.18,
+"step": 0.307,
+"move": 12.0,
+"dead": false,
+"cambi": 0.19,
+"end": "B69CCB,9B77B9,A88EC2",
+"fp": [
+"fcfc7c7dfdfaf8f0f870a04040c0c0c0",
+"fcfcfc7dfdf8f8f0f870a040c0c0c0c0",
+"fcfc7c7dfdfaf8f0f870a04040c0c0c0"
+],
+"tones": "C1A9D5,A580C3,A991C4",
+"luma": 0.637,
+"colour": "purple",
+"mix": {
+"purple": 0.154
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/x-fold2/live/vivo-x-fold2-live-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3306762,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4267,12 +7297,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3306762 of 0 bytes"
+"n": 159,
+"gap": 45.37,
+"step": 2.248,
+"move": 56.74,
+"dead": false,
+"cambi": 0.64,
+"end": "201F2A,353449,232431",
+"fp": [
+"00000000000000000020000000000000",
+"000000a48cc84c684868286c28080000",
+"828aaaceccccdaf8e0e8ecc8eccc8c86"
+],
+"tones": "010102,121219,030305",
+"luma": 0.032,
+"colour": "black",
+"mix": {
+"blue": 0.011
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/vivo/x-fold2/live/vivo-x-fold2-live-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 3300730,
 "type": "video/mp4",
 "w": 1916,
 "h": 2160,
@@ -4281,12 +7330,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 3300730 of 0 bytes"
+"n": 159,
+"gap": 45.14,
+"step": 2.194,
+"move": 54.16,
+"dead": false,
+"cambi": 0.74,
+"end": "311E1C,4F2E2B,332724",
+"fp": [
+"00000000000000000020000000000000",
+"000000a48cc848684c68286c28080000",
+"828aaaceccccdaf0e0e8ecc8eccc8c86"
+],
+"tones": "020101,170C0C,040303",
+"luma": 0.028,
+"colour": "black",
+"mix": {
+"red": 0.015
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-17/live/bc-live-1924-20261014-1-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 813631,
 "type": "video/mp4",
 "w": 1200,
 "h": 2608,
@@ -4295,12 +7363,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 813631 of 0 bytes"
+"n": 120,
+"gap": 28.31,
+"step": 1.179,
+"move": 42.99,
+"dead": false,
+"cambi": 4.64,
+"end": "9D4423,923816,9C4322",
+"fp": [
+"000000130e05252525050d0e13000000",
+"0000010b0f0d0b2a2a0b0d0f0f010000",
+"0000010f1f1746262606171f0f010000"
+],
+"tones": "923A1E,7E2512,90391E",
+"luma": 0.294,
+"colour": "red",
+"mix": {
+"red": 0.253,
+"orange": 0.181
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-17/live/bc-live-1924-20261014-2-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 778531,
 "type": "video/mp4",
 "w": 1200,
 "h": 2608,
@@ -4309,12 +7397,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 778531 of 0 bytes"
+"n": 120,
+"gap": 33.48,
+"step": 1.37,
+"move": 49.28,
+"dead": false,
+"cambi": 6.4,
+"end": "553A94,67349B,553994",
+"fp": [
+"000000130e05252525050d0e13000000",
+"0000110f0f0d0b2a2a0b0d0f0f010000",
+"0000110f1f1706262606171f0f110000"
+],
+"tones": "49328B,4F2589,49318A",
+"luma": 0.256,
+"colour": "purple",
+"mix": {
+"blue": 0.114,
+"purple": 0.245
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-17/live/bc-live-1924-20261014-3-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 799268,
 "type": "video/mp4",
 "w": 1200,
 "h": 2608,
@@ -4323,12 +7431,32 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 799268 of 0 bytes"
+"n": 120,
+"gap": 25.05,
+"step": 1.175,
+"move": 42.0,
+"dead": false,
+"cambi": 5.53,
+"end": "146741,096444,146641",
+"fp": [
+"000000130e05052525050d0e13000000",
+"0000010b0f0d0b2a2a0b0d0f1f010000",
+"0000110f1f1707272707171f0f110000"
+],
+"tones": "0B5C39,075134,0B5B39",
+"luma": 0.24,
+"colour": "green",
+"mix": {
+"green": 0.179,
+"teal": 0.114
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-17/live/bc-live-1924-20261014-4-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 801942,
 "type": "video/mp4",
 "w": 1200,
 "h": 2608,
@@ -4337,12 +7465,31 @@
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"bad": "sent 801942 of 0 bytes"
+"n": 120,
+"gap": 34.81,
+"step": 1.318,
+"move": 48.37,
+"dead": false,
+"cambi": 4.51,
+"end": "365C95,355197,345B93",
+"fp": [
+"000000130e0505252505050e13000000",
+"0000010b0f0d0b2b2b0b0d0f1b010000",
+"0000010f1f17472f2f07171f0f010000"
+],
+"tones": "2A5289,253E82,295188",
+"luma": 0.282,
+"colour": "blue",
+"mix": {
+"blue": 0.356
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-amber-ribbons-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6669580,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4351,12 +7498,33 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 6669580 of 0 bytes"
+"n": 120,
+"gap": 27.62,
+"step": 0.844,
+"move": 32.5,
+"dead": false,
+"cambi": 2.71,
+"end": "512604,692903,452106",
+"fp": [
+"f0e48303323ce38381e2e0f0bc3e3c90",
+"f8ec1e1f6e78e287c784e6e182020e8c",
+"f8ce3e1e6ef8c683c18ce2c1820e0e8c"
+],
+"tones": "4F2506,662503,452308",
+"luma": 0.186,
+"colour": "orange",
+"mix": {
+"red": 0.047,
+"orange": 0.214,
+"gold": 0.025
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-blue-ribbons-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 7816018,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4365,12 +7533,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 7816018 of 0 bytes"
+"n": 120,
+"gap": 32.51,
+"step": 1.089,
+"move": 44.74,
+"dead": false,
+"cambi": 2.81,
+"end": "0C1F69,132B7E,0F1E56",
+"fp": [
+"e08e0707663ee38381e2e0e08c1e0280",
+"f8ecde4f6ef8e687ce84e6e182020680",
+"f8ee3e5e6ef0c687d88ce2c182060e80"
+],
+"tones": "0E2064,183385,121F5B",
+"luma": 0.16,
+"colour": "blue",
+"mix": {
+"blue": 0.342
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-crimson-ribbons-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 6482418,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4379,12 +7566,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 6482418 of 0 bytes"
+"n": 120,
+"gap": 32.59,
+"step": 0.943,
+"move": 35.68,
+"dead": false,
+"cambi": 3.34,
+"end": "61191B,6D1518,561C1D",
+"fp": [
+"f0c48783301ce38181c6c8f09c1e0280",
+"f0e41e5f6e78e687c7a4e2c182020684",
+"f8ee3e5e6ef8c683c1bce2c182060e84"
+],
+"tones": "5C1B1D,621314,541A19",
+"luma": 0.176,
+"colour": "red",
+"mix": {
+"red": 0.246
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-cyan-ribbons-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5780638,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4393,12 +7599,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 5780638 of 0 bytes"
+"n": 120,
+"gap": 28.09,
+"step": 0.889,
+"move": 31.75,
+"dead": false,
+"cambi": 2.98,
+"end": "122E3D,133244,0D2B38",
+"fp": [
+"f0cc870332bce38387e6e0f09c0e0680",
+"f0ec1e5f6678e687ce84e6e082860684",
+"f8ee3e5f6e78c683c08ce6c186060e8c"
+],
+"tones": "132E3D,163242,0D2C39",
+"luma": 0.157,
+"colour": "blue",
+"mix": {
+"blue": 0.134
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-max-amber-capsule-links-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 8042156,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4407,12 +7632,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 8042156 of 0 bytes"
+"n": 120,
+"gap": 15.75,
+"step": 1.737,
+"move": 58.55,
+"dead": false,
+"cambi": 4.03,
+"end": "4F2009,773B15,4E240C",
+"fp": [
+"c9d0e0f8faf3e7ce8c1c20801c78746c",
+"cb91e1cf9db9f386983830a0e478742c",
+"c6d1e1d8ba73e3c78e102186c458348c"
+],
+"tones": "481C07,824519,4C1F08",
+"luma": 0.215,
+"colour": "orange",
+"mix": {
+"orange": 0.286
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-max-blue-capsule-links-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 8823546,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4421,12 +7665,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 8823546 of 0 bytes"
+"n": 120,
+"gap": 16.34,
+"step": 1.767,
+"move": 58.71,
+"dead": false,
+"cambi": 4.36,
+"end": "191D71,2C33A5,1D207A",
+"fp": [
+"c8d0e0f8faf3e7ce8c1c20801c78f4ec",
+"cb91e1cd9d99f386983830a0e478742c",
+"ced3e1d8ba7367c78e142186c45874bc"
+],
+"tones": "151A69,333CAF,191C79",
+"luma": 0.187,
+"colour": "blue",
+"mix": {
+"blue": 0.398
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-max-coral-capsule-links-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 7271959,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4435,12 +7698,32 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 7271959 of 0 bytes"
+"n": 120,
+"gap": 17.43,
+"step": 1.601,
+"move": 53.88,
+"dead": false,
+"cambi": 4.68,
+"end": "5A150E,80271B,561810",
+"fp": [
+"88d0e0d8f2e7efce8c1820841c78746c",
+"cbd1e5cf99b9f3c6983030a2ec78742c",
+"c6d3e1d8ba73e3c786102386cc5834ac"
+],
+"tones": "53130C,8F2F1F,53140D",
+"luma": 0.197,
+"colour": "red",
+"mix": {
+"red": 0.308,
+"orange": 0.022
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-max-magenta-capsule-links-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 7267245,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4449,12 +7732,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 7267245 of 0 bytes"
+"n": 120,
+"gap": 18.54,
+"step": 1.853,
+"move": 61.89,
+"dead": false,
+"cambi": 4.43,
+"end": "531532,70274F,521834",
+"fp": [
+"c9d0e0d8fae3e7ce8c1c20841c78746c",
+"cbd1a0cf9d99f386983830a2ec78702c",
+"ced3e1d8ba73e3c78e142386cc1834ac"
+],
+"tones": "49122B,7B2F5C,4D132E",
+"luma": 0.2,
+"colour": "pink",
+"mix": {
+"pink": 0.245
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-max-teal-capsule-links-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 7015386,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4463,12 +7765,31 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 7015386 of 0 bytes"
+"n": 120,
+"gap": 16.8,
+"step": 1.423,
+"move": 47.87,
+"dead": false,
+"cambi": 4.29,
+"end": "04362E,105145,083730",
+"fp": [
+"89d0e0d8faf7efce8c1c20801c78746c",
+"cbd1a1cf9db9f3ce983070a0e478742c",
+"82f1e0d8ba7363c78e102186c45834bc"
+],
+"tones": "032E27,165E51,04322C",
+"luma": 0.184,
+"colour": "teal",
+"mix": {
+"teal": 0.186
+},
+"pv": 200,
+"vz": 0
 },
 "https://binarycores.com/stock-wallpapers/xiaomi/xiaomi-18-pro-series/live/xiaomi-18-pro-violet-ribbons-live.mp4": {
 "seen": "2026-12-29",
 "status": 200,
-"z": 0,
+"z": 5495503,
 "type": "video/mp4",
 "w": 1120,
 "h": 2436,
@@ -4477,6 +7798,26 @@
 "codec": "hevc",
 "pix": "yuv420p10le",
 "hdr": false,
-"bad": "sent 5495503 of 0 bytes"
+"n": 120,
+"gap": 35.06,
+"step": 0.938,
+"move": 39.74,
+"dead": false,
+"cambi": 2.98,
+"end": "231F3B,3E315C,2C2546",
+"fp": [
+"f0c683032738e68381f6e0e08e1e0e80",
+"f0e6474766f8e6878a8ce2c086060684",
+"f8e63f4f66f8c683828ce2c086060e84"
+],
+"tones": "1D1E3E,3A3661,1B214C",
+"luma": 0.171,
+"colour": "blue",
+"mix": {
+"blue": 0.133,
+"purple": 0.022
+},
+"pv": 200,
+"vz": 0
 }
 }
