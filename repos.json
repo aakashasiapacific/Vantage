@@ -1,4 +1,2210 @@
 {
-"files": [],
+"files": [
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ROG3-1/ROG3-1.apk",
+"name": "assets/media/livewallpaper.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ROG3-1/ROG3-1.apk",
+"z": 35986285,
+"zip": [
+19996994,
+35986285,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ROG3-2/ROG3-2.apk",
+"name": "assets/media/livewallpaper.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ROG3-2/ROG3-2.apk",
+"z": 28247247,
+"zip": [
+9141135,
+28247247,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ROG3-3/ROG3-3.apk",
+"name": "assets/media/livewallpaper.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ROG3-3/ROG3-3.apk",
+"z": 32818898,
+"zip": [
+975945,
+32818898,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ROG3-4/ROG3-4.apk",
+"name": "assets/media/livewallpaper.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ROG3-4/ROG3-4.apk",
+"z": 33583211,
+"zip": [
+6190704,
+33583211,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia/Xperia.apk",
+"name": "assets/cid126/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia/Xperia.apk",
+"z": 2067962,
+"zip": [
+274900,
+2067962,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia/Xperia.apk",
+"name": "assets/cid127/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia/Xperia.apk",
+"z": 1802435,
+"zip": [
+2589600,
+1802435,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia/Xperia.apk",
+"name": "assets/cid128/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia/Xperia.apk",
+"z": 1375514,
+"zip": [
+4671284,
+1375514,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia/Xperia.apk",
+"name": "assets/cid129/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia/Xperia.apk",
+"z": 1523570,
+"zip": [
+6280700,
+1523570,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia/Xperia.apk",
+"name": "assets/cid134/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia/Xperia.apk",
+"z": 1666017,
+"zip": [
+8057220,
+1666017,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia1iii/Xperia1iii.apk",
+"name": "assets/cid120/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia1iii/Xperia1iii.apk",
+"z": 2417174,
+"zip": [
+277000,
+2417174,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia1iii/Xperia1iii.apk",
+"name": "assets/cid121/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia1iii/Xperia1iii.apk",
+"z": 3361829,
+"zip": [
+2951676,
+3361829,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/Xperia1iii/Xperia1iii.apk",
+"name": "assets/cid122/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/Xperia1iii/Xperia1iii.apk",
+"z": 3406619,
+"zip": [
+6588868,
+3406619,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/meizu/meizu.apk",
+"name": "assets/video/mz_video_wallpaper_v1_1080.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/meizu/meizu.apk",
+"z": 9136082,
+"zip": [
+12533610,
+9136082,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/meizu/meizu.apk",
+"name": "assets/video/mz_video_wallpaper_v2_1080.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/meizu/meizu.apk",
+"z": 9957958,
+"zip": [
+21669765,
+9957958,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/meizu/meizu.apk",
+"name": "assets/video/mz_video_wallpaper_v3_1080.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/meizu/meizu.apk",
+"z": 7953042,
+"zip": [
+31627796,
+7953042,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"name": "assets/wallpaper_video_l_01.m4v",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"z": 8637611,
+"zip": [
+72,
+8637611,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"name": "assets/wallpaper_video_l_02.m4v",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"z": 11211343,
+"zip": [
+8637752,
+11211343,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"name": "assets/wallpaper_video_l_03.m4v",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"z": 4692863,
+"zip": [
+19849164,
+4692863,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"name": "assets/wallpaper_video_l_04.m4v",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"z": 11400849,
+"zip": [
+24542096,
+11400849,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"name": "assets/wallpaper_video_l_05.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/op-wallpaper-base/op-wallpaper-base.apk",
+"z": 2772701,
+"zip": [
+35943012,
+2772701,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ssung1/ssung1.apk",
+"name": "assets/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ssung1/ssung1.apk",
+"z": 2255831,
+"zip": [
+771328,
+2255831,
+0
+]
+},
+{
+"repo": "wacko1805/live-wallpaper-pack",
+"path": "system/product/app/ssung2/ssung2.apk",
+"name": "assets/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ssung2/ssung2.apk",
+"z": 2112564,
+"zip": [
+612876,
+2112564,
+0
+]
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a30s.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a30s.mp4",
+"z": 13018850
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a31.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a31.mp4",
+"z": 38870151
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a33.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a33.mp4",
+"z": 32692508
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a34.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a34.mp4",
+"z": 12625149
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a35.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a35.mp4",
+"z": 20477956
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a41.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a41.mp4",
+"z": 33989972
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a42.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a42.mp4",
+"z": 1771805
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a50s.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a50s.mp4",
+"z": 14293010
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a51.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51.mp4",
+"z": 10073952
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a51_5g.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51_5g.mp4",
+"z": 11039944
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a51_silver.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51_silver.mp4",
+"z": 6880256
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a52.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a52.mp4",
+"z": 21913555
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a52_5g.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a52_5g.mp4",
+"z": 6558480
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a53.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a53.mp4",
+"z": 33044823
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a54.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a54.mp4",
+"z": 12771226
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a55.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a55.mp4",
+"z": 20154356
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a70s.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a70s.mp4",
+"z": 10088597
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a71.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a71.mp4",
+"z": 61588033
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a71_silver.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a71_silver.mp4",
+"z": 16386639
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_a72.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a72.mp4",
+"z": 8346929
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_bubbles.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_bubbles.mp4",
+"z": 12615752
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m30s.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m30s.mp4",
+"z": 6049200
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m31.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m31.mp4",
+"z": 6464340
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m31s.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m31s.mp4",
+"z": 10521025
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m33.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m33.mp4",
+"z": 13980817
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m35.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m35.mp4",
+"z": 15341329
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m51.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m51.mp4",
+"z": 6236985
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m53.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m53.mp4",
+"z": 15004561
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m54.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m54.mp4",
+"z": 12470024
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_m55.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m55.mp4",
+"z": 9443357
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_s20fe_black.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_s20fe_black.mp4",
+"z": 9983995
+},
+{
+"repo": "FasterMars16/Jewel",
+"path": "app/src/main/res/raw",
+"name": "video_s23_black.mp4",
+"url": "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_s23_black.mp4",
+"z": 21046723
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "app/src/main/res/raw",
+"name": "midnight_dark.mp4",
+"url": "https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/midnight_dark.mp4",
+"z": 21382924
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "app/src/main/res/raw",
+"name": "midnight_light.mp4",
+"url": "https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/midnight_light.mp4",
+"z": 22081490
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "app/src/main/res/raw",
+"name": "pine_dark.mp4",
+"url": "https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/pine_dark.mp4",
+"z": 20303998
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "app/src/main/res/raw",
+"name": "pine_light.mp4",
+"url": "https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/pine_light.mp4",
+"z": 22334762
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v2.0/app-release.apk",
+"name": "res/A6.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v2.0/app-release.apk",
+"z": 22081490,
+"zip": [
+31242992,
+22081490,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v2.0/app-release.apk",
+"name": "res/Se.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v2.0/app-release.apk",
+"z": 22334762,
+"zip": [
+53395156,
+22334762,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v2.0/app-release.apk",
+"name": "res/V_.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v2.0/app-release.apk",
+"z": 21382924,
+"zip": [
+75744728,
+21382924,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v2.0/app-release.apk",
+"name": "res/_u.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v2.0/app-release.apk",
+"z": 20303998,
+"zip": [
+97142488,
+20303998,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v1.0/app-release.apk",
+"name": "res/A6.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v1.0/app-release.apk",
+"z": 22081490,
+"zip": [
+31226604,
+22081490,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v1.0/app-release.apk",
+"name": "res/Se.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v1.0/app-release.apk",
+"z": 22334762,
+"zip": [
+53378252,
+22334762,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v1.0/app-release.apk",
+"name": "res/V_.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v1.0/app-release.apk",
+"z": 21382924,
+"zip": [
+75727824,
+21382924,
+0
+]
+},
+{
+"repo": "sameerasw/LivePaper",
+"path": "release v1.0/app-release.apk",
+"name": "res/_u.mp4",
+"url": "https://github.com/sameerasw/LivePaper/releases/download/v1.0/app-release.apk",
+"z": 20303998,
+"zip": [
+97125580,
+20303998,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/flyme-video",
+"name": "mz_video_wallpaper_v1_1080.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/flyme-video/mz_video_wallpaper_v1_1080.mp4",
+"z": 9136082
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/flyme-video",
+"name": "mz_video_wallpaper_v2_1080.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/flyme-video/mz_video_wallpaper_v2_1080.mp4",
+"z": 9957958
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/flyme-video",
+"name": "mz_video_wallpaper_v3_1080.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/flyme-video/mz_video_wallpaper_v3_1080.mp4",
+"z": 7953042
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/2f3.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 152515,
+"zip": [
+10761924,
+152515,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/POt.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 106964,
+"zip": [
+20616896,
+106964,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/QBs.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 196791,
+"zip": [
+20991156,
+196791,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/Wtk.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 107253,
+"zip": [
+24695184,
+107253,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/_9J.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 120253,
+"zip": [
+26327280,
+120253,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/_FS.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 147862,
+"zip": [
+26505240,
+147862,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/a94.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 120831,
+"zip": [
+27092356,
+120831,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/native-clock/runtime/hyperos/runtime.apk",
+"name": "res/chX.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/native-clock/runtime/hyperos/runtime.apk",
+"z": 148286,
+"zip": [
+27725736,
+148286,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "app/assets/ui/oneplus-ui.apk",
+"name": "res/SO.mp4",
+"url": "https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/ui/oneplus-ui.apk",
+"z": 736482,
+"zip": [
+50601898,
+729361,
+8
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.3/Alive.-1.3.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v1_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.3/Alive.-1.3.apk",
+"z": 9136082,
+"zip": [
+17403904,
+9136082,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.3/Alive.-1.3.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v2_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.3/Alive.-1.3.apk",
+"z": 9957958,
+"zip": [
+26542080,
+9957958,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.3/Alive.-1.3.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v3_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.3/Alive.-1.3.apk",
+"z": 7953042,
+"zip": [
+36503552,
+7953042,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.2/Alive.-1.2.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v1_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.2/Alive.-1.2.apk",
+"z": 9136082,
+"zip": [
+17403904,
+9136082,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.2/Alive.-1.2.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v2_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.2/Alive.-1.2.apk",
+"z": 9957958,
+"zip": [
+26542080,
+9957958,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.2/Alive.-1.2.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v3_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.2/Alive.-1.2.apk",
+"z": 7953042,
+"zip": [
+36503552,
+7953042,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.1/Alive.-1.1.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v1_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.1/Alive.-1.1.apk",
+"z": 9136082,
+"zip": [
+17403904,
+9136082,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.1/Alive.-1.1.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v2_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.1/Alive.-1.1.apk",
+"z": 9957958,
+"zip": [
+26542080,
+9957958,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.1/Alive.-1.1.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v3_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.1/Alive.-1.1.apk",
+"z": 7953042,
+"zip": [
+36503552,
+7953042,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.0/Alive.-1.0.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v1_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.0/Alive.-1.0.apk",
+"z": 9136082,
+"zip": [
+17403904,
+9136082,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.0/Alive.-1.0.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v2_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.0/Alive.-1.0.apk",
+"z": 9957958,
+"zip": [
+26542080,
+9957958,
+0
+]
+},
+{
+"repo": "AaTempSpoof/Alive-Wallpaper",
+"path": "release v1.0/Alive.-1.0.apk",
+"name": "assets/flyme-video/mz_video_wallpaper_v3_1080.mp4",
+"url": "https://github.com/AaTempSpoof/Alive-Wallpaper/releases/download/v1.0/Alive.-1.0.apk",
+"z": 7953042,
+"zip": [
+36503552,
+7953042,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "01.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/01.mp4",
+"z": 4845934
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "02.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/02.mp4",
+"z": 5761145
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "03.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/03.mp4",
+"z": 3859072
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "04.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/04.mp4",
+"z": 3625548
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "05.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/05.mp4",
+"z": 3535387
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "06.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/06.mp4",
+"z": 4254563
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "07.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/07.mp4",
+"z": 5230351
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "08.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/08.mp4",
+"z": 5063220
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "09.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/09.mp4",
+"z": 3589890
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "app/src/main/assets/miui-video24/video",
+"name": "10.mp4",
+"url": "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/10.mp4",
+"z": 3402755
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/01.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 4845934,
+"zip": [
+5111976,
+4845934,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/02.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 5761145,
+"zip": [
+9957972,
+5761145,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/03.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 3859072,
+"zip": [
+15719180,
+3859072,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/04.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 3625548,
+"zip": [
+19578316,
+3625548,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/05.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 3535387,
+"zip": [
+23203928,
+3535387,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/06.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 4254563,
+"zip": [
+26739380,
+4254563,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/07.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 5230351,
+"zip": [
+30994008,
+5230351,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/08.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 5063220,
+"zip": [
+36224424,
+5063220,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/09.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 3589890,
+"zip": [
+41287708,
+3589890,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"name": "assets/miui-video24/video/10.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.4/miui-24h-wallpaper-v1.0.4.apk",
+"z": 3402755,
+"zip": [
+44877660,
+3402755,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/01.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 2323664,
+"zip": [
+5111976,
+2323664,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/02.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 2862830,
+"zip": [
+7435704,
+2862830,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/03.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 1917390,
+"zip": [
+10298596,
+1917390,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/04.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 1762266,
+"zip": [
+12216048,
+1762266,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/05.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 1707593,
+"zip": [
+13978376,
+1707593,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/06.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 2162670,
+"zip": [
+15686032,
+2162670,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/07.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 2644309,
+"zip": [
+17848764,
+2644309,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/08.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 2617913,
+"zip": [
+20493136,
+2617913,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/09.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 1761947,
+"zip": [
+23111112,
+1761947,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"name": "assets/miui-video24/video/10.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.3/miui-24h-wallpaper-v1.0.3.apk",
+"z": 1658506,
+"zip": [
+24873124,
+1658506,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/01.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 2323664,
+"zip": [
+5110068,
+2323664,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/02.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 2862830,
+"zip": [
+7433796,
+2862830,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/03.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 1917390,
+"zip": [
+10296688,
+1917390,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/04.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 1762266,
+"zip": [
+12214140,
+1762266,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/05.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 1707593,
+"zip": [
+13976468,
+1707593,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/06.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 2162670,
+"zip": [
+15684124,
+2162670,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/07.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 2644309,
+"zip": [
+17846856,
+2644309,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/08.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 2617913,
+"zip": [
+20491228,
+2617913,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/09.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 1761947,
+"zip": [
+23109204,
+1761947,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"name": "assets/miui-video24/video/10.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.2/miui-24h-wallpaper-v1.0.2.apk",
+"z": 1658506,
+"zip": [
+24871216,
+1658506,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/01.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 2323664,
+"zip": [
+5109884,
+2323664,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/02.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 2862830,
+"zip": [
+7433612,
+2862830,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/03.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 1917390,
+"zip": [
+10296504,
+1917390,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/04.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 1762266,
+"zip": [
+12213956,
+1762266,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/05.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 1707593,
+"zip": [
+13976284,
+1707593,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/06.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 2162670,
+"zip": [
+15683940,
+2162670,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/07.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 2644309,
+"zip": [
+17846672,
+2644309,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/08.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 2617913,
+"zip": [
+20491044,
+2617913,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/09.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 1761947,
+"zip": [
+23109020,
+1761947,
+0
+]
+},
+{
+"repo": "PaienNate/miui-24h-wallpaper",
+"path": "release v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"name": "assets/miui-video24/video/10.mp4",
+"url": "https://github.com/PaienNate/miui-24h-wallpaper/releases/download/v1.0.1/miui-24h-wallpaper-v1.0.1.apk",
+"z": 1658506,
+"zip": [
+24871032,
+1658506,
+0
+]
+},
+{
+"repo": "vampent0026/packages_apps_LiquidWallpaper",
+"path": "LiquidWallpaper.apk",
+"name": "assets/cid64/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk",
+"z": 4094239,
+"zip": [
+952908,
+4094239,
+0
+]
+},
+{
+"repo": "vampent0026/packages_apps_LiquidWallpaper",
+"path": "LiquidWallpaper.apk",
+"name": "assets/cid65/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk",
+"z": 24964943,
+"zip": [
+5613068,
+24964943,
+0
+]
+},
+{
+"repo": "vampent0026/packages_apps_LiquidWallpaper",
+"path": "LiquidWallpaper.apk",
+"name": "assets/cid66/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk",
+"z": 4134605,
+"zip": [
+31415464,
+4134605,
+0
+]
+},
+{
+"repo": "vampent0026/packages_apps_LiquidWallpaper",
+"path": "LiquidWallpaper.apk",
+"name": "assets/cid67/unlocked.mp4",
+"url": "https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk",
+"z": 4163516,
+"zip": [
+36358600,
+4163516,
+0
+]
+},
+{
+"repo": "shuknuk/pixel-live-wallpapers",
+"path": "release v1.7.2",
+"name": "Starlight.mp4",
+"url": "https://github.com/shuknuk/pixel-live-wallpapers/releases/download/v1.7.2/Starlight.mp4",
+"z": 838807
+},
+{
+"repo": "shuknuk/pixel-live-wallpapers",
+"path": "release v1.7.0",
+"name": "Celestial-Seasons.mp4",
+"url": "https://github.com/shuknuk/pixel-live-wallpapers/releases/download/v1.7.0/Celestial-Seasons.mp4",
+"z": 1057583
+},
+{
+"repo": "shuknuk/pixel-live-wallpapers",
+"path": "release v1.6.2",
+"name": "First-Light-Day-Night.mp4",
+"url": "https://github.com/shuknuk/pixel-live-wallpapers/releases/download/v1.6.2/First-Light-Day-Night.mp4",
+"z": 2103589
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1010.pinkx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1010.pinkx-375w-812h.m4v",
+"z": 1162281
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1015.greenx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1015.greenx-375w-812h.m4v",
+"z": 1240315
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1020.yellowx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1020.yellowx-375w-812h.m4v",
+"z": 1000219
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1030.OrangeInkx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1030.OrangeInkx-375w-812h.m4v",
+"z": 5430580
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1035.BlueInkx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1035.BlueInkx-375w-812h.m4v",
+"z": 5396952
+},
+{
+"repo": "s8ngyu/Live-X",
+"path": "Live X/Library/Wallpaper/Motion/iPhone",
+"name": "1040.PinkInkx-375w-812h.m4v",
+"url": "https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1040.PinkInkx-375w-812h.m4v",
+"z": 5414779
+},
+{
+"repo": "shotbyadii/ColorOS-Mods",
+"path": "lockscreen-canvas/res/raw",
+"name": "default_idle_wallpaper.mp4",
+"url": "https://raw.githubusercontent.com/shotbyadii/ColorOS-Mods/main/lockscreen-canvas/res/raw/default_idle_wallpaper.mp4",
+"z": 321868
+},
+{
+"repo": "shotbyadii/ColorOS-Mods",
+"path": "lockscreen-canvas/LockVideoCover.apk",
+"name": "res/raw/default_idle_wallpaper.mp4",
+"url": "https://raw.githubusercontent.com/shotbyadii/ColorOS-Mods/main/lockscreen-canvas/LockVideoCover.apk",
+"z": 321868,
+"zip": [
+3676,
+321868,
+0
+]
+},
+{
+"repo": "shotbyadii/ColorOS-Mods",
+"path": "lockscreen-canvas/dist/LockVideoCover.apk",
+"name": "res/raw/default_idle_wallpaper.mp4",
+"url": "https://raw.githubusercontent.com/shotbyadii/ColorOS-Mods/main/lockscreen-canvas/dist/LockVideoCover.apk",
+"z": 321868,
+"zip": [
+3676,
+321868,
+0
+]
+},
+{
+"repo": "shotbyadii/ColorOS-Mods",
+"path": "release v0.1.8/LockVideoCover.apk",
+"name": "res/raw/default_idle_wallpaper.mp4",
+"url": "https://github.com/shotbyadii/ColorOS-Mods/releases/download/v0.1.8/LockVideoCover.apk",
+"z": 321868,
+"zip": [
+3676,
+321868,
+0
+]
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "AsusZen8/assets/media",
+"name": "dark.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/AsusZen8/assets/media/dark.mp4",
+"z": 51138467
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "AsusZen8/assets/media",
+"name": "dark_preview.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/AsusZen8/assets/media/dark_preview.mp4",
+"z": 28235861
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "AsusZen8/assets/media",
+"name": "light.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/AsusZen8/assets/media/light.mp4",
+"z": 51544908
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "AsusZen8/assets/media",
+"name": "light_preview.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/AsusZen8/assets/media/light_preview.mp4",
+"z": 28439704
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "Sony/assets/cid130",
+"name": "unlocked.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/Sony/assets/cid130/unlocked.mp4",
+"z": 3389223
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "Sony/assets/cid131",
+"name": "unlocked.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/Sony/assets/cid131/unlocked.mp4",
+"z": 2120326
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "Sony/assets/cid132",
+"name": "unlocked.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/Sony/assets/cid132/unlocked.mp4",
+"z": 7068486
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "Sony/assets/cid133",
+"name": "unlocked.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/Sony/assets/cid133/unlocked.mp4",
+"z": 4254276
+},
+{
+"repo": "AyraHikari/AndroidWallpaperPorts",
+"path": "Sony/assets/cid136",
+"name": "unlocked.mp4",
+"url": "https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/Sony/assets/cid136/unlocked.mp4",
+"z": 2017850
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "app/src/main/assets/wallpapers/ColorOS",
+"name": "ColorOS17.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/app/src/main/assets/wallpapers/ColorOS/ColorOS17.mp4",
+"z": 171541
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "app/src/main/assets/wallpapers/ColorOS",
+"name": "ColorOS17_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/app/src/main/assets/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"z": 451704
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "app/src/main/assets/wallpapers/ColorOS",
+"name": "ColorOS_Horizon.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/app/src/main/assets/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"z": 3010333
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "app/src/main/assets/wallpapers/ColorOS",
+"name": "ColorOS_Horizon_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/app/src/main/assets/wallpapers/ColorOS/ColorOS_Horizon_rev.mp4",
+"z": 722396
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/ColorOS",
+"name": "ColorOS17.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/ColorOS/ColorOS17.mp4",
+"z": 3650928
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro-Max",
+"name": "wallpaper_BK.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_BK.mp4",
+"z": 8042156
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro-Max",
+"name": "wallpaper_CY.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_CY.mp4",
+"z": 7271959
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro-Max",
+"name": "wallpaper_DB.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_DB.mp4",
+"z": 8823546
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro-Max",
+"name": "wallpaper_PK.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_PK.mp4",
+"z": 7267245
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro-Max",
+"name": "wallpaper_WH.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_WH.mp4",
+"z": 7015386
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro",
+"name": "Light01.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro/Light01.mp4",
+"z": 7816018
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro",
+"name": "Light02.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro/Light02.mp4",
+"z": 5780638
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro",
+"name": "Light03.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro/Light03.mp4",
+"z": 5495503
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro",
+"name": "Light04.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro/Light04.mp4",
+"z": 6482418
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wall/HyperOS/Xiaomi-18-Pro",
+"name": "Light05.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro/Light05.mp4",
+"z": 6669580
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/ColorOS",
+"name": "ColorOS17.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/ColorOS/ColorOS17.mp4",
+"z": 171541
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/ColorOS",
+"name": "ColorOS17_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"z": 451704
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/ColorOS",
+"name": "ColorOS_Horizon.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"z": 3010333
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/ColorOS",
+"name": "ColorOS_Horizon_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/ColorOS/ColorOS_Horizon_rev.mp4",
+"z": 722396
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "Green.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/Green.mp4",
+"z": 279260
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "GreenDark.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/GreenDark.mp4",
+"z": 250504
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "GreenDark_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/GreenDark_rev.mp4",
+"z": 242383
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "Green_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/Green_rev.mp4",
+"z": 271676
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "Silver.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/Silver.mp4",
+"z": 283504
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "SilverDark.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/SilverDark.mp4",
+"z": 248056
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "SilverDark_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/SilverDark_rev.mp4",
+"z": 238209
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-10-Fold",
+"name": "Silver_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-10-Fold/Silver_rev.mp4",
+"z": 275066
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "Midnight.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/Midnight.mp4",
+"z": 1688906
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "MidnightDark.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/MidnightDark.mp4",
+"z": 734257
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "MidnightDark_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/MidnightDark_rev.mp4",
+"z": 747018
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "Midnight_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/Midnight_rev.mp4",
+"z": 1703815
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "Pine.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/Pine.mp4",
+"z": 655271
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "PineDark.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/PineDark.mp4",
+"z": 258363
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "PineDark_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/PineDark_rev.mp4",
+"z": 260587
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Pixel-11-Fold",
+"name": "Pine_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Pixel-11-Fold/Pine_rev.mp4",
+"z": 666328
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_BK.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_BK.mp4",
+"z": 395910
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_BK_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_BK_rev.mp4",
+"z": 422192
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_CY.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_CY.mp4",
+"z": 365948
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_CY_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_CY_rev.mp4",
+"z": 383184
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_DB.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_DB.mp4",
+"z": 472180
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_DB_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_DB_rev.mp4",
+"z": 459248
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_PK.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_PK.mp4",
+"z": 359348
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_PK_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_PK_rev.mp4",
+"z": 382650
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_WH.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_WH.mp4",
+"z": 375174
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro-Max",
+"name": "wallpaper_WH_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro-Max/wallpaper_WH_rev.mp4",
+"z": 395887
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light01.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light01.mp4",
+"z": 391675
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light01_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light01_rev.mp4",
+"z": 389343
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light02.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light02.mp4",
+"z": 251217
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light02_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light02_rev.mp4",
+"z": 269782
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light03.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light03.mp4",
+"z": 292600
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light03_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light03_rev.mp4",
+"z": 312483
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light04.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light04.mp4",
+"z": 310458
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light04_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light04_rev.mp4",
+"z": 325196
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light05.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light05.mp4",
+"z": 303302
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "wallpapers/Xiaomi-18-Pro",
+"name": "Light05_rev.mp4",
+"url": "https://raw.githubusercontent.com/WollyDev24/Nova/main/wallpapers/Xiaomi-18-Pro/Light05_rev.mp4",
+"z": 320420
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"z": 171541,
+"zip": [
+13077516,
+171541,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"z": 451704,
+"zip": [
+13249132,
+451704,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"z": 3010333,
+"zip": [
+13700912,
+3010333,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.13/Nova-1.1.1-dev.13.apk",
+"z": 722396,
+"zip": [
+16711324,
+722396,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"z": 171541,
+"zip": [
+13077516,
+171541,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"z": 451704,
+"zip": [
+13249132,
+451704,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"z": 3010333,
+"zip": [
+13700912,
+3010333,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.12/Nova-1.1.1-dev.12.apk",
+"z": 722396,
+"zip": [
+16711324,
+722396,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"z": 171541,
+"zip": [
+13077516,
+171541,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"z": 451704,
+"zip": [
+13249132,
+451704,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.11/Nova-1.1.1-dev.11.apk",
+"z": 3010333,
+"zip": [
+13700912,
+3010333,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"z": 171541,
+"zip": [
+13077516,
+171541,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS17_rev.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"z": 451704,
+"zip": [
+13249132,
+451704,
+0
+]
+},
+{
+"repo": "WollyDev24/Nova",
+"path": "release v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"name": "assets/wallpapers/ColorOS/ColorOS_Horizon.mp4",
+"url": "https://github.com/WollyDev24/Nova/releases/download/v1.1.1-dev.10/Nova-1.1.1-dev.10.apk",
+"z": 3010333,
+"zip": [
+13700912,
+3010333,
+0
+]
+}
+],
 "bad": {}
 }
