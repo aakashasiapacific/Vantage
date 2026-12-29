@@ -122,6 +122,18 @@ def archive():
         if v: out.append(dict(x, files=v)); print(i, '|', x.get('title'), '|', x.get('creator'), '|', x.get('licenseurl'), '|', len(v), 'videos', max((min(f['w'], f['h']), max(f['w'], f['h'])) for f in v), flush=True)
     save('archive', out)
 
+def archive_makers():
+    """The same on the Internet Archive, maker by maker."""
+    names = 'oppo|coloros|find x|reno|vivo|originos|funtouch|iqoo|realme|oneplus|oxygenos|hydrogenos|xiaomi|miui|hyperos|redmi|poco|black shark|samsung|galaxy|one ui|good lock|pixel|google|nexus|nothing|cmf|motorola|moto|lenovo|huawei|harmonyos|emui|honor|magicos|sony|xperia|asus|rog phone|zenfone|zte|nubia|redmagic|axon|meizu|flyme|infinix|xos|tecno|hios|itel|lg|htc|sharp|aquos|nokia|hmd|fairphone|essential phone|razer phone|iphone|ios|ipad|lava|micromax|leeco|smartisan|tcl|alcatel|wiko|blackberry|surface duo'.split('|'); rows = {}
+    for n in names:
+        q = f'title:("{n}") AND (title:(wallpaper*) OR subject:(wallpaper*) OR description:("live wallpaper*"))'; d = js('https://archive.org/advancedsearch.php?q=' + urllib.parse.quote(q) + '&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=licenseurl&fl[]=item_size&rows=100&output=json') or {}
+        for x in (d.get('response') or {}).get('docs', []): rows.setdefault(x['identifier'], dict(x, q=n))
+    print(len(rows), 'items', flush=True); out = []
+    for i, x in rows.items():
+        d = js('https://archive.org/metadata/' + urllib.parse.quote(i)) or {}; f = d.get('files', []); v = [{'n': k['name'], 'z': int(k.get('size') or 0), 'w': int(k.get('width') or 0), 'h': int(k.get('height') or 0), 's': k.get('length')} for k in f if re.search(r'\.(mp4|mov|webm|mkv|m4v|zip|apk|apkm|rar|7z)$', k['name'], re.I) and k.get('source') == 'original']
+        if v: out.append(dict(x, files=v)); print(i, '|', str(x.get('title'))[:80], '|', x.get('creator'), '|', len(v), 'files', sum(1 for k in v if min(k['w'], k['h']) >= 1080), 'at 1080 |', [k['n'][:40] for k in v[:2]], flush=True)
+    save('archive_makers', out)
+
 def nasa():
     rows = {}
     for q in 'earth from space night timelapse|aurora space station|earth views 4k|ISS timelapse|solar dynamics observatory 4k|jupiter juno|nebula flythrough|galaxy zoom|ocean currents perpetual ocean|hurricane from space|moon 4k|mars flyover|milky way|sun ultra hd|city lights at night from space|eclipse'.split('|'):
@@ -130,7 +142,7 @@ def nasa():
             i = x['data'][0]; rows.setdefault(i['nasa_id'], {'id': i['nasa_id'], 'title': i.get('title'), 'date': i.get('date_created', '')[:10], 'center': i.get('center'), 'desc': (i.get('description') or '')[:300], 'files': x['href'], 'pv': next((l['href'] for l in x.get('links') or [] if l['href'].endswith('.jpg')), None), 'q': q})
     save('nasa', list(rows.values()))
 
-JOBS = {'archive': archive, 'commons_cats': commons_cats, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
+JOBS = {'archive': archive, 'archive_makers': archive_makers, 'commons_cats': commons_cats, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
 with cf.ThreadPoolExecutor(8) as ex:
     fs = {ex.submit(JOBS[k]): k for k in (sys.argv[1:] or JOBS)}
     for f in cf.as_completed(fs):

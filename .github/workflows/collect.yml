@@ -1,19 +1,18 @@
 name: collect
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { source: { default: commons_cats } } } }
 permissions: { contents: write }
 jobs:
   collect:
     runs-on: ubuntu-24.04
     timeout-minutes: 110
-    strategy: { fail-fast: false, matrix: { source: [commons_cats] } }
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -u tools/catalog/collect.py ${{ matrix.source }}
+      - run: python3 -u tools/catalog/collect.py ${{ inputs.source }}
       - name: keep the list on a branch of its own
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for n in 1 2 3 4 5 6; do
             D=$(mktemp -d); if git fetch -q origin lists; then git worktree add -q --detach $D/l FETCH_HEAD; else git worktree add -q --orphan -b lists-$n $D/l; fi
-            cp out/*.json $D/l/ && cd $D/l && git add -A && (git diff --cached --quiet || git commit -qm "${{ matrix.source }}, read on $(date -u +%F)") && git push -q origin HEAD:refs/heads/lists && exit 0
+            cp out/*.json $D/l/ && cd $D/l && git add -A && (git diff --cached --quiet || git commit -qm "${{ inputs.source }}, read on $(date -u +%F)") && git push -q origin HEAD:refs/heads/lists && exit 0
             cd "$GITHUB_WORKSPACE"; sleep $((n*4))
           done; exit 1
