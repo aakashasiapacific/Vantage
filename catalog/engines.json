@@ -72,6 +72,15 @@
 "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
 },
 {
+"t": "Android classics",
+"b": "Google",
+"k": "teal",
+"n": "46 old live wallpapers rebuilt for new phones: Nexus, Phase Beam, Magic Smoke, Holo Spiral, jellyfish, grass, aurora and more. They react to touch and tilt.",
+"w": "Made for Android 7 and up. Nobody has reported on One UI 8 yet.",
+"u": "https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers",
+"ul": "Get it on GitHub"
+},
+{
 "t": "Xiaomi Super Earth",
 "b": "Xiaomi",
 "k": "blue",
@@ -133,6 +142,15 @@
 "w": "Last updated in 2021. Not confirmed on One UI 8.",
 "u": "https://www.apkmirror.com/apk/linuxct/oxygenos-11-lwp-by-linuxct/",
 "ul": "Open APKMirror"
+},
+{
+"t": "Nova",
+"b": "Xiaomi",
+"k": "orange",
+"n": "The Xiaomi 18 Pro, Pixel 11 Fold and ColorOS 17 wallpapers with their unlock motion: they play when you unlock and run backwards when you lock.",
+"w": "Not confirmed on One UI 8.",
+"u": "https://github.com/WollyDev24/Nova",
+"ul": "Get it on GitHub"
 },
 {
 "t": "HyperOS 4 set",
