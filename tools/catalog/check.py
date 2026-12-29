@@ -65,7 +65,8 @@ def look(it):
         if it.get('whole') and r['z'] < 90e6:
             with tempfile.TemporaryDirectory() as d:
                 p = os.path.join(d, 'v'); s, _, body, _ = fetch(u, timeout=120)
-                if s != 200 or len(body) != r['z']: r['bad'] = f'sent {len(body)} of {r["z"]} bytes'; return r
+                if s != 200 or r['z'] and len(body) != r['z']: r['bad'] = f'sent {len(body)} of {r["z"]} bytes'; return r
+                r['z'] = len(body)
                 open(p, 'wb').write(body); a = every(p, w, hh); n = len(a); r['n'] = n
                 if n < 8: r['bad'] = f'only {n} frames'; return r
                 step = np.abs(a[1:]-a[:-1]).mean((1, 2, 3)); r['gap'] = round(float(np.abs(a[-1]-a[0]).mean()), 2); r['step'] = round(float(np.percentile(step, 90)), 3); r['move'] = round(float(step.mean()*(n-1)/max(.1, secs)), 2)
@@ -83,7 +84,7 @@ def look(it):
     return r
 
 def load(): return json.load(open(STORE)) if os.path.exists(STORE) else {}
-def run(items, workers=6, minutes=300, redo=lambda r: r.get('status') in (0, 429, 500, 502, 503, 504) or 'too slow' in r.get('bad', '')):
+def run(items, workers=6, minutes=300, redo=lambda r: r.get('status') in (0, 429, 500, 502, 503, 504) or 'too slow' in r.get('bad', '') or r.get('bad', '').startswith('sent ')):
     """Hosts are worked through side by side, but each host only one link at a time."""
     seen = load(); todo = {}; t0 = time.time()
     for i in items:
@@ -101,7 +102,7 @@ def save(seen): t = STORE + '.tmp'; json.dump(dict(sorted(seen.items())), open(t
 def want(source, lists):
     """The links of one source that need opening."""
     r = json.load(open(os.path.join(lists, source + '.json'))); out = []
-    if source == 'binarycores': out = [{'url': x['url'], 'pv': x['pv'], 'whole': True} for x in r]
+    if source == 'binarycores': out = [{'url': x['url'], 'pv': x['pv'] or re.sub(r'\.\w+$', '.webp', x['url']), 'whole': True} for x in r if '-preview.' not in x['url'] and (x['w'] or 1080) >= 1080]
     if source == 'apple':
         for x in r:
             for k in ('url-1080-H264', 'url-4K-SDR'): out += [{'url': u, 'pv': x.get('previewImage') if k == 'url-1080-H264' else None} for u in x.get(k, [])]

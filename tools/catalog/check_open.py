@@ -28,7 +28,7 @@ hosts = {}
 for x in P: hosts.setdefault(urllib.parse.urlsplit(x['url']).hostname, []).append(x)
 done = [0]
 def lane(l):
-    for x in l: one(x); done[0] += 1; r = seen[x['key']]; print(done[0], x['key'], r.get('status'), r.get('w'), r.get('s'), 'move', r.get('move'), r.get('colour'), r.get('bad', ''), flush=True)
+    for x in l: one(x); done[0] += 1; r = seen[x['key']]; print(done[0], x['key'], r.get('status'), r.get('w'), r.get('s'), 'move', r.get('move'), r.get('colour'), r.get('bad', ''), flush=True); done[0] % 20 or json.dump(dict(seen), open(STORE, 'w'), indent=0)
 lanes = [v[i::3] for v in hosts.values() for i in range(3)]
 with cf.ThreadPoolExecutor(len(lanes)) as ex: list(ex.map(lane, lanes))
 keep = {x['key'] for x in P}; json.dump({k: v for k, v in sorted(seen.items()) if k in keep}, open(STORE, 'w'), indent=0)

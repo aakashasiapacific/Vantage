@@ -5,7 +5,7 @@
 # Every build works in a fresh temporary folder. The finished app is copied to build/app.apk.
 set -e; cd "$(dirname "$0")"; unset JAVA_TOOL_OPTIONS; [ -f local.env ] && . ./local.env
 O=$(mktemp -d /tmp/vantage-build.XXXXXX); mkdir -p build $O/cls $O/dex $O/assets; APP_ID=${APP_ID:-app.vantage}
-CATALOG=${CATALOG:-catalog/catalog.json}; python3 -c "import json,sys; json.dump(json.load(open(sys.argv[1])),open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))" $CATALOG $O/assets/catalog.json; [ -d catalog/p ] && cp -r catalog/p $O/assets/p
+CATALOG=${CATALOG:-catalog/catalog.json}; python3 -c "import json,sys; json.dump(json.load(open(sys.argv[1])),open(sys.argv[2],'w'),ensure_ascii=False,separators=(',',':'))" $CATALOG $O/assets/catalog.json; P=${PREVIEWS:-catalog/p}; [ -d $P ] && cp -r $P $O/assets/p || true
 aapt2 compile --dir app/res -o $O/res.zip
 aapt2 link -o $O/base.apk -I ${FRAMEWORK_RES:-$ANDROID_JAR} --manifest app/AndroidManifest.xml -A $O/assets --rename-manifest-package $APP_ID --auto-add-overlay $O/res.zip --java $O/gen --min-sdk-version 28 --target-sdk-version 35 -0 webp
 javac -nowarn --release 8 -cp $ANDROID_JAR -d $O/cls $(find app/src $O/gen -name '*.java') 2>&1 | grep -v "^warning\|^[0-9]* warn\|^Note" || true

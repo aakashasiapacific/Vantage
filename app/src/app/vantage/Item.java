@@ -19,11 +19,13 @@ final class Item {
     /** A stream in pieces, not one file. */
     boolean stream() { return url.contains(".m3u8"); }
     boolean stock() { return "Stock".equals(group); }
+    /** Stock first, then Apple TV, then the open videos. */
+    int rank() { return stock() ? 0 : "Apple TV".equals(group) ? 1 : "Space".equals(brand) ? 2 : 3; }
     boolean wide() { return w > h; }
     /** Is it long and heavy enough to be worth cutting down before it is downloaded? */
     boolean heavy() { return size > 30000000L && secs > 12 && loopSecs(false) < secs*.8f; }
-    /** How much of it to take: 8 to 20 seconds, aiming at 25 MB. */
-    int loopSecs(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return z <= 0 || secs <= 0 ? 20 : Math.round(Math.max(8, Math.min(20, 25e6f*secs/z))); }
+    /** How much of it to take: 6 to 20 seconds, aiming at 25 MB. */
+    int loopSecs(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return z <= 0 || secs <= 0 ? 20 : Math.round(Math.max(6, Math.min(20, 25e6f*secs/z))); }
     long loopSize(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return secs <= 0 ? z : (long)(z*Math.min(1, loopSecs(fine)/secs)); }
     /** Where the short loop starts: the best part if the list names one, else past the opening. */
     float loopFrom(float len) { return Math.max(0, Math.min(secs - len - .5f, from > 0 ? from : secs > 120 ? 12 : Math.min(6, secs*.1f))); }

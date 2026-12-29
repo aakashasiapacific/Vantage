@@ -95,12 +95,12 @@ def opened():
         r = seen.get(x['key']); why = bad(r)
         if not why and (r.get('move') or 0) < .05: why = 'barely moves'
         if why: drop[NAMES[x['src']] + ': ' + why].append(x['key']); continue
-        twin = next((k for k in items if k['g'] not in ('Stock', 'Apple TV') and k['id'] in FP and near(FP[k['id']], r['fp']) <= 5), None)
+        twin = next((k for k in items if k['g'] == 'Open' and k['id'] in FP and near(FP[k['id']], r['fp']) <= 5), None)
         if twin: drop['Open videos: too much like another one'].append(x['key'] + ' = ' + twin['id']); continue
-        FP[x['key']] = r['fp']; i = {'id': x['key'], 't': x['title'], 'b': NAMES[x['src']], 'p': x['sub'], 'g': x['sub'], 'u': x['url'], 'z': r['z'], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *x['mood'].split()), 'd': x['date'], 'by': credit(x['credit']), 'lic': x['lic'], 'pg': x['page'], 'x': r['codec'], 'a': x.get('at'), 'o': x.get('place')}
-        items.append(i)
+        FP[x['key']] = r['fp']; i = {'id': x['key'], 't': x['title'], 'b': 'Space' if x['sub'] in SKY else 'Nature', 'p': x['sub'], 'g': 'Open', 'u': x['url'], 'z': r['z'], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *x['mood'].split()), 'd': x['date'], 'by': credit(x['credit']), 'lic': x['lic'], 'pg': x['page'], 'x': r['codec'], 'a': x.get('at'), 'o': x.get('place')}
+        SRC[NAMES[x['src']]] += 1; items.append(i)
     return len(P)
-FP = {}
+FP = {}; SRC = collections.Counter(); SKY = {'Nebulae', 'Galaxies', 'Star clusters', 'Deep fields', 'Planets', 'Stars', 'Comets', 'Black holes', 'Sun', 'Moon', 'Earth from space'}
 def credit(s): s = re.sub(r'\s+', ' ', re.split(r'Music|Acknowledg|\r|\n', (s or '').replace('\xa0', ' '))[0]).strip(' .;,'); return s if len(s) < 150 else s[:s.rfind(',', 0, 147)] + ' and others'
 
 # ---- sets that open on their own pages
@@ -119,6 +119,6 @@ found = {'stock': stock(), 'apple': apple(), 'open': opened()}; ids = collection
 rank = {'Stock': 0, 'Apple TV': 1}; items.sort(key=lambda i: i['d'], reverse=True); items.sort(key=lambda i: rank.get(i['g'], 2))
 S = sets(); cat = {'v': 1, 'updated': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'items': [{k: (r2(v) if k in ('s', 'a', 'o') else v) for k, v in i.items() if v not in (None, '', 0) or k == 'l'} for i in items], 'sets': S, 'engines': json.load(open(os.path.join(HERE, '..', '..', 'catalog', 'engines.json')))}
 json.dump(cat, open(out, 'w'), ensure_ascii=False, separators=(',', ':')); c = collections.Counter(i['b'] for i in items)
-print(len(items), 'wallpapers;', dict(c)); print(len(S), 'PhWalls sets with', sum(s['c'] for s in S), 'wallpapers;', len(cat['engines']), 'interactive'); print('looked at', found)
+print(len(items), 'wallpapers;', dict(c)); print(len(S), 'PhWalls sets with', sum(s['c'] for s in S), 'wallpapers;', len(cat['engines']), 'interactive'); print('open videos by source', dict(SRC)); print('looked at', found)
 for k, v in sorted(drop.items(), key=lambda k: -len(k[1])): print(' dropped', len(v), k)
 json.dump(drop, open(os.path.splitext(out)[0] + '-dropped.json', 'w'), indent=0)

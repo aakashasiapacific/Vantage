@@ -4,7 +4,7 @@ from device import *
 cat = json.load(open(sys.argv[2])); items = cat['items']; shell('settings put global window_animation_scale 1')
 def pick(f): return next((i for i in items if f(i)), None)
 stock = pick(lambda i: i['g'] == 'Stock' and i['x'] == 'h264' and i['l'] != 2 and i['z'] < 12e6 and i['w'] < i['h']) or pick(lambda i: i['g'] == 'Stock')
-once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); webb = pick(lambda i: i['b'] == 'ESA/Webb'); eso = pick(lambda i: i['b'] == 'ESO'); noir = pick(lambda i: i['b'] == 'NOIRLab')
+once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); webb = pick(lambda i: 'esawebb' in i['id']); eso = pick(lambda i: i['id'].startswith('eso')); noir = pick(lambda i: i['id'].startswith('noirlab')); stream = pick(lambda i: '.m3u8' in i['u'])
 def main(*x): return shell(f'am start -W -n {APP}/app.vantage.Main ' + ' '.join(x))
 def frames(): x = shell(f'dumpsys gfxinfo {APP}'); g = lambda k: (re.search(k + r':\s*([\d.]+)', x) or [0, '?'])[1]; return f"{g('Total frames rendered')} frames, median {g('50th percentile')} ms, 90% {g('90th percentile')} ms, 99% {g('99th percentile')} ms"
 def codecs(): x = shell('dumpsys media.resource_manager'); return len(re.findall(r'Id: |Name: ', x)) and len(re.findall(APP.replace('.', r'\.'), x))
@@ -29,6 +29,7 @@ def play(name, i, words, keep):
     if not g: shot('fail_' + i['id'][:20]) if keep else None; return False
     time.sleep(2.5); m, lit = moving('play_' + name, 1.5, keep); ok(f'{name}: plays and moves', m > .02 and lit > .5 or i['l'] == 2 and lit > .5, f'change {m:.2f}, light {lit:.0f}'); return True
 play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
+play('stream', stream, 'second loop', True)
 print(files())
 if got:
     show(webb['id']); tap('Options'); time.sleep(1); shot('options'); tap('Set wallpaper'); time.sleep(1); shot('where'); shell('input keyevent 4')
@@ -39,7 +40,7 @@ if got:
     ok('loops without a black or frozen moment', low > .5 and still < 3, f'darkest {low:.1f}, still {still} of 13')
 
 # ---- a broken connection, and an app that was closed halfway
-big = pick(lambda i: i['b'] == 'ESA/Webb' and i is not webb and i['z'] < 125e6)
+big = pick(lambda i: 'esawebb' in i['id'] and i is not webb and i['z'] < 125e6)
 if big:
     show(big['id']); tap('Full video', exact=False); time.sleep(4); part = lambda: int((re.findall(r'\s(\d+)\s\S+\s\S+\s' + re.escape(big['id']) + r'\.part', files()) or ['0'])[0]); a = part(); shell('svc wifi disable; svc data disable'); time.sleep(6); mid = part(); shell('svc wifi enable; svc data enable'); time.sleep(16); z = part(); ok('carries on after the connection breaks', z > mid >= a > 0, f'{a>>20} MB, cut at {mid>>20} MB, then {z>>20} MB')
     shell(f'am force-stop {APP}'); time.sleep(1); z = part(); show(big['id']); see('Carry on', wait=8); shot('carry_on'); tap('Carry on', exact=False); time.sleep(5); y = part(); done = f"{big['id']}.mp4" in files(); ok('carries on after the app was closed', y > z or done, f'{z>>20} MB, then ' + ('finished' if done else f'{y>>20} MB'))

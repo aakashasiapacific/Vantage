@@ -70,12 +70,16 @@ final class Catalog {
         for (Item i : all) if ((k.brand.isEmpty() || k.brand.equals(i.brand)) && (k.phone.isEmpty() || k.phone.equals(i.phone)) && (k.colour.isEmpty() || k.colour.equals(i.colour)) && (k.mood.isEmpty() || i.has(k.mood)) && i.matches(w)) l.add(i);
         if (k.fresh) l = new ArrayList<Item>(newest(l, 120)); return l;
     }
-    static List<Item> newest(List<Item> from, int n) { ArrayList<Item> l = new ArrayList<Item>(from); Collections.sort(l, new Comparator<Item>() { @Override public int compare(Item a, Item b) { return b.date.compareTo(a.date); } }); return l.size() > n ? l.subList(0, n) : l; }
+    /** The newest, with stock ones and the rest taking turns so that neither fills the list. */
+    static List<Item> newest(List<Item> from, int n) {
+        ArrayList<Item> s = new ArrayList<Item>(), o = new ArrayList<Item>(), l = new ArrayList<Item>(); for (Item i : from) (i.stock() ? s : o).add(i); Comparator<Item> c = new Comparator<Item>() { @Override public int compare(Item a, Item b) { return b.date.compareTo(a.date); } }; Collections.sort(s, c); Collections.sort(o, c);
+        for (int i = 0; l.size() < n && (i < s.size() || i < o.size()); i++) { if (i < s.size()) l.add(s.get(i)); if (i < o.size() && l.size() < n) l.add(o.get(i)); } return l;
+    }
     List<Item> of(String brand) { ArrayList<Item> l = new ArrayList<Item>(); for (Item i : all) if (i.brand.equals(brand)) l.add(i); return l; }
-    /** Names with how many wallpapers each has, most first. field: b brand, p phone. */
+    /** Names with how many wallpapers each has: phone makers first, most first. field: b brand, p phone or kind. Without a brand, only phones are named. */
     Map<String, Integer> count(char field, Pick k) {
-        final HashMap<String, Integer> m = new HashMap<String, Integer>(); Pick q = new Pick(); q.words = k.words; q.colour = k.colour; q.mood = k.mood; if (field == 'p') q.brand = k.brand;
-        for (Item i : find(q)) { String s = field == 'b' ? i.brand : i.phone; if (s.isEmpty()) continue; Integer n = m.get(s); m.put(s, n == null ? 1 : n + 1); } ArrayList<String> l = new ArrayList<String>(m.keySet());
-        Collections.sort(l, new Comparator<String>() { @Override public int compare(String a, String b) { int d = m.get(b) - m.get(a); return d != 0 ? d : a.compareToIgnoreCase(b); } }); LinkedHashMap<String, Integer> r = new LinkedHashMap<String, Integer>(); for (String s : l) r.put(s, m.get(s)); return r;
+        final HashMap<String, Integer> m = new HashMap<String, Integer>(), rk = new HashMap<String, Integer>(); Pick q = new Pick(); q.words = k.words; q.colour = k.colour; q.mood = k.mood; if (field == 'p') q.brand = k.brand;
+        for (Item i : find(q)) { String s = field == 'b' ? i.brand : i.phone; if (s.isEmpty() || field == 'p' && k.brand.isEmpty() && !i.stock()) continue; rk.put(s, i.rank()); Integer n = m.get(s); m.put(s, n == null ? 1 : n + 1); } ArrayList<String> l = new ArrayList<String>(m.keySet());
+        Collections.sort(l, new Comparator<String>() { @Override public int compare(String a, String b) { int d = rk.get(a) - rk.get(b); if (d == 0) d = m.get(b) - m.get(a); return d != 0 ? d : a.compareToIgnoreCase(b); } }); LinkedHashMap<String, Integer> r = new LinkedHashMap<String, Integer>(); for (String s : l) r.put(s, m.get(s)); return r;
     }
 }
