@@ -102,7 +102,7 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     }
     /** Another app can take the video chip away, and a chip can trip over a video. The last picture stays while this tries again: first the same way, then with Android's own decoder. */
     private void retry(Throwable t) {
-        if (look == null || ++tries > 4) { fail(t); return; } Log.w("vantage", "playing stopped, try " + tries, t); triedAt = now(); if (tries == 2 && !soft) { soft = true; softAt = now(); } want = look; aAt = aBase = 0; h.removeCallbacks(again); h.postDelayed(again, tries == 1 ? 150 : 500L*tries);
+        if (look == null || ++tries > 4) { fail(t); return; } Log.w("vantage", "playing stopped, try " + tries, t); triedAt = now(); if (tries == 2 && !soft) { soft = true; softAt = now(); } else if (tries == 4) soft = false; want = look; aAt = aBase = 0; h.removeCallbacks(again); h.postDelayed(again, tries == 1 ? 150 : 500L*tries);
     }
     private final Runnable again = new Runnable() { @Override public void run() { kick(0); } };
 

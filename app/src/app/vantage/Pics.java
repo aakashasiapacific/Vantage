@@ -57,9 +57,10 @@ final class Pics {
     /** One frame of a video at its source: its index and that frame are all that is downloaded. */
     private static Bitmap far(Item i) throws IOException {
         long t = i.packed ? 0 : (long)(i.secs*5e5); Cut.Range r = i.packed ? null : new Cut.Range(i.url, i.zipAt, i.zipLen, 1<<16); android.media.MediaDataSource d = i.packed ? new Cut.Head(i.url, i.zipAt, i.size) : r;
-        Bitmap b = quick(d, null, t); if (r != null && r.bad != null) throw r.bad; if (b == null) { b = Still.of(d, null, t); if (r != null && r.bad != null) throw r.bad; } return b == null ? null : small(b, i.place);
+        Bitmap b = null; try { b = Still.of(d, null, t); } catch (IOException e) { android.util.Log.w("vantage", "no picture the first way: " + e); } if (r != null && r.bad != null) throw r.bad; if (b == null) { b = quick(d, null, t); if (r != null && r.bad != null) throw r.bad; } return b == null ? null : small(b, i.place);
     }
-    private static Bitmap frame(File f) { Bitmap b = quick(null, f.getPath(), 500000); if (b == null) try { b = Still.of(null, f.getPath(), 500000); } catch (IOException e) { /* no picture then */ } return b == null ? null : small(b, .5f); }
+    private static Bitmap frame(File f) { Bitmap b = null; try { b = Still.of(null, f.getPath(), 500000); } catch (IOException e) { android.util.Log.w("vantage", "no picture the first way: " + e); } if (b == null) b = quick(null, f.getPath(), 500000); return b == null ? null : small(b, .5f); }
+    /** The usual way to read a picture. It fails for some videos with 10-bit colour. */
     private static Bitmap quick(android.media.MediaDataSource d, String path, long t) {
         android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { if (d != null) m.setDataSource(d); else m.setDataSource(path); return m.getFrameAtTime(t, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } }
     }
