@@ -1,5 +1,5 @@
 """Reads what each source publishes about its own videos. Writes one list per source into out/. Downloads no video."""
-import concurrent.futures as cf, html, json, os, re, sys, urllib.parse
+import concurrent.futures as cf, html, json, os, re, sys, time, urllib.parse
 from net import fetch, text, js
 OUT = 'out'; os.makedirs(OUT, exist_ok=True)
 
@@ -28,6 +28,12 @@ def binarycores():
                         t = re.match(r'PT(?:(\d+)M)?([\d.]+)S', x.get('duration', '')); got += 1
                         rows.append({'url': x['contentUrl'], 'pv': x.get('thumbnailUrl'), 'title': html.unescape(x.get('name', '')), 'desc': html.unescape(x.get('description', '')), 'w': x.get('width'), 'h': x.get('height'), 's': (int(t[1] or 0)*60 + float(t[2])) if t else 0, 'date': x.get('uploadDate', '')[:10], 'page': u})
                     todo += [v for v in x.values() if isinstance(v, (dict, list))]
+        if not got:   # older pages carry no data block, only the download links
+            for m in re.finditer(r'https://binarycores\.com/[^"\'\s<>]+?\.(?:mp4|webm|mov)', p):
+                if any(r['url'] == m[0] for r in rows): continue
+                near = re.sub(r'<[^>]+>', ' ', html.unescape(p[max(0, m.start()-1500):m.end()+1500])); d = re.search(r'(\d{3,4})\s*[×x]\s*(\d{3,4})', near); t = re.search(r'([\d.]+)\s*s(?:ec|\b)', near); im = re.findall(r'https://binarycores\.com/[^"\'\s<>]+?(?:poster|preview)[^"\'\s<>]*?\.(?:webp|jpg|png)', p[max(0, m.start()-2500):m.end()+500]); got += 1
+                rows.append({'url': m[0], 'pv': im[-1] if im else None, 'title': '', 'desc': '', 'w': int(d[1]) if d else None, 'h': int(d[2]) if d else None, 's': float(t[1]) if t else 0, 'date': '', 'page': u})
+            if not got: i = p.lower().find('live wallpaper', 20000); print('    no links;', len(p), re.sub(r'\s+', ' ', p[i-200:i+500]) if i > 0 else '')
         for r in rows[-got:] if got else []: r['set'] = html.unescape(name)
         print(' ', got, u, name)
     seen, uniq = set(), []
@@ -67,18 +73,18 @@ def commons():
     """Openly licensed videos on Wikimedia Commons, 2.7K or wider, or tall ones 1080 px or wider."""
     A = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=search&gsrnamespace=6&gsrlimit=50&prop=videoinfo&viprop=url|size|mime|extmetadata|derivatives&viextmetadatafilter=LicenseShortName|Artist|Credit|ImageDescription|Categories|DateTimeOriginal&viurlwidth=640&gsrsearch='
     words = 'timelapse|time-lapse|aurora borealis|milky way|night sky stars|sunset|sunrise|clouds|fog mountains|waterfall|river stream|lake|ocean waves|sea waves beach|underwater|coral reef fish|jellyfish|whale|dolphin|snow falling|rain window|rain|forest|leaves wind|autumn|flowers|grass|desert dunes|canyon|volcano lava|lava flow|fire flames|candle|smoke|ink water|bubbles|bokeh|city night|traffic night|skyline night|street night|neon|drone aerial|aerial coast|mountain|alps|iceberg|glacier|nebula|galaxy|moon|sun solar|earth from space|international space station|jupiter|mars|mist|lightning storm|campfire|butterfly|birds flock|horses|tram window|train window|fireworks|lanterns|koi fish|aquarium|macro|slow motion water|water drops'.split('|')
-    rows = {}
+    rows, lost = {}, []
     for w in words:
         for q in (f'filetype:video filew:>2700 {w}', f'filetype:video filew:>1070 fileh:>1900 {w}'):
-            s, h, b, u = fetch(A + urllib.parse.quote(q))
-            if s != 200: print('  commons', s, h.get('retry-after'), b[:120]); continue
-            d = json.loads(b)
-            if 'error' in d or 'warnings' in d and not rows: print('  ', str(d.get('error') or d.get('warnings'))[:200])
+            for n in range(6):
+                s, h, b, u = fetch(A + urllib.parse.quote(q)); d = json.loads(b) if s == 200 else {}
+                if s == 200 and 'error' not in d: break
+                miss = str(s) + str((d.get('error') or {}).get('code')); time.sleep(8*(n+1))
+            else: lost.append(w); print('  commons gave up on', q, miss); continue
             for x in ((d.get('query') or {}).get('pages') or {}).values():
                 v = (x.get('videoinfo') or [{}])[0]; m = v.get('extmetadata') or {}; g = lambda k: re.sub('<[^>]+>', '', html.unescape((m.get(k) or {}).get('value') or '')).strip()
                 if x['title'] in rows or not v.get('url'): continue
                 rows[x['title']] = {'title': x['title'][5:], 'url': v['url'], 'w': v.get('width'), 'h': v.get('height'), 's': v.get('duration'), 'z': v.get('size'), 'mime': v.get('mime'), 'lic': g('LicenseShortName'), 'by': g('Artist')[:120], 'credit': g('Credit')[:200], 'desc': g('ImageDescription')[:300], 'cats': g('Categories')[:600], 'date': g('DateTimeOriginal')[:20], 'pv': v.get('thumburl'), 'page': v.get('descriptionurl'), 'q': w, 'd': [[k.get('src'), k.get('width'), k.get('height'), k.get('bandwidth'), k.get('type')] for k in v.get('derivatives') or [] if (k.get('height') or 0) >= 1080]}
-        if len(rows) == 0 and w == 'aurora borealis': break
     save('commons', list(rows.values()))
 
 def nasa():

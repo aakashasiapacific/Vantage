@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Certificates are always checked. Apple signs its video server with its own root, so that root is trusted there and nowhere else. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false"><trust-anchors><certificates src="system" /></trust-anchors></base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">sylvan.apple.com</domain>
+        <trust-anchors><certificates src="system" /><certificates src="@raw/apple_root_ca" /></trust-anchors>
+    </domain-config>
+</network-security-config>

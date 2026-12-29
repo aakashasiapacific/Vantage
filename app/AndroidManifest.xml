@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.vantage" android:versionCode="2" android:versionName="0.2">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+    <uses-feature android:name="android.software.live_wallpaper" android:required="true" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <application android:label="@string/app" android:icon="@mipmap/ic" android:theme="@style/App" android:allowBackup="false" android:hasCode="true" android:extractNativeLibs="false" android:resizeableActivity="true" android:networkSecurityConfig="@xml/net" android:largeHeap="false">
+        <activity android:name="app.vantage.Main" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustNothing" android:configChanges="keyboard|keyboardHidden|navigation">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <activity android:name="app.vantage.Show" android:exported="false" android:configChanges="keyboard|keyboardHidden|navigation" />
+        <activity android:name="app.vantage.Sets" android:exported="false" android:configChanges="keyboard|keyboardHidden|navigation" />
+        <activity android:name="app.vantage.Page" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation" />
+        <service android:name="app.vantage.LoadService" android:exported="false" android:foregroundServiceType="dataSync" />
+        <service android:name="app.vantage.Wall" android:label="@string/app" android:permission="android.permission.BIND_WALLPAPER" android:exported="true">
+            <intent-filter><action android:name="android.service.wallpaper.WallpaperService" /></intent-filter>
+            <meta-data android:name="android.service.wallpaper" android:resource="@xml/wallpaper" />
+        </service>
+    </application>
+</manifest>
