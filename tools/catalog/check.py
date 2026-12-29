@@ -2,7 +2,7 @@
 banding, and whether the end meets the start. Results are kept in catalog/checked.json, so later runs only open new links.
 Pictures and videos are looked at in a temporary folder and thrown away."""
 import concurrent.futures as cf, io, json, math, os, re, subprocess, sys, tempfile, time, urllib.parse
-from net import HERE, fetch
+from net import AGENT, HERE, fetch
 ROOT = os.path.dirname(os.path.dirname(HERE)); STORE = os.environ.get('CHECKED') or os.path.join(ROOT, 'catalog', 'checked.json')
 try: import imageio_ffmpeg; FF = imageio_ffmpeg.get_ffmpeg_exe()
 except ImportError: FF = 'ffmpeg'
@@ -11,7 +11,7 @@ from PIL import Image
 CA = os.path.join(tempfile.gettempdir(), 'vantage-apple.pem')
 if not os.path.exists(CA): open(CA, 'w').write(open(os.path.join(HERE, 'apple_root_ca.pem')).read())
 
-def tls(url): return ['-tls_verify', '1', '-ca_file', CA if 'sylvan.apple.com' in url else '/etc/ssl/certs/ca-certificates.crt'] if url.startswith('https') else []
+def tls(url): return ['-tls_verify', '1', '-ca_file', CA if 'sylvan.apple.com' in url else '/etc/ssl/certs/ca-certificates.crt'] + (['-user_agent', AGENT] if 'wikimedia.org' in url else []) if url.startswith('https') else []
 def probe(url):
     p = subprocess.run(['ffprobe', '-v', 'error', *tls(url), '-select_streams', 'v:0', '-show_entries', 'stream=codec_name,width,height,avg_frame_rate,pix_fmt,color_transfer,nb_frames,duration,bit_rate:format=duration,size,bit_rate', '-of', 'json', url], capture_output=True, text=True, timeout=120)
     d = json.loads(p.stdout or '{}')

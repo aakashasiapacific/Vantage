@@ -1,0 +1,13 @@
+name: scenes from Wikimedia Commons
+on: { workflow_dispatch: { inputs: { list: { default: commons_a } } } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy: { fail-fast: false, matrix: { part: [0, 1] } }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg
+      - run: python3 -u tools/catalog/sheets_commons.py tools/catalog/${{ inputs.list }}.json ${{ inputs.list }}- sheets ${{ matrix.part }} 2
+      - run: tools/catalog/keep.sh "Scenes, ${{ inputs.list }} ${{ matrix.part }}" sheets
