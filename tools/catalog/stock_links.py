@@ -17,8 +17,8 @@ for x in read('folders.json', {'files': []})['files']:
     if not m: print('  no phone for', x['title'][:90], x['name']); continue
     if re.search(r'-\d{8}\.mp4$', x['url']): continue      # a small copy made for the post itself
     add(m[1], m[2], x['name'], x['url'], x['z'], x['post'], x.get('zip'))
-for f in ('more_folders.json', 'drive_folders.json'):
-    for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); add(b, x['phone'] if b == 'OnePlus' else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
+for f in ('more_folders.json', 'drive_folders.json', 'brand_folders.json'):
+    for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); full = b in ('OnePlus', 'Redmi', 'POCO'); add('Xiaomi' if b in ('Redmi', 'POCO') else b, x['phone'] if full else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forge.txt')):
     size, path = l.rstrip('\n').split(' | '); add('Samsung', 'Galaxy Z Fold7' if 'Fold 7' in path else 'Galaxy Z Fold6', path.rsplit('/', 1)[1], 'https://downloads.sourceforge.net/project/androidsage/' + urllib.parse.quote(path), int(float(size)*1e6), 'https://sourceforge.net/projects/androidsage/files/' + urllib.parse.quote(path.rsplit('/', 1)[0]) + '/')
 best = {}
