@@ -1,0 +1,11 @@
+name: videos in public folders
+on: { workflow_dispatch: { inputs: { list: { default: more_folders } } } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - run: mkdir -p out && python3 -u tools/catalog/folders.py tools/catalog/${{ inputs.list }}.txt out/${{ inputs.list }}.json
+      - run: tools/catalog/keep.sh "Videos in public folders" out/${{ inputs.list }}.json

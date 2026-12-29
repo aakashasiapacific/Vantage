@@ -2,7 +2,13 @@
 Google Drive folders and files, zip files (only their table of contents is read), SourceForge folders and plain links. Nothing is downloaded whole."""
 import html, json, os, re, struct, sys, time, urllib.parse
 from net import fetch
-P = json.load(open(sys.argv[1])); out = sys.argv[2]; rows, seen, bad = [], set(), {}
+src0 = sys.argv[1]; out = sys.argv[2]; rows, seen, bad = [], set(), {}
+if src0.endswith('.txt'):      # phone | id | the page that lists it
+    P = {}; page = ''
+    for n, l in enumerate(open(src0)):
+        if l.startswith('@'): page = l[1:].strip()
+        elif '|' in l and l[0] != '#': t, i = [x.strip() for x in l.split('|')[:2]]; P[f'{page}#{n}'] = {'title': t + ' wallpapers', 'site': urllib.parse.urlsplit(page).hostname, 'date': f'{9999-n:04d}', 'links': [f'https://drive.google.com/open?id={i}'], 'phone': t}
+else: P = json.load(open(src0))
 VID = re.compile(r'\.(mp4|webm|mov|mkv|m4v)$', re.I)
 def save(): json.dump({'files': rows, 'bad': bad}, open(out, 'w'), indent=0, ensure_ascii=False)
 def direct(i): return f'https://drive.usercontent.google.com/download?id={i}&export=download&confirm=t'
@@ -36,9 +42,12 @@ def zipped(u, size):
 def file(u, src, path=''):
     if u in seen: return
     seen.add(u); s, h, b, v = fetch(u, headers={'Range': 'bytes=0-3'}, timeout=60); cd = h.get('content-disposition', ''); m = re.search(r"filename\*=UTF-8''([^;]+)", cd) or re.search(r'filename="?([^";]+)', cd); name = urllib.parse.unquote(m[1]) if m else urllib.parse.unquote(u.split('?')[0].rstrip('/').rsplit('/', 1)[-1]); size = int(h.get('content-range', '0/0').rpartition('/')[2] or 0) if s == 206 else int(h.get('content-length') or 0)
-    if s not in (200, 206) or 'text/html' in h.get('content-type', ''): bad[u] = f"{s} {h.get('content-type', '')} {path}"; return
+    if s not in (200, 206) or 'text/html' in h.get('content-type', ''):
+        i = re.search(r'drive\.usercontent.*[?&]id=([\w-]+)', u); n = len(rows)
+        if i and not path and drive(i[1], src): return
+        bad[u] = f"{s} {h.get('content-type', '')} {path}"; return
     if VID.search(name): rows.append({**src, 'name': name, 'path': path, 'url': u, 'z': size, 'parts': s == 206})
-    elif name.lower().endswith('.zip') or b[:4] == b'PK\3\4' and not name.lower().endswith('.apk'):
+    elif name.lower().endswith(('.zip', '.apk')) or b[:4] == b'PK\3\4':
         try: l = zipped(u, size) if s == 206 and size else None
         except Exception as e: l = None; bad[u] = f'{type(e).__name__} {e}'
         if l is None: bad.setdefault(u, f'zip not readable {name} {size}'); return
@@ -48,13 +57,13 @@ def file(u, src, path=''):
 def drive(i, src, path='', depth=0):
     if i in seen or depth > 4: return
     seen.add(i); s, h, b, u = fetch(f'https://drive.google.com/embeddedfolderview?id={i}#list', timeout=60); t = b.decode('utf-8', 'replace')
-    if s != 200: bad['drive folder ' + i] = str(s); return
+    if s != 200: bad['drive folder ' + i] = str(s); return False
     title = re.search(r'<title>([^<]*)', t); title = html.unescape(title[1]) if title else ''; n = 0
     for m in re.finditer(r'<div class="flip-entry" id="entry-([\w-]+)".*?<a href="([^"]+)".*?<div class="flip-entry-title">([^<]*)', t, re.S):
         n += 1; name = html.unescape(m[3])
         if '/folders/' in m[2]: drive(m[1], src, f'{path}/{title}' if not path else path + '/' + name, depth + 1)
-        elif VID.search(name) or name.lower().endswith('.zip'): file(direct(m[1]), src, f'{path}/{title}')
-    print('  ', title[:60], n, 'entries', len(rows), 'videos so far', flush=True)
+        elif VID.search(name) or name.lower().endswith(('.zip', '.apk')): file(direct(m[1]), src, f'{path}/{title}')
+    print('  ', title[:60], n, 'entries', len(rows), 'videos so far', flush=True); return n > 0
 def forge(u, src):
     m = re.match(r'https?://sourceforge\.net/projects/([\w-]+)(?:/files/?(.*))?', u); path = urllib.parse.unquote((m[2] or '').split('?')[0]).strip('/'); path = re.sub(r'/download$', '', path); k = m[1] + '/' + path
     if k in seen: return
@@ -70,7 +79,7 @@ def forge(u, src):
 t0 = time.time(); todo = sorted(P.items(), key=lambda k: k[1]['date'], reverse=True)
 for post, x in todo:
     if not re.search(r'wallpaper|sfondi|sfondo', x['title'], re.I): continue
-    src = {'post': post, 'title': x['title'], 'site': x['site'], 'date': x['date']}; l = [u for u in x['links'] if re.search(r'drive\.google\.com|sourceforge\.net|appmifile|\.(mp4|webm|mov|zip)(\?|#|$)', u, re.I) and not re.search(r'miui_|ota|factory', u, re.I)]
+    src = {'post': post.split('#')[0], 'title': x['title'], 'site': x['site'], 'date': x['date'], **({'phone': x['phone']} if 'phone' in x else {})}; l = [u for u in x['links'] if re.search(r'drive\.google\.com|sourceforge\.net|appmifile|\.(mp4|webm|mov|zip)(\?|#|$)', u, re.I) and not re.search(r'miui_|ota|factory', u, re.I)]
     if not l: continue
     print(x['date'], x['site'], x['title'][:90], len(l), flush=True)
     for u in l:
