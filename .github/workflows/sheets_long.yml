@@ -1,0 +1,12 @@
+name: scenes of long videos
+on: { push: { paths: ['tools/catalog/sheets_long.py', 'tools/catalog/long_*.json', '.github/workflows/sheets_long.yml'] } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg
+      - run: python3 -u tools/catalog/sheets_long.py tools/catalog/long_nasa.json nasa sheets
+      - run: tools/catalog/keep.sh "Scenes of long NASA videos" sheets
