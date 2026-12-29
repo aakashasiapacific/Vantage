@@ -163,6 +163,15 @@
 "u2": "https://www.getdroidtips.com/meizu-flyme-os-8-live-wallpapers/"
 },
 {
+"t": "Meizu 18 set",
+"b": "Meizu",
+"k": "grey",
+"n": "The live wallpapers of the Meizu 18, in a collection with a dozen other phones' ports.",
+"w": "From 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/c/1545691",
+"ul": "Open its page"
+},
+{
 "t": "Moto Interactive",
 "b": "Motorola",
 "k": "orange",
@@ -173,12 +182,39 @@
 "u2": "https://xdaforums.com/t/moto-interactive-live-wallpapers-ports-the-most-comprehensive-collection.4608679/"
 },
 {
+"t": "Razr red and blue",
+"b": "Motorola",
+"k": "red",
+"n": "The two live wallpapers that came only on the 2019 Razr, as two small apps.",
+"w": "From 2020. Not confirmed on One UI 8.",
+"u": "https://www.droidviews.com/?p=152398",
+"ul": "Open its page"
+},
+{
+"t": "Velvet 2 Pro set",
+"b": "LG",
+"k": "purple",
+"n": "The live wallpapers of the LG Velvet 2 Pro, a phone LG never sold in shops.",
+"w": "From 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1604622/",
+"ul": "Open its page"
+},
+{
 "t": "Find X5 Pro set",
 "b": "OPPO",
 "k": "gold",
 "n": "The live wallpapers of the 2022 Find X5 Pro as an app.",
 "w": "Made for any Android phone in 2022. Not confirmed on One UI 8.",
 "u": "https://store.kde.org/p/1686492",
+"ul": "Open its page"
+},
+{
+"t": "vivo Power Cube",
+"b": "vivo",
+"k": "blue",
+"n": "vivo's cube wallpaper, which shows how full the battery is, as an app.",
+"w": "Ported in 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1644051",
 "ul": "Open its page"
 },
 {

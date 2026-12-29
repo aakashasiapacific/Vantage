@@ -29,6 +29,16 @@ def play(name, i, words, keep):
     if not g: shot('fail_' + i['id'][:20], keep); return False
     time.sleep(2.5); m, lit = moving('play_' + name, 1.5, keep); ok(f'{name}: plays and moves', m > .02 and lit > .5 or i['l'] == 2 and lit > .5, f'change {m:.2f}, light {lit:.0f}'); return True
 play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); play('apple_2', soft, 'second loop', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
+# makers' videos kept on other sites: each kind of place, then pictures read out of a video
+near = lambda f: min((i for i in items if i['g'] == 'Stock' and f(i)), key=lambda i: i['z'], default=None)
+for n, f in (('drive', lambda i: 'drive.usercontent' in i['u'] and 'zp' not in i and i['l'] == 0), ('drive_once', lambda i: 'drive.usercontent' in i['u'] and 'zp' not in i and i['l'] == 2 and i['x'] == 'h264'), ('iphone_mov', lambda i: i['u'].endswith('.mov') and 'archive.org' in i['u']), ('sony', lambda i: i['b'] == 'Sony'), ('in_a_zip', lambda i: 'zp' in i), ('photo_album', lambda i: 'lh3.' in i['u']), ('sourceforge', lambda i: 'sourceforge' in i['u'])): play(n, near(f), 'Download', False)
+hosts = {}
+for i in items:
+    if i.get('v') == 'frame': hosts.setdefault(i['u'].split('/')[2] + (' zip' if 'zp' in i else ''), i)
+for h, i in hosts.items():
+    show(i); t0 = time.time(); z = 0
+    while time.time()-t0 < 45 and not z: time.sleep(2); z = int((re.findall(r'(\d+) \S*' + re.escape(i['id']) + r'\.webp', shell(f"find /data/data/{APP} -name '{i['id']}.webp' -exec stat -c '%s %n' {{}} +")) or ['0'])[0])
+    ok(f'picture read out of the video, {h}', z > 900, f'{i["t"]}: {z} bytes after {time.time()-t0:.0f} s')
 play('stream', stream, 'second loop', True); play('scene', scene, 'second loop', True); play('hour_long_film', film, 'second loop', True)
 print(files())
 # the cut files, checked by another decoder

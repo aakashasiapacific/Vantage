@@ -151,12 +151,14 @@ def credit(s): s = re.sub(r'\s+', ' ', re.split(r'Music|Acknowledg|\r|\n', (s or
 # ---- sets that open on their own pages
 BR = {'huawei': 'Huawei', 'oppo': 'OPPO', 'oneplus': 'OnePlus', 'samsung': 'Samsung', 'honor': 'HONOR', 'redmagic': 'RedMagic', 'iqoo': 'iQOO', 'vivo': 'vivo', 'xiaomi': 'Xiaomi', 'google-pixel': 'Google', 'sony': 'Sony', 'asus-rog-phone': 'ASUS', 'meizu': 'Meizu', 'nubia': 'nubia', 'lg': 'LG', 'zte': 'ZTE', 'lenovo': 'Lenovo', 'realme': 'realme'}
 COVERED = {'OnePlus 16', 'ColorOS 17', 'OPPO Reno 16 Pro', 'Google Pixel 10 Pro Fold', 'vivo X200 Ultra', 'vivo X200s', 'Samsung Galaxy A36', 'Samsung Galaxy A56', 'ASUS ROG Phone 9 FE', 'Samsung Galaxy S25', 'Samsung Galaxy S25 Ultra', 'Samsung Galaxy S24', 'Samsung Galaxy S24 Ultra', 'Samsung Galaxy S23', 'OnePlus 11', 'Samsung Galaxy S21', 'Samsung Galaxy S21 Ultra'}
+def plain(s): return re.sub(r'samsung|sony|asus|vivo|oppo|xiaomi|apple|google|5g|series|[^a-z0-9]', '', s.lower().replace('+', 'plus'))
 def sets():
-    l = []
+    l = []; have = collections.Counter(plain(i['p']) for i in items if i['g'] == 'Stock')
     for x in read('phwalls.json', []):
         big = [r for r in x['resolutions'] if min(int(v) for v in re.split('[×x]', r)) >= 1080]
         if not big: drop['PhWalls sets: all under 1080 px'].append(x['name']); continue
         if x['name'] in COVERED: drop['PhWalls sets: already in the main list'].append(x['name']); continue
+        if have[plain(x['name'])] >= x['count']: drop['PhWalls sets: already in the main list'].append(x['name']); continue
         l.append({'t': re.sub(r'^HUAWEI', 'Huawei', x['name']), 'b': BR[x['brand']], 'c': x['count'], 'n': '' if len(big) == len(x['resolutions']) else 'some are under 1080 px', 'u': x['url'], 'd': x['releaseDate'].replace('/', '-')})
     return l + json.load(open(os.path.join(HERE, 'more_sets.json')))     # sets found one by one on other sites
 
