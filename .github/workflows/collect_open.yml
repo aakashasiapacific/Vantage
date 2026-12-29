@@ -1,0 +1,12 @@
+name: collect open videos
+on: { push: { paths: ['tools/catalog/collect_open.py', '.github/workflows/collect_open.yml'] } }
+permissions: { contents: write }
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy: { fail-fast: false, matrix: { source: [dareful, svs, nasa4k] } }
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -u tools/catalog/collect_open.py ${{ matrix.source }}
+      - run: tools/catalog/keep.sh "${{ matrix.source }}, read" out/${{ matrix.source }}.json
