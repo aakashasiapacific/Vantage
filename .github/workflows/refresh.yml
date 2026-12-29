@@ -18,9 +18,13 @@ jobs:
         run: |
           for s in binarycores apple; do CHECKED=$PWD/../lists/checked-$s.json AGAIN=1 python3 -u tools/catalog/check.py $s ../lists 100 | tail -40; done
           mkdir -p open; cp -r ../lists/open/. open/; python3 -u tools/catalog/check_open.py open | tail -5; cp open/checked-open.json ../lists/
+      - name: the makers' videos on other sites
+        run: |
+          python3 -u tools/catalog/albums.py tools/catalog/albums.txt out/albums.json | tail -3 && python3 tools/catalog/newer.py ../lists/albums.json out/albums.json
+          python3 tools/catalog/stock_links.py ../lists ../lists/stock_links.json | tail -1; AGAIN=1 python3 -u tools/catalog/check_stock.py ../lists/stock_links.json ../lists/checked-stock.json 80 | tail -40
       - run: python3 tools/catalog/build.py ../lists /tmp/catalog.json && python3 tools/catalog/newer.py --list catalog/catalog.json /tmp/catalog.json
       - if: always()
-        run: tools/catalog/keep.sh "Links opened again" ../lists/binarycores.json ../lists/checked-binarycores.json ../lists/checked-apple.json
+        run: tools/catalog/keep.sh "Links opened again" ../lists/binarycores.json ../lists/checked-binarycores.json ../lists/checked-apple.json ../lists/albums.json ../lists/stock_links.json ../lists/checked-stock.json
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalog/catalog.json && (git diff --cached --quiet || (git commit -qm "Catalogue of $(date -u +%F)" && git pull -q --rebase origin main && git push -q origin HEAD:main))

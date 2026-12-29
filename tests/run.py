@@ -1,7 +1,7 @@
 """The whole journey on an emulator, with real downloads. Run as: python3 tests/run.py OUT CATALOG"""
 import json, re, sys, time
 from device import *
-cat = json.load(open(sys.argv[2])); items = cat['items']; shell('settings put global window_animation_scale 1')
+cat = json.load(open(sys.argv[2])); items = cat['items'] + cat.get('new', []); shell('settings put global window_animation_scale 1')
 def pick(f): return next((i for i in items if f(i)), None)
 stock = pick(lambda i: i['g'] == 'Stock' and i['x'] == 'h264' and i['l'] != 2 and i['z'] < 12e6 and i['w'] < i['h']) or pick(lambda i: i['g'] == 'Stock')
 once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); soft = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i and i is not apple); webb = pick(lambda i: 'esawebb' in i['id']); eso = pick(lambda i: i['id'].startswith('eso')); noir = pick(lambda i: i['id'].startswith('noirlab')); stream = pick(lambda i: '.m3u8' in i['u']); scene = pick(lambda i: i.get('n') and '.m3u8' not in i['u']); film = pick(lambda i: i.get('n') and i['z'] > 5e9)

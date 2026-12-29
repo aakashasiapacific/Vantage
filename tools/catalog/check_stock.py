@@ -64,6 +64,15 @@ def look(x):
 
 if __name__ == '__main__':
     items = json.load(open(sys.argv[1])); out = sys.argv[2]; minutes = float(sys.argv[3]) if len(sys.argv) > 3 else 90; seen = json.load(open(out)) if os.path.exists(out) else {}; t0 = time.time(); hosts = {}
+    if os.environ.get('AGAIN'):      # the weekly look: everything known so far, and does each link still answer?
+        import glob
+        for p in sorted(glob.glob(os.path.join(os.path.dirname(out) or '.', 'checked-stock*.json'))): seen.update(json.load(open(p)))
+        def still(x):
+            r = seen.get(x['key'])
+            if not r or r.get('bad') or r.get('status') not in (200, 206) or time.time() - t0 > minutes*30: return
+            a = x['zip'][0] if x.get('zip') else 0; s, h, b, u = fetch(x['url'], headers={'Range': f'bytes={a}-{a+15}'}, timeout=60)
+            if s in (401, 404, 410): print('gone', s, x.get('phone'), x['name'][-50:], flush=True); r['status'] = s
+        with cf.ThreadPoolExecutor(6) as ex: list(ex.map(still, items))
     for x in items:
         r = seen.get(x['key'])
         if not r or r.get('status') in (0, 429, 500, 502, 503) or r.get('bad', '').startswith('sent'): hosts.setdefault(urllib.parse.urlsplit(x['url']).hostname, []).append(x)

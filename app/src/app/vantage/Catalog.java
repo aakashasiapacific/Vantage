@@ -43,6 +43,8 @@ final class Catalog {
     static Catalog parse(byte[] b) throws JSONException {
         JSONObject o = new JSONObject(new String(b, java.nio.charset.StandardCharsets.UTF_8)); if (o.optInt("v") != 1) throw new JSONException("a newer kind of list"); Catalog c = new Catalog(); c.updated = o.optString("updated"); JSONArray a = o.getJSONArray("items");
         for (int i = 0; i < a.length(); i++) { Item x = Item.of(a.getJSONObject(i)); if (!x.id.isEmpty() && x.url.startsWith("https://") && !c.byId.containsKey(x.id)) { c.all.add(x); c.byId.put(x.id, x); } }
+        JSONArray m = o.optJSONArray("new");      // the ones that need version 0.3 or later, each with its place among the others
+        for (int i = 0; m != null && i < m.length(); i++) { Item x = Item.of(m.getJSONObject(i)); if (!x.id.isEmpty() && x.url.startsWith("https://") && !c.byId.containsKey(x.id)) { c.all.add(Math.min(c.all.size(), m.getJSONObject(i).optInt("i")), x); c.byId.put(x.id, x); } }
         links(o.optJSONArray("sets"), c.sets); links(o.optJSONArray("engines"), c.engines); return c;
     }
     private static void links(JSONArray a, List<Link> l) { for (int i = 0; a != null && i < a.length(); i++) { JSONObject o = a.optJSONObject(i); Link x = new Link(); x.title = o.optString("t"); x.by = o.optString("b"); x.note = o.optString("n"); x.tip = o.optString("h"); x.works = o.optString("w"); x.url = o.optString("u"); x.more = o.optString("u2"); x.label = o.optString("ul", "Open its page"); x.see = o.optString("s"); x.date = o.optString("d"); x.count = o.optInt("c"); if (x.url.startsWith("https://")) l.add(x); } }

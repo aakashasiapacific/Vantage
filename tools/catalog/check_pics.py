@@ -25,7 +25,7 @@ def look(i, was):
         r['frame'] = bright(Image.open(io.BytesIO(o))) if o else -1
     return r
 cat, out = json.load(open(sys.argv[1])), sys.argv[2]; minutes = float(sys.argv[3]) if len(sys.argv) > 3 else 40; seen = json.load(open(out)) if os.path.exists(out) else {}; t0 = time.time()
-todo = [i for i in cat['items'] if i['g'] == 'Stock' and 'binarycores' not in i['u'] and (seen.get(i['id'], {}).get('v') != i['v'] or 'bad' in seen[i['id']])]; print(len(todo), 'to look at', flush=True)
+todo = [i for i in cat['items'] + cat.get('new', []) if i['g'] == 'Stock' and 'binarycores' not in i['u'] and (seen.get(i['id'], {}).get('v') != i['v'] or 'bad' in seen[i['id']])]; print(len(todo), 'to look at', flush=True)
 def work(i):
     if time.time() - t0 > minutes*60: return
     try: r = look(i, seen.get(i['id']))

@@ -164,7 +164,9 @@ def sets():
 
 found = {'stock': stock(), 'makers elsewhere': more_stock(), 'apple': apple(), 'open': opened()}; ids = collections.Counter(i['id'] for i in items); assert max(ids.values(), default=1) == 1, [k for k, v in ids.items() if v > 1]
 rank = {'Stock': 0, 'Apple TV': 1}; items.sort(key=lambda i: i['d'], reverse=True); items.sort(key=lambda i: rank.get(i['g'], 2))
-S = sets(); cat = {'v': 1, 'updated': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'items': [{k: (r2(v) if k in ('s', 'a', 'o', 'n') else v) for k, v in i.items() if v not in (None, '', 0) or k == 'l'} for i in items], 'sets': S, 'engines': json.load(open(os.path.join(HERE, '..', '..', 'catalog', 'engines.json')))}
+S = sets(); whole = [{k: (r2(v) if k in ('s', 'a', 'o', 'n') else v) for k, v in i.items() if v not in (None, '', 0) or k == 'l'} for i in items]
+# version 0.2 of the app can't read a picture out of a video or a video out of a zip, so it isn't shown those
+cat = {'v': 1, 'updated': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'items': [i for i in whole if not i.get('zp') and i.get('v') != 'frame'], 'new': [{'i': n, **i} for n, i in enumerate(whole) if i.get('zp') or i.get('v') == 'frame'], 'sets': S, 'engines': json.load(open(os.path.join(HERE, '..', '..', 'catalog', 'engines.json')))}
 json.dump(cat, open(out, 'w'), ensure_ascii=False, separators=(',', ':')); c = collections.Counter(i['b'] for i in items)
 print(len(items), 'wallpapers;', dict(c)); print(len(S), 'sets on other pages with', sum(s['c'] for s in S), 'wallpapers;', len(cat['engines']), 'interactive'); print('open videos by source', dict(SRC)); print('looked at', found)
 for k, v in sorted(drop.items(), key=lambda k: -len(k[1])): print(' dropped', len(v), k)
