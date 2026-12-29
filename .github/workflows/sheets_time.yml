@@ -1,0 +1,18 @@
+name: moments of long videos
+on: { push: { paths: ['tools/catalog/sheets_time.py', '.github/workflows/sheets_time.yml'] } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: exp65, step: 15, url: 'https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4' }
+          - { name: earth2021, step: 25, url: 'https://images-assets.nasa.gov/video/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4/jsc2021m000138_4K_Earth_Views_Extended_Cut_for_Earth_Day_%202021_210422-4KMP4~orig.mp4' }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg && mkdir sheets
+      - run: python3 -u tools/catalog/sheets_time.py '${{ matrix.url }}' ${{ matrix.name }} ${{ matrix.step }} sheets
+      - run: tools/catalog/keep.sh "Moments, ${{ matrix.name }}" sheets
