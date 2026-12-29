@@ -37,6 +37,19 @@ final class Cut {
         }
         @Override public void close() { map.clear(); }
     }
+    /** The first half megabyte of a video that sits squeezed in an online zip: its index and its first picture. */
+    @TargetApi(23) static final class Head extends MediaDataSource {
+        private final byte[] b = new byte[1<<19]; private int n; private final long size;
+        Head(String url, long at, long size) throws IOException {
+            this.size = size; HttpURLConnection h = Net.open(url, at, at + b.length + 8191);
+            try { if (h.getResponseCode() != 206) throw new IOException("HTTP " + h.getResponseCode()); InputStream in = new java.util.zip.InflaterInputStream(h.getInputStream(), new java.util.zip.Inflater(true), 1<<16); int r; while (n < b.length && (r = in.read(b, n, b.length-n)) > 0) n += r; }
+            catch (java.io.EOFException e) { /* that is all of the part asked for */ } finally { h.disconnect(); }
+            if (n < 1<<15) throw new IOException("cut short");
+        }
+        @Override public long getSize() { return size; }
+        @Override public int readAt(long at, byte[] to, int off, int len) { if (at >= n) return -1; int k = (int)Math.min(len, n-at); System.arraycopy(b, (int)at, to, off, k); return k; }
+        @Override public void close() {}
+    }
     /** Takes len seconds out of a stream: finds its sharpest version, downloads only the pieces it needs, and joins them. */
     static String pieces(String url, File out, float from, final float len, final On on) throws IOException {
         String[] l = new String(Net.get(url, 1<<20), "UTF-8").split("\\r?\\n"); String best = null; long most = -1, rate = 0; java.util.regex.Pattern size = java.util.regex.Pattern.compile("RESOLUTION=(\\d+)x(\\d+)"), speed = java.util.regex.Pattern.compile("[:,]BANDWIDTH=(\\d+)");

@@ -5,12 +5,12 @@ cat = json.load(open(sys.argv[2])); L = {i['id']: i for i in cat['items'] + cat.
 def log(pat): return [l[:260] for l in sh('logcat', '-d').split('\n') if re.search(pat, l)]
 for k in sys.argv[3].split(','):
     i = L[k]; print('=====', k, i['t'], i['w'], i['h'], i['f'], i['x'], i['z'], flush=True); shell('logcat -c'); shell(f"rm -f /data/data/{APP}/files/pics/{k}.webp"); t0 = time.time(); show(i)
-    while time.time()-t0 < 100:
+    while time.time()-t0 < 25:
         z = re.findall(r'(\d+) \S*' + re.escape(k) + r'\.webp', shell(f"find /data/data/{APP} -name '{k}.webp' -exec stat -c '%s %n' {{}} +")); 
         if z: break
         time.sleep(3)
-    print('picture', z, f'{time.time()-t0:.0f} s', flush=True); print('\n'.join(log(r'vantage|Retriever|FrameDecoder|StagefrightM|CCodec.*(rror|fail)|MediaCodec.*(rror|fail)')[-25:]), flush=True)
-    if i['z'] > 60e6: continue
+    print('picture', z, f'{time.time()-t0:.0f} s', flush=True); print('\n'.join(log(r' vantage |Retriever|FrameDecoder|StagefrightM|CCodec.*(rror|fail)|MediaCodec.*(rror|fail)')[-8:]), flush=True)
+    if i['z'] > 70e6: continue
     print('tapped', tap('Download', exact=False)); 
-    for n in range(12): time.sleep(5); print(n*5+5, 's', shell(f'pidof {APP}').strip() or 'NOT RUNNING', '/'.join(t for t, d, b, c in nodes() if t)[:120], flush=True)
-    print('\n'.join(log(r'am_kill|lowmemorykiller|lmkd|has died|Killing|DEBUG|FATAL|libc.*Fatal|tombstone|AndroidRuntime|vantage.*(topped|Exception|play)|am_proc_died|am_finish|WIN DEATH|force-stop|Force stopping')[-40:]), flush=True)
+    for n in range(5): time.sleep(5); print(n*5+5, 's', shell(f'pidof {APP}').strip() or 'NOT RUNNING', '/'.join(t for t, d, b, c in nodes() if t)[:120], flush=True)
+    print('\n'.join(log(r'am_kill|lowmemorykiller|lmkd|has died|Killing|DEBUG|FATAL|libc.*Fatal|tombstone|AndroidRuntime: (FATAL|\\s+at)|goldfish.*(rror|fail)| vantage .*(topped|Exception|play)|am_proc_died|am_finish|WIN DEATH|force-stop|Force stopping')[-22:]), flush=True)
