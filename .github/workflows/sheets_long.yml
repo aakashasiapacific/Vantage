@@ -1,5 +1,5 @@
 name: scenes of long videos
-on: { push: { paths: ['tools/catalog/sheets_long.py', 'tools/catalog/long_*.json', '.github/workflows/sheets_long.yml'] } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   look:

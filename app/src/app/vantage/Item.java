@@ -6,12 +6,12 @@ import org.json.JSONObject;
 final class Item {
     static final int CLEAN = 0, FADE = 1, ONCE = 2;                  // how it behaves at its end
     String id = "", title = "", brand = "", phone = "", group = "", url = "", big = "", preview = "", date = "", credit = "", licence = "", page = "", colour = "", moods = "", codec = "";
-    long size, bigSize; int w, h, loop, previewSize; float secs, fps, from, place = .5f; final int[] tones = {0xFF26262B, 0xFF1B1B1F, 0xFF111114}; private String hay;
+    long size, bigSize; int w, h, loop, previewSize; float secs, fps, from, most, place = .5f; final int[] tones = {0xFF26262B, 0xFF1B1B1F, 0xFF111114}; private String hay;
 
     static Item of(JSONObject o) {
-        Item i = new Item(); i.id = o.optString("id"); i.title = o.optString("t"); i.brand = o.optString("b"); i.phone = o.optString("p"); i.group = o.optString("g"); i.url = o.optString("u"); i.big = o.optString("u4"); i.preview = o.optString("v"); i.date = o.optString("d");
+        Item i = new Item(); i.id = o.optString("id"); i.title = o.optString("t"); i.brand = o.optString("b"); i.phone = o.optString("p"); i.group = o.optString("g"); i.url = o.optString("u"); i.big = o.optString("u4"); i.preview = o.optString("v"); if (i.preview.isEmpty() && "Open".equals(i.group)) i.preview = Catalog.HOME.replace("catalog.json", "p/" + i.id + ".webp"); i.date = o.optString("d");
         i.credit = o.optString("by"); i.licence = o.optString("lic"); i.page = o.optString("pg"); i.colour = o.optString("k"); i.moods = o.optString("m"); i.codec = o.optString("x"); i.size = o.optLong("z"); i.bigSize = o.optLong("z4"); i.previewSize = o.optInt("vz");
-        i.w = o.optInt("w"); i.h = o.optInt("h"); i.secs = (float)o.optDouble("s", 0); i.fps = (float)o.optDouble("f", 30); i.loop = o.optInt("l", FADE); i.from = (float)o.optDouble("a", 0); i.place = (float)o.optDouble("o", .5); tones(i, o.optString("c")); return i;
+        i.w = o.optInt("w"); i.h = o.optInt("h"); i.secs = (float)o.optDouble("s", 0); i.fps = (float)o.optDouble("f", 30); i.loop = o.optInt("l", FADE); i.from = (float)o.optDouble("a", 0); i.place = (float)o.optDouble("o", .5); i.most = (float)o.optDouble("n", 0); tones(i, o.optString("c")); return i;
     }
     static void tones(Item i, String c) { if (c.length() < 20) return; try { for (int n = 0; n < 3; n++) i.tones[n] = 0xFF000000 | Integer.parseInt(c.substring(n*7, n*7+6), 16); } catch (NumberFormatException e) { /* keeps the neutral card */ } }
     boolean own() { return id.startsWith("own-"); }
@@ -23,9 +23,14 @@ final class Item {
     int rank() { return stock() ? 0 : "Apple TV".equals(group) ? 1 : "Space".equals(brand) ? 2 : 3; }
     boolean wide() { return w > h; }
     /** Is it long and heavy enough to be worth cutting down before it is downloaded? */
-    boolean heavy() { return size > 30000000L && secs > 12 && loopSecs(false) < secs*.8f; }
-    /** How much of it to take: 6 to 20 seconds, aiming at 25 MB. */
-    int loopSecs(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return z <= 0 || secs <= 0 ? 20 : Math.round(Math.max(6, Math.min(20, 25e6f*secs/z))); }
+    boolean heavy() { return scene() || size > 30000000L && secs > 12 && loopSecs(false) < secs*.8f; }
+    /** How much of it to take: 6 to 20 seconds, aiming at 25 MB, and never past the end of the scene. */
+    int loopSecs(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; int n = z <= 0 || secs <= 0 ? 20 : Math.round(Math.max(6, Math.min(20, 25e6f*secs/z))); return most > 0 ? Math.min(n, (int)most) : n; }
+    /** One scene of a long film, where only the scene is worth having. */
+    boolean scene() { return most > 0; }
+    /** Is this an upright screen? Then a 1080p film would be cut to a strip 500 px wide, so the 4K one comes first. */
+    static boolean tall = true;
+    boolean fine() { return tall && bigSize > 0; }
     long loopSize(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return secs <= 0 ? z : (long)(z*Math.min(1, loopSecs(fine)/secs)); }
     /** Where the short loop starts: the best part if the list names one, else past the opening. */
     float loopFrom(float len) { return Math.max(0, Math.min(secs - len - .5f, from > 0 ? from : secs > 120 ? 12 : Math.min(6, secs*.1f))); }

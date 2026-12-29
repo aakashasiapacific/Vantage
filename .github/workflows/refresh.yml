@@ -1,0 +1,26 @@
+name: refresh the catalogue
+# Once a week: looks for new stock sets, opens links that are new, drops the dead ones and rebuilds the list. The app reads the result by itself.
+on:
+  schedule: [{ cron: '20 21 * * 0' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: refresh }
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg && git fetch -q origin lists && git worktree add -q ../lists FETCH_HEAD
+      - name: new stock sets
+        run: python3 -u tools/catalog/collect.py binarycores && python3 tools/catalog/newer.py ../lists/binarycores.json out/binarycores.json
+      - name: open what is new, and look whether the rest still answers
+        run: |
+          for s in binarycores apple; do CHECKED=$PWD/../lists/checked-$s.json AGAIN=1 python3 -u tools/catalog/check.py $s ../lists 100 | tail -40; done
+          mkdir -p open; cp -r ../lists/open/. open/; python3 -u tools/catalog/check_open.py open | tail -5; cp open/checked-open.json ../lists/
+      - run: python3 tools/catalog/build.py ../lists /tmp/catalog.json && python3 tools/catalog/newer.py --list catalog/catalog.json /tmp/catalog.json
+      - if: always()
+        run: tools/catalog/keep.sh "Links opened again" ../lists/binarycores.json ../lists/checked-binarycores.json ../lists/checked-apple.json
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog/catalog.json && (git diff --cached --quiet || (git commit -qm "Catalogue of $(date -u +%F)" && git pull -q --rebase origin main && git push -q origin HEAD:main))

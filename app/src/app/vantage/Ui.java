@@ -24,7 +24,7 @@ import android.widget.TextView;
 final class Ui {
     static final int ACCENT = 0xFFD97757; static final Typeface MED = Typeface.create("sans-serif-medium", Typeface.NORMAL);
     final Context c; final boolean dark; final int bg, card, line, text, sub; final float d;
-    Ui(Context c, boolean dark) { this.c = c; this.dark = dark; d = c.getResources().getDisplayMetrics().density; bg = dark ? 0xFF000000 : 0xFFF7F7F9; card = dark ? 0xFF141417 : 0xFFFFFFFF; line = dark ? 0xFF26262B : 0xFFE1E1E6; text = dark ? 0xFFF5F5F7 : 0xFF111114; sub = dark ? 0xFF9A9AA2 : 0xFF5F5F67; }
+    Ui(Context c, boolean dark) { this.c = c; this.dark = dark; d = c.getResources().getDisplayMetrics().density; if (c instanceof android.app.Activity) Item.tall = c.getResources().getDisplayMetrics().heightPixels > c.getResources().getDisplayMetrics().widthPixels; bg = dark ? 0xFF000000 : 0xFFF7F7F9; card = dark ? 0xFF141417 : 0xFFFFFFFF; line = dark ? 0xFF26262B : 0xFFE1E1E6; text = dark ? 0xFFF5F5F7 : 0xFF111114; sub = dark ? 0xFF9A9AA2 : 0xFF5F5F67; }
     static boolean dark(Context c) { String t = Store.of(c).getString(Store.THEME, "dark"); return "auto".equals(t) ? (c.getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES : !"light".equals(t); }
     int dp(float x) { return Math.round(x*d); }
     TextView label(CharSequence s, float sp, int col, boolean med) { TextView t = new TextView(c); t.setText(s); t.setTextSize(sp); t.setTextColor(col); t.setIncludeFontPadding(false); if (med) t.setTypeface(MED); return t; }

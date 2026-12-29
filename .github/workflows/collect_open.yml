@@ -1,5 +1,5 @@
 name: collect open videos
-on: { push: { paths: ['tools/catalog/collect_open.py', '.github/workflows/collect_open.yml'] } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   collect:

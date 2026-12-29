@@ -1,5 +1,5 @@
 name: contact sheets
-on: { push: { paths: ['tools/catalog/sheets.py', 'tools/catalog/open_list.py', '.github/workflows/sheets.yml'] } }
+on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   look:

@@ -86,9 +86,12 @@ def look(it):
 def load(): return json.load(open(STORE)) if os.path.exists(STORE) else {}
 def run(items, workers=6, minutes=300, redo=lambda r: r.get('status') in (0, 429, 500, 502, 503, 504) or 'too slow' in r.get('bad', '') or r.get('bad', '').startswith('sent ')):
     """Hosts are worked through side by side, but each host only one link at a time."""
-    seen = load(); todo = {}; t0 = time.time()
+    seen = load(); todo = {}; again = []; t0 = time.time()
     for i in items:
         if i['url'] not in seen or redo(seen[i['url']]): todo.setdefault(urllib.parse.urlsplit(i['url']).hostname, []).append(i)
+        elif os.environ.get('AGAIN') and seen[i['url']].get('status') in (200, 206):       # known and good: does it still answer?
+            c, h, b, u = fetch(i['url'], 'HEAD'); again.append(i['url']) if c not in (200, 206) else None; seen[i['url']]['status'] = c if c in (403, 404, 410) else seen[i['url']]['status']; time.sleep(.3)
+    if again: print(len(again), 'no longer answer', again[:10])
     print({k: len(v) for k, v in todo.items()}, 'to open;', len(seen), 'known', flush=True); done = [0]
     def host(l):
         for i in l:

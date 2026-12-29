@@ -20,13 +20,13 @@ ok('scrolls the full list to its end', same >= 3, f'{k} flings, {frames()}'); co
 mem = re.search(r'TOTAL PSS:\s*(\d+)', shell(f'dumpsys meminfo {APP}')); print('memory after scrolling', int(mem[1])//1024 if mem else '?', 'MB')
 tap('Browse'); time.sleep(1); shell('input swipe 540 500 540 1700 80'); tap('Browse'); time.sleep(2)
 b = find("Search 'S25', 'blue', 'jellyfish'"); shell(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}') if b else None; time.sleep(1); shell('input text nebula'); time.sleep(3); shell('input keyevent 111'); time.sleep(3); shot('search_nebula'); r = [x for x, d, b, c in nodes() if re.match(r'\d+ wallpaper', x)]; ok('search finds nebulae', bool(r) and 0 < int(r[0].split()[0]) < len(items), str(r))
-main('-f 0x10008000'); time.sleep(3); tap('Interactive'); ok('interactive list', see('Pixel New Horizons')); shot('interactive'); tap('ColorOS Hawa Mahal'); ok('interactive page', see('Open APKMirror')); shot('interactive_page'); shell('input keyevent 4'); shell('input keyevent 4')
+main('-f 0x10008000'); time.sleep(3); tap('wallpapers with an engine', exact=False); ok('interactive list', see('ColorOS Hawa Mahal')); shot('interactive'); tap('ColorOS Hawa Mahal'); ok('interactive page', see('Open APKMirror')); shot('interactive_page'); shell('input keyevent 4'); shell('input keyevent 4')
 
 # ---- downloading and playing, each from its own source
 def play(name, i, words, keep):
     if not i: print('SKIP', name, 'none in the list'); return False
     g, why = get(i['id'], words); ok(f'{name}: downloads "{i["t"]}"', g, why)
-    if not g: shot('fail_' + i['id'][:20]) if keep else None; return False
+    if not g: shot('fail_' + i['id'][:20], keep); return False
     time.sleep(2.5); m, lit = moving('play_' + name, 1.5, keep); ok(f'{name}: plays and moves', m > .02 and lit > .5 or i['l'] == 2 and lit > .5, f'change {m:.2f}, light {lit:.0f}'); return True
 play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
 play('stream', stream, 'second loop', True)
@@ -36,7 +36,7 @@ if got:
     # over several loops: never black, never frozen
     show(webb['id']); low, still, old = 999, 0, None
     for n in range(14):
-        p = shot('t'); a = pic(p); os.remove(p); low = min(low, a[20:130].mean()); still += old is not None and abs(a[20:130]-old[20:130]).mean() < .01; old = a; time.sleep(.9)
+        a = pic(shot('t', False)); low = min(low, a[20:130].mean()); still += old is not None and abs(a[20:130]-old[20:130]).mean() < .01; old = a; time.sleep(.9)
     ok('loops without a black or frozen moment', low > .5 and still < 3, f'darkest {low:.1f}, still {still} of 13')
 
 # ---- a broken connection, and an app that was closed halfway

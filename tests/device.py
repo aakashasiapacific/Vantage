@@ -28,20 +28,20 @@ def see(what, exact=False, wait=20):
         if find(what, exact): return True
         time.sleep(1)
     return False
-def shot(name):
-    p = f'{OUT}/{name}.png'; open(p, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout); return p
+def shot(name, keep=True):
+    """Pictures that aren't to be kept never touch the folder that is saved."""
+    p = f'{OUT}/{name}.png' if keep else f'/tmp/{name}.png'; open(p, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout); return p
 def log(tag='vantage'): return sh('logcat', '-d', '-s', tag + ':V', 'AndroidRuntime:E')
 def crashed(): x = sh('logcat', '-d', '-s', 'AndroidRuntime:E'); return 'FATAL' in x and APP in x
 def pic(p):
     from PIL import Image; import numpy as np; return np.asarray(Image.open(p).convert('RGB').resize((108, 234)), dtype=float)
 def moving(name, gap=1.0, keep=True, box=(20, 130)):
-    a = pic(shot(name)); time.sleep(gap); q = shot(name + '_b'); b = pic(q); os.remove(q); d = abs(a[box[0]:box[1]]-b[box[0]:box[1]]).mean(); lit = a[box[0]:box[1]].mean()
-    if not keep: os.remove(f'{OUT}/{name}.png')
+    a = pic(shot(name, keep)); time.sleep(gap); b = pic(shot(name + '_b', False)); d = abs(a[box[0]:box[1]]-b[box[0]:box[1]]).mean(); lit = a[box[0]:box[1]].mean()
     return d, lit
 def show(i): shell(f'am start -n {APP}/app.vantage.Show --es id "{i}"'); time.sleep(2.5)
 def coarse(name):
     """A picture of the screen too coarse to show anyone's artwork, enough to judge the layout."""
-    from PIL import Image; p = shot(name); im = Image.open(p).convert('RGB'); im.resize((im.width//26, im.height//26), Image.BOX).resize((im.width//3, im.height//3), Image.NEAREST).save(p)
+    from PIL import Image; im = Image.open(shot(name, False)).convert('RGB'); im.resize((im.width//26, im.height//26), Image.BOX).resize((im.width//3, im.height//3), Image.NEAREST).save(f'{OUT}/{name}.png')
 def get(i, words, limit=240):
     """Downloads one from its real source and waits for it."""
     show(i)
