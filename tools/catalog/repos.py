@@ -26,6 +26,7 @@ def raw(repo, br, p):
     if z < 400: u = f'https://media.githubusercontent.com/media/{repo}/{urllib.parse.quote(br)}/{q}'; z = size(u)      # big files are kept apart
     return u, z
 for repo in [l.strip() for l in open(args[0]) if '/' in l]:
+    if repo.startswith('https://'): pack(repo.split('/')[4], repo.rsplit('/', 1)[1], repo, 0); json.dump({'files': rows, 'bad': note}, open(args[1], 'w'), indent=0, ensure_ascii=False); continue      # one zip or app somewhere else
     br, f = files_of(repo); v = [x for x in f if VID.search(x)]; a = [x for x in f if PACK.search(x)]; print(repo, br, len(f), 'files', len(v), 'videos', len(a), 'packages', flush=True)
     for x in v[:900]: u, z = raw(repo, br, x); rows.append({'repo': repo, 'path': os.path.dirname(x), 'name': os.path.basename(x), 'url': u, 'z': z})
     for x in a[:400]:
