@@ -72,7 +72,8 @@
   "Galaxy Note20 Ultra": "Note20 drift",
   "Galaxy S20": "S20 drift",
   "W24": "gold leaves",
-  "Zenfone 9": "loops"
+  "Zenfone 9": "loops",
+  "Zenfone 8": "glass 8"
  },
  "names": {
   "1S1IqazrTDt9lVguHXyfHoi6rYHk6tCsd": "Night canyon",
@@ -151,7 +152,33 @@
   "1xe1Dfzjkp-CKH14mSET3EC72Rqo34Og3": "Pale fan",
   "1JJSyz67pSYAh0sbqfmXyAWbmCjO9Jona": "Blue feathers",
   "1bjFI82PX3eV22bd2SiQM6vjBxPDbQXaV": "Crystal ridges",
-  "1H0M45b7jRAPWIqHAk72hleEr4U3mXvHo": "Amber glass, day"
+  "1H0M45b7jRAPWIqHAk72hleEr4U3mXvHo": "Amber glass, day",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a31.mp4": "Soap bubble and marbles",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a34.mp4": "Blue glass ring",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a35.mp4": "Violet crystal",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a41.mp4": "Candy shapes",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a50s.mp4": "Marble on a half disc",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51_5g.mp4": "Fluffy shapes on yellow",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a52.mp4": "Frosted disc on violet",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a52_5g.mp4": "Sprinkles in a glass ball",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a53.mp4": "Ribbon of coloured sand",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a54.mp4": "Peach and violet lens",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a55.mp4": "Blue crystal",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a70s.mp4": "Glass marbles on violet",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a71.mp4": "Foil balloon and marbles",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a72.mp4": "Gold and violet stones",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m30s.mp4": "Glass pyramids on gold",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m31.mp4": "Three cones and a spring",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m31s.mp4": "Cones under floating marbles",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m35.mp4": "Teal and rose crystal",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m54.mp4": "Pink powder, teal disc",
+  "https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m55.mp4": "Rainbow crystal",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/02.mp4": "Snow dune, sunrise",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/03.mp4": "Snow dune, morning",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/04.mp4": "Snow dune, late morning",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/05.mp4": "Snow dune, noon",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/06.mp4": "Snow dune, afternoon",
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/07.mp4": "Snow dune, sunset"
  },
  "mood": {
   "1S1IqazrTDt9lVguHXyfHoi6rYHk6tCsd": "Nature",
@@ -160,7 +187,8 @@
   "Xperia 8": "Abstract",
   "Xperia 1 II": "Ocean Abstract",
   "Xperia 5 II": "Ocean Abstract",
-  "Pixel 11 Pro Fold": "Ocean Nature"
+  "Pixel 11 Pro Fold": "Ocean Nature",
+  "MIUI 11": "Nature"
  },
  "out": {
   "1KmJgSqvr-PYYcifAZr1IduTLSxVOOmiC": "the same clip again",
@@ -173,7 +201,9 @@
   "video/MIUI 12 Logo Live Wallpaper.mp4": "a screen recording",
   "video/MIUI 12 Super Live Wallpaper 1.mp4": "a screen recording",
   "video/MIUI 12 Super Live Wallpaper 2.mp4": "a screen recording",
-  "video/MIUI 12 Super Live Wallpaper 3.mp4": "a screen recording"
+  "video/MIUI 12 Super Live Wallpaper 3.mp4": "a screen recording",
+  "video/assets/unlocked.mp4": "the same clip again",
+  "https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/ColorOS/ColorOS17.mp4": "the same clip again"
  },
  "date": {
   "Xperia XZ2": "2018-02-26",
@@ -258,6 +288,28 @@
   "Pixel 11 Pro Fold": "2026-08-19",
   "RedMagic 12 Pro+": "2026-11-20",
   "Find X2 Pro": "2020-03-06",
-  "ColorOS 17": "2026-10-15"
+  "ColorOS 17": "2026-10-15",
+  "Galaxy A31": "2020-04-27",
+  "Galaxy A33": "2022-04-22",
+  "Galaxy A34": "2023-03-24",
+  "Galaxy A35": "2024-03-15",
+  "Galaxy A41": "2020-05-22",
+  "Galaxy A50s": "2019-09-11",
+  "Galaxy A51 5G": "2020-04-29",
+  "Galaxy A52": "2021-03-26",
+  "Galaxy A52 5G": "2021-03-19",
+  "Galaxy A53": "2022-03-24",
+  "Galaxy A54": "2023-03-24",
+  "Galaxy A55": "2024-03-15",
+  "Galaxy A70s": "2019-09-28",
+  "Galaxy A72": "2021-03-26",
+  "Galaxy M30s": "2019-09-18",
+  "Galaxy M31": "2020-03-05",
+  "Galaxy M31s": "2020-08-06",
+  "Galaxy M35": "2024-05-24",
+  "Galaxy M54": "2023-04-01",
+  "Galaxy M55": "2024-04-08",
+  "Zenfone 8": "2021-05-12",
+  "MIUI 11": "2019-09-24"
  }
 }
