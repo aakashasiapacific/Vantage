@@ -286,6 +286,66 @@
 867
 ]
 },
+"galaxy-z-flip-73c6133b": {
+"v": "https://drive.google.com/thumbnail?id=1z6HpsiclfePEAgckqhX-KNDZ1E1wpP7w&sz=w400",
+"status": 200,
+"pic": 42.2,
+"z": 35187,
+"size": [
+400,
+976
+]
+},
+"galaxy-z-flip3-2ab7eeaf": {
+"v": "https://drive.google.com/thumbnail?id=1raQiGJ4DvRMciEjF9n5Qz-4XPGkjy1HZ&sz=w400",
+"status": 200,
+"pic": 40.5,
+"z": 43702,
+"size": [
+400,
+977
+]
+},
+"galaxy-z-flip3-3693198d": {
+"v": "https://drive.google.com/thumbnail?id=1ZJhebWqyM_exjzBWLVx9lSsevgxiioru&sz=w400",
+"status": 200,
+"pic": 55.8,
+"z": 47169,
+"size": [
+400,
+977
+]
+},
+"galaxy-z-flip3-414333a8": {
+"v": "https://drive.google.com/thumbnail?id=1atWFSG5EiN56ytOyjtvD74WvdwG6u0P6&sz=w400",
+"status": 200,
+"pic": 49.8,
+"z": 43418,
+"size": [
+400,
+977
+]
+},
+"galaxy-z-flip3-d1844c88": {
+"v": "https://drive.google.com/thumbnail?id=1_41UIADsN1ALMcvUH6mGViRJ63o0DGNL&sz=w400",
+"status": 200,
+"pic": 53.9,
+"z": 47049,
+"size": [
+400,
+977
+]
+},
+"galaxy-z-flip3-e78262fb": {
+"v": "https://drive.google.com/thumbnail?id=1aMXK2_GXmDusmVXFJjYNUtHfC2TCeHxb&sz=w400",
+"status": 200,
+"pic": 54.2,
+"z": 49416,
+"size": [
+400,
+977
+]
+},
 "galaxy-z-flip4-152513f0": {
 "v": "frame",
 "keys": 5,
@@ -301,14 +361,7 @@
 "frame": 55.7
 },
 "galaxy-z-flip4-68ab5fef": {
-"v": "https://drive.google.com/thumbnail?id=1RbfHfz0uORQkZoubtC0dPvOkmEgxCWJ8&sz=w400",
-"status": 200,
-"pic": 0.6,
-"z": 4365,
-"size": [
-400,
-977
-],
+"v": "frame",
 "keys": 11,
 "at": 5.0,
 "kz": 295741,
@@ -460,6 +513,16 @@
 "at": 8.0,
 "kz": 633014,
 "frame": 11.7
+},
+"galaxy-z-fold3-422bb7b5": {
+"v": "https://drive.google.com/thumbnail?id=1SG9c_zbBZhiEoEhHeRQbHIrBbl1PZX32&sz=w400",
+"status": 200,
+"pic": 41.3,
+"z": 27266,
+"size": [
+400,
+400
+]
 },
 "galaxy-z-fold4-b10f6fe5": {
 "v": "frame",
@@ -867,6 +930,36 @@
 1558
 ]
 },
+"miui-12-48c4d68d": {
+"v": "https://drive.google.com/thumbnail?id=1S1IqazrTDt9lVguHXyfHoi6rYHk6tCsd&sz=w400",
+"status": 200,
+"pic": 35.8,
+"z": 57034,
+"size": [
+400,
+847
+]
+},
+"miui-12-856f85f6": {
+"v": "https://drive.google.com/thumbnail?id=1aav4FHWtJr-LbSPS0bFIzXPCUqs61Q8D&sz=w400",
+"status": 200,
+"pic": 27.5,
+"z": 70092,
+"size": [
+400,
+847
+]
+},
+"miui-12-b3d0fe02": {
+"v": "https://drive.google.com/thumbnail?id=1nFNrKJPBOM2Jq_H7JgxfYTot0pRFO6qg&sz=w400",
+"status": 200,
+"pic": 32.4,
+"z": 43356,
+"size": [
+400,
+847
+]
+},
 "miui-13-047a9ddb": {
 "v": "https://drive.google.com/thumbnail?id=1bjFI82PX3eV22bd2SiQM6vjBxPDbQXaV&sz=w400",
 "status": 200,
@@ -1057,6 +1150,16 @@
 867
 ]
 },
+"mix-fold-b01ea646": {
+"v": "https://drive.google.com/thumbnail?id=1Fq2IrCrgcwwzwlCgkNrcumOuTY62JTbM&sz=w400",
+"status": 200,
+"pic": 37.6,
+"z": 23197,
+"size": [
+400,
+400
+]
+},
 "oneplus-10r-472c05ce": {
 "v": "https://drive.google.com/thumbnail?id=1o2bXVrSh-ci9QjT1GcY7ojNSRWvOWZeW&sz=w400",
 "status": 200,
@@ -1105,6 +1208,36 @@
 "size": [
 400,
 893
+]
+},
+"oneplus-12-309ee103": {
+"v": "https://drive.google.com/thumbnail?id=1t4w06yfnbxUDfQfRNV2RbxKftna6v8AH&sz=w400",
+"status": 200,
+"pic": 42.2,
+"z": 35728,
+"size": [
+328,
+720
+]
+},
+"oneplus-12-5af26f21": {
+"v": "https://drive.google.com/thumbnail?id=1e8I6DaGg65U4eN71EmChgAxDGoba9lRX&sz=w400",
+"status": 200,
+"pic": 183.7,
+"z": 21406,
+"size": [
+328,
+720
+]
+},
+"oneplus-12-7c6462bf": {
+"v": "https://drive.google.com/thumbnail?id=1H1xm8UNph7m39Lpx9FV_AWItonYFQoOo&sz=w400",
+"status": 200,
+"pic": 160.3,
+"z": 37454,
+"size": [
+328,
+720
 ]
 },
 "oneplus-12r-69034bcf": {
@@ -1208,6 +1341,26 @@
 889
 ]
 },
+"oneplus-9rt-758e3f28": {
+"v": "https://drive.google.com/thumbnail?id=14B1pj_0cTCcBJNVr-C0wQkU9YYnDr_U7&sz=w400",
+"status": 200,
+"pic": 192.1,
+"z": 24188,
+"size": [
+400,
+889
+]
+},
+"oneplus-9rt-ef6abef0": {
+"v": "https://drive.google.com/thumbnail?id=14QqxbZSHnw0vipEmXms1hrb2eE_KCoGK&sz=w400",
+"status": 200,
+"pic": 175.2,
+"z": 24755,
+"size": [
+400,
+889
+]
+},
 "oneplus-nord-ce-abdab8f6": {
 "v": "https://drive.google.com/thumbnail?id=1CedT-nVwnqT101B6bq4dFMrr9kmVoM1g&sz=w400",
 "status": 200,
@@ -1229,14 +1382,7 @@
 ]
 },
 "pixel-10-pro-fold-2c0b71d2": {
-"v": "https://drive.google.com/thumbnail?id=1TjRP_NIAoKVUfqczZ1EyqYZuSaUaxZS8&sz=w400",
-"status": 200,
-"pic": 7.0,
-"z": 3408,
-"size": [
-400,
-333
-],
+"v": "frame",
 "keys": 126,
 "at": 1.05,
 "kz": 102115,
@@ -1253,14 +1399,7 @@
 ]
 },
 "pixel-10-pro-fold-fb754ae9": {
-"v": "https://drive.google.com/thumbnail?id=1WJQAop16L0eDgjfLPv1L0Zd0aVyS1paA&sz=w400",
-"status": 200,
-"pic": 11.2,
-"z": 3991,
-"size": [
-400,
-333
-],
+"v": "frame",
 "keys": 126,
 "at": 1.05,
 "kz": 302656,
@@ -1346,29 +1485,25 @@
 400
 ]
 },
-"w24-51558877": {
-"v": "https://drive.google.com/thumbnail?id=1AoSyVsvT9O868CrsydCmwLDvyY2EF44T&sz=w400",
+"w21-5g-8633b00f": {
+"v": "https://drive.google.com/thumbnail?id=1HPFXF15UzFFhVtoW2A4uZ6wzVBB8CKm5&sz=w400",
 "status": 200,
-"pic": 0.1,
-"z": 1656,
+"pic": 28.5,
+"z": 24123,
 "size": [
 400,
 400
-],
+]
+},
+"w24-51558877": {
+"v": "frame",
 "keys": 181,
 "at": 1.52,
 "kz": 86304,
 "frame": 26.0
 },
 "w24-b80c4d66": {
-"v": "https://drive.google.com/thumbnail?id=1E39fINyiEK2ZZTAd8PJI3s9THAGlAc9P&sz=w400",
-"status": 200,
-"pic": 2.3,
-"z": 7641,
-"size": [
-400,
-977
-],
+"v": "frame",
 "keys": 181,
 "at": 1.52,
 "kz": 56445,
@@ -1523,20 +1658,20 @@
 ]
 },
 "xperia-1-v-9ab03b6c": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%201%20V/cid163/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%201%20V/cid163/unlocked_000001.jpg",
 "status": 200,
-"pic": 95.7,
-"z": 52247,
+"pic": 44.8,
+"z": 153374,
 "size": [
 720,
 1682
 ]
 },
 "xperia-1-v-ff7d91ac": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%201%20V/cid164/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%201%20V/cid164/unlocked_000001.jpg",
 "status": 200,
-"pic": 73.3,
-"z": 50969,
+"pic": 44.4,
+"z": 157246,
 "size": [
 720,
 1682
@@ -1823,44 +1958,40 @@
 ]
 },
 "xperia-5-iii-12d50974": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid133/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid133/unlocked_000001.jpg",
 "status": 200,
-"pic": 61.9,
-"z": 12463,
+"pic": 68.7,
+"z": 40249,
 "size": [
 720,
 720
 ]
 },
 "xperia-5-iii-6eb42caf": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid130/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid130/unlocked_000001.jpg",
 "status": 200,
-"pic": 11.2,
-"z": 13988,
+"pic": 18.8,
+"z": 51498,
 "size": [
 720,
 720
-],
-"keys": 1,
-"at": 0.0,
-"kz": 863631,
-"frame": 17.6
+]
 },
 "xperia-5-iii-8fdae802": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid132/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid132/unlocked_000001.jpg",
 "status": 200,
-"pic": 34.0,
-"z": 15964,
+"pic": 43.2,
+"z": 56405,
 "size": [
 720,
 720
 ]
 },
 "xperia-5-iii-96766719": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid136/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid136/unlocked_000001.jpg",
 "status": 200,
-"pic": 3.2,
-"z": 11549,
+"pic": 11.8,
+"z": 43412,
 "size": [
 720,
 720
@@ -1871,10 +2002,10 @@
 "frame": 10.8
 },
 "xperia-5-iii-f3bbcdd9": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid131/unlocked_000003.jpg",
+"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%205%20III/cid131/unlocked_000001.jpg",
 "status": 200,
-"pic": 27.4,
-"z": 16432,
+"pic": 38.4,
+"z": 43130,
 "size": [
 720,
 720
@@ -2099,14 +2230,7 @@
 ]
 },
 "xperia-xz3-6d05fda6": {
-"v": "https://archive.org/download/SonyXperiaMedia/SonyXperiaMedia.thumbs/Xperia%20XZ3/cid64/unlocked_000003.jpg",
-"status": 200,
-"pic": 3.7,
-"z": 29412,
-"size": [
-720,
-1440
-],
+"v": "frame",
 "keys": 4,
 "at": 1.94,
 "kz": 178910,
