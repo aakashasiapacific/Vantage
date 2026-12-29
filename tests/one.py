@@ -3,6 +3,7 @@ import json, re, sys, time
 from device import *
 cat = json.load(open(sys.argv[2])); L = {i['id']: i for i in cat['items'] + cat.get('new', [])}
 def log(pat): return [l[:260] for l in sh('logcat', '-d').split('\n') if re.search(pat, l)]
+print(shell('dumpsys media.player | grep -iE "decoder.*(hevc|h265)|hevc.*decoder" | sort | uniq -c')); print(shell('ls -la /apex/com.android.media.swcodec/etc/ /vendor/etc/ | grep -i codec'))
 for k in sys.argv[3].split(','):
     i = L[k]; print('=====', k, i['t'], i['w'], i['h'], i['f'], i['x'], i['z'], flush=True); shell('logcat -c'); shell(f"rm -f /data/data/{APP}/files/pics/{k}.webp"); t0 = time.time(); show(i)
     while time.time()-t0 < 25:

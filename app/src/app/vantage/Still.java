@@ -24,17 +24,17 @@ import java.nio.ByteBuffer;
 
     /** The key frame nearest to time t, from an online source or from a file. */
     static Bitmap of(MediaDataSource from, String path, long t) throws IOException {
-        MediaExtractor ex = new MediaExtractor(); MediaCodec d = null;
+        MediaExtractor ex = new MediaExtractor(); MediaCodec d = null; String name = null;
         try {
             if (from != null) ex.setDataSource(from); else ex.setDataSource(path); MediaFormat f = Clip.track(ex); if (f == null) return null; ex.seekTo(t, MediaExtractor.SEEK_TO_CLOSEST_SYNC);
-            String mime = f.getString(MediaFormat.KEY_MIME), name = own(mime, new MediaCodecList(MediaCodecList.REGULAR_CODECS).getCodecInfos()); d = name == null ? MediaCodec.createDecoderByType(mime) : MediaCodec.createByCodecName(name);
+            String mime = f.getString(MediaFormat.KEY_MIME); name = own(mime, new MediaCodecList(MediaCodecList.REGULAR_CODECS).getCodecInfos()); d = name == null ? MediaCodec.createDecoderByType(mime) : MediaCodec.createByCodecName(name);
             f.setInteger(MediaFormat.KEY_COLOR_FORMAT, MediaCodecInfo.CodecCapabilities.COLOR_FormatYUV420Flexible); d.configure(f, null, null, 0); d.start(); MediaCodec.BufferInfo b = new MediaCodec.BufferInfo(); int sent = 0; long end = SystemClock.elapsedRealtime() + 8000;
             while (SystemClock.elapsedRealtime() < end) {
                 if (sent < 2) { int i = d.dequeueInputBuffer(20000); if (i >= 0) { int n = sent == 0 ? ex.readSampleData(d.getInputBuffer(i), 0) : -1; if (n < 0) { d.queueInputBuffer(i, 0, 0, 0, MediaCodec.BUFFER_FLAG_END_OF_STREAM); sent = 2; } else { d.queueInputBuffer(i, 0, n, 0, 0); sent = 1; } } }
                 int o = d.dequeueOutputBuffer(b, 20000); if (o < 0) continue; Bitmap r = null; if (b.size > 0) { Image m = d.getOutputImage(o); if (m != null) r = picture(m, d.getOutputFormat(), f.containsKey(MediaFormat.KEY_ROTATION) ? f.getInteger(MediaFormat.KEY_ROTATION) : 0); } d.releaseOutputBuffer(o, false); if (r != null || (b.flags & MediaCodec.BUFFER_FLAG_END_OF_STREAM) != 0) return r;
             }
             return null;
-        } catch (RuntimeException e) { throw new IOException(String.valueOf(e), e); } finally { if (d != null) { try { d.stop(); } catch (IllegalStateException e) { /* never started */ } d.release(); } ex.release(); }
+        } catch (RuntimeException e) { throw new IOException(name + ": " + e, e); } finally { if (d != null) { try { d.stop(); } catch (IllegalStateException e) { /* never started */ } d.release(); } ex.release(); }
     }
 
     /** Turns the decoder's brightness and colour planes into a bitmap a few hundred pixels wide. A 10-bit plane keeps its eight highest bits in the second byte. */
