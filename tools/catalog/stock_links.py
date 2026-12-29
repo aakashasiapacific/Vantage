@@ -7,8 +7,8 @@ def read(n, d): p = os.path.join(lists, n); return json.load(open(p)) if os.path
 PHONE = [(r'RedMagic 12', 'nubia', 'RedMagic 12 Pro+'), (r'W27', 'Samsung', 'W27'), (r'Pixel 11 Pro Fold', 'Google', 'Pixel 11 Pro Fold'), (r'Pixel 10 Pro Fold', 'Google', 'Pixel 10 Pro Fold'), (r'Galaxy S26', 'Samsung', 'Galaxy S26'), (r'S25', 'Samsung', 'Galaxy S25 Ultra'), (r'X200 Ultra', 'vivo', 'X200 Ultra'), (r'Z Flip 4', 'Samsung', 'Galaxy Z Flip4'), (r'S24', 'Samsung', 'Galaxy S24'),
          (r'11R Genshin', 'OnePlus', 'OnePlus 11R Genshin'), (r'S23', 'Samsung', 'Galaxy S23'), (r'Zenfone 9', 'ASUS', 'Zenfone 9'), (r'iPhone 13', 'Apple', 'iPhone 13'), (r'iPhone 12', 'Apple', 'iPhone 12'), (r'Nord CE 5G', 'OnePlus', 'OnePlus Nord CE'), (r'OnePlus 9', 'OnePlus', 'OnePlus 9'), (r'Galaxy S21', 'Samsung', 'Galaxy S21'), (r'MIUI 12', 'Xiaomi', 'MIUI 12'), (r'W21', 'Samsung', 'W21 5G'), (r'ZenFone 7', 'ASUS', 'Zenfone 7 Pro'),
          (r'Note 20', 'Samsung', 'Galaxy Note20 Ultra'), (r'7T Pro McLaren', 'OnePlus', 'OnePlus 7T Pro McLaren'), (r'OnePlus 7T', 'OnePlus', 'OnePlus 7T'), (r'A80', 'Samsung', 'Galaxy A80'), (r'OnePlus 6T', 'OnePlus', 'OnePlus 6T')]
-def add(brand, phone, name, url, z, page, zp=None, pv=None):
-    key = url + ('#' + name if zp else '')
+def add(brand, phone, name, url, z, page, zp=None, pv=None, key=None):
+    key = key or url + ('#' + name if zp else '')
     if key in seen: return
     seen.add(key); d = re.search(r'drive\.usercontent.*[?&]id=([\w-]+)', url); rows.append({'key': key, 'brand': brand, 'phone': phone, 'name': name, 'url': url, 'z': z, 'page': page, **({'zip': zp} if zp else {}), **({'pv': f'https://drive.google.com/thumbnail?id={d[1]}&sz=w400'} if d and not zp else {'pv': pv} if pv else {})})
 for x in read('folders.json', {'files': []})['files']:
@@ -18,12 +18,16 @@ for x in read('folders.json', {'files': []})['files']:
     if re.search(r'-\d{8}\.mp4$', x['url']): continue      # a small copy made for the post itself
     add(m[1], m[2], x['name'], x['url'], x['z'], x['post'], x.get('zip'))
 for f in ('more_folders.json', 'drive_folders.json', 'brand_folders.json'):
-    for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); full = b in ('OnePlus', 'Redmi', 'POCO'); add('Xiaomi' if b in ('Redmi', 'POCO') else b, x['phone'] if full else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
+    for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); full = b in ('OnePlus', 'Redmi', 'POCO'); b == 'Sony' and 'zip' in x or b == 'Phone' or b == 'Live' or p == 'Pixel apps' or add('Xiaomi' if b in ('Redmi', 'POCO') else b, x['phone'] if full else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forge.txt')):
     size, path = l.rstrip('\n').split(' | '); add('Samsung', 'Galaxy Z Fold7' if 'Fold 7' in path else 'Galaxy Z Fold6', path.rsplit('/', 1)[1], 'https://downloads.sourceforge.net/project/androidsage/' + urllib.parse.quote(path), int(float(size)*1e6), 'https://sourceforge.net/projects/androidsage/files/' + urllib.parse.quote(path.rsplit('/', 1)[0]) + '/')
+for x in read('albums.json', []): b, _, p = x['phone'].partition(' '); add(b, x['phone'] if b == 'OnePlus' else p, x['key'][-12:], x['url'], 0, x['page'], pv=x['pv'], key='album:' + x['key'])
 best = {}
 for x in read('archive_makers.json', []):
     i = x['identifier']; at = lambda n: f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
+    if i == 'SonyXperiaMedia':
+        for f in x['files']:
+            if re.search(r'cid\d+/unlocked\.mp4$', f['n']) and min(f['w'], f['h']) >= 1080: add('Sony', f['n'].split('/')[0], f['n'].split('/')[1], at(f['n']), f['z'], f'https://archive.org/details/{i}')
     if i in ('ios-wallpapers-up-to-ios-17', 'ios-wallpapers'):
         for f in x['files']:
             m = re.search(r'/(\d{4})\.([^/@]+?)(-argon)?-\d+w-\d+h', f['n']); v = f['w'] >= 1080 and re.search(r'\.(mov|mp4|m4v)$', f['n'])
@@ -33,4 +37,5 @@ for x in read('archive_makers.json', []):
     if i == 'genshin-impact-oneplus-wallpapers': [add('OnePlus', 'OnePlus 12R Genshin', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
 IOS = lambda n: 'iPhone XS' if n < 1300 else 'iPhone 11 Pro' if n < 1600 else 'iPhone 12 Pro' if 1710 < n < 1800 else 'iPhone 12' if n < 1900 else 'iPhone 13 Pro' if n < 1980 or n > 2040 else 'iPhone 13'
 for n, (i, f, t) in sorted(best.items()): add('Apple', IOS(int(n)), t.replace('_', ' '), f'https://archive.org/download/{i}/' + urllib.parse.quote(f['n']), f['z'], 'https://archive.org/details/' + i)
+if len(sys.argv) > 3: rows = [r for r in rows if re.search(sys.argv[3], r['key'])]
 json.dump(rows, open(out, 'w'), indent=0, ensure_ascii=False); import collections; print(len(rows), collections.Counter(r['brand'] for r in rows), round(sum(r['z'] or 0 for r in rows)/1e9, 1), 'GB')

@@ -1,5 +1,5 @@
 name: open the stock videos
-on: { workflow_dispatch: { inputs: { minutes: { default: '100' } } } }
+on: { workflow_dispatch: { inputs: { minutes: { default: '100' }, only: { default: '' }, tag: { default: '' } } } }
 permissions: { contents: write }
 jobs:
   open:
@@ -11,7 +11,7 @@ jobs:
       - run: pip install -q numpy pillow imageio-ffmpeg && sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
       - run: |
           mkdir -p lists out && git fetch -q origin lists && git --work-tree=lists checkout FETCH_HEAD -- . && git reset -q
-          python3 tools/catalog/stock_links.py lists /tmp/all.json && python3 -c "import json,zlib; a=json.load(open('/tmp/all.json')); json.dump([x for x in a if zlib.crc32(x['key'].encode())%4==${{ matrix.part }}], open('/tmp/part.json','w'))"
-          cp lists/checked-stock-${{ matrix.part }}.json out/ 2>/dev/null || true
-      - run: python3 -u tools/catalog/check_stock.py /tmp/part.json out/checked-stock-${{ matrix.part }}.json ${{ inputs.minutes }}
-      - run: tools/catalog/keep.sh "Stock videos opened, part ${{ matrix.part }}" out/checked-stock-${{ matrix.part }}.json
+          python3 tools/catalog/stock_links.py lists /tmp/all.json ${{ inputs.only && format('"{0}"', inputs.only) || '' }} && python3 -c "import json,zlib; a=json.load(open('/tmp/all.json')); json.dump([x for x in a if zlib.crc32(x['key'].encode())%4==${{ matrix.part }}], open('/tmp/part.json','w'))"
+          cp lists/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json out/ 2>/dev/null || true
+      - run: python3 -u tools/catalog/check_stock.py /tmp/part.json out/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json ${{ inputs.minutes }}
+      - run: tools/catalog/keep.sh "Stock videos opened, part ${{ matrix.part }}" out/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json
