@@ -1,146 +1,211 @@
 [
- {
-  "t": "Pixel New Horizons",
-  "b": "Google",
-  "k": "blue",
-  "n": "From the Pixel 3's Come Alive set. It comes with 71 other wallpapers from the Pixel 1 to 5, all in one app.",
-  "w": "Made for Android 10 to 16, with fixes for newer graphics chips. Nobody has reported on One UI 8 yet.",
-  "u": "https://github.com/shuknuk/pixel-live-wallpapers",
-  "ul": "Get it on GitHub",
-  "s": "https://9to5google.com/2018/09/25/pixel-3-live-wallpapers-google-ambient-video/"
- },
- {
-  "t": "Pixel 3 set, first port",
-  "b": "Google",
-  "k": "purple",
-  "n": "The 2018 port of the same Pixel 3 wallpapers, New Horizons included. 168 MB.",
-  "w": "Made for Android 6 to 9. On newer chips several of them crash, so try the one above first.",
-  "u": "https://www.apkmirror.com/apk/pranav-pandey/pixel-wallpapers-18-port/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/all-pixel-1-8-live-wallpapers-apk-ports.4483407/",
-  "s": "https://9to5google.com/2018/09/25/pixel-3-live-wallpapers-google-ambient-video/"
- },
- {
-  "t": "ColorOS Hawa Mahal",
-  "b": "OPPO",
-  "k": "orange",
-  "n": "Jaipur's palace of winds, with colours that follow the time of day. It's in the Day & Night package with two others. 16 MB.",
-  "w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-day-night-package/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/",
-  "s": "https://www.xatakandroid.com/personalizacion/puedes-instalar-nuevos-fondos-pantalla-animados-oppo-tu-android"
- },
- {
-  "t": "ColorOS Fluid Smoke",
-  "b": "OPPO",
-  "k": "grey",
-  "n": "Coloured smoke that moves with your finger and when you swipe between pages.",
-  "w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-fluid-smoke-package/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
- },
- {
-  "t": "ColorOS Light Flow",
-  "b": "OPPO",
-  "k": "blue",
-  "n": "Another of the ColorOS 7 packages.",
-  "w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-light-flow-package/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
- },
- {
-  "t": "ColorOS Organic",
-  "b": "OPPO",
-  "k": "green",
-  "n": "Four soft moving shapes in one package.",
-  "w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-organic-package/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
- },
- {
-  "t": "ColorOS Moon",
-  "b": "OPPO",
-  "k": "black",
-  "n": "A moon that shifts as you tilt the phone. Lock and unlock once after setting it.",
-  "w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-moon-package/",
-  "ul": "Open APKMirror",
-  "u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
- },
- {
-  "t": "Xiaomi Super Earth",
-  "b": "Xiaomi",
-  "k": "blue",
-  "n": "Zooms from space down to the ground when you unlock, and follows the time of day and dark mode. 140 MB.",
-  "w": "Made for Android 8 and newer, last updated in 2021. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/earth-super-wallpapers-default-linuxcts-port/",
-  "ul": "Open APKMirror",
-  "u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
-  "s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
- },
- {
-  "t": "Xiaomi Super Mars",
-  "b": "Xiaomi",
-  "k": "red",
-  "n": "The same flight, down to the surface of Mars. 103 MB.",
-  "w": "Made for Android 8 and newer, last updated in 2021. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/mars-super-wallpapers-default-linuxcts-port/",
-  "ul": "Open APKMirror",
-  "u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
-  "s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
- },
- {
-  "t": "Xiaomi Faraway Rings",
-  "b": "Xiaomi",
-  "k": "gold",
-  "n": "Saturn, with the camera flying in towards its rings.",
-  "w": "Made for Android 8 and newer. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/faraway-rings-vertical-by-linuxct/",
-  "ul": "Open APKMirror",
-  "u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
-  "s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
- },
- {
-  "t": "Xiaomi Geometry",
-  "b": "Xiaomi",
-  "k": "teal",
-  "n": "Simple solid shapes that come together when you unlock. There's a bright one as well as this dark one.",
-  "w": "Made for Android 8 and newer. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/geometry-super-wallpaper-dark/",
-  "ul": "Open APKMirror",
-  "u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
-  "s": "https://www.youtube.com/watch?v=uz_tzFLdwPU"
- },
- {
-  "t": "HyperOS Moon and Snow",
-  "b": "Xiaomi",
-  "k": "white",
-  "n": "The newer Moon and Snow Mountain super wallpapers.",
-  "w": "Made for Android 10 and newer. One Galaxy S23 Ultra owner got a black screen after each restart and had to set it again. The always-on part doesn't work on Samsung phones.",
-  "u": "https://appuals.com/moon-super-wallpaper-android-port",
-  "ul": "Open the guide",
-  "s": "https://www.youtube.com/watch?v=oWzKGjUsK8Y"
- },
- {
-  "t": "OxygenOS 11",
-  "b": "OnePlus",
-  "k": "red",
-  "n": "OnePlus's 2020 wallpaper, whose colours follow the time of day.",
-  "w": "Last updated in 2021. Not confirmed on One UI 8.",
-  "u": "https://www.apkmirror.com/apk/linuxct/oxygenos-11-lwp-by-linuxct/",
-  "ul": "Open APKMirror"
- },
- {
-  "t": "HyperOS 4 set",
-  "b": "Xiaomi",
-  "k": "purple",
-  "n": "13 clips: Light Painting, Sparkle and AI presets. They're offered only as an app on a blog, so they can't be in the list here.",
-  "w": "Nobody has checked this app for safety. Look before you install it.",
-  "u": "https://gizdev.com/hyperos-4-0-live-wallpapers-app/",
-  "ul": "Open the page"
- }
+{
+"t": "Pixel New Horizons",
+"b": "Google",
+"k": "blue",
+"n": "From the Pixel 3's Come Alive set. It comes with 71 other wallpapers from the Pixel 1 to 5, all in one app.",
+"w": "Made for Android 10 to 16, with fixes for newer graphics chips. Nobody has reported on One UI 8 yet.",
+"u": "https://github.com/shuknuk/pixel-live-wallpapers",
+"ul": "Get it on GitHub",
+"s": "https://9to5google.com/2018/09/25/pixel-3-live-wallpapers-google-ambient-video/"
+},
+{
+"t": "Pixel 3 set, first port",
+"b": "Google",
+"k": "purple",
+"n": "The 2018 port of the same Pixel 3 wallpapers, New Horizons included. 168 MB.",
+"w": "Made for Android 6 to 9. On newer chips several of them crash, so try the one above first.",
+"u": "https://www.apkmirror.com/apk/pranav-pandey/pixel-wallpapers-18-port/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/all-pixel-1-8-live-wallpapers-apk-ports.4483407/",
+"s": "https://9to5google.com/2018/09/25/pixel-3-live-wallpapers-google-ambient-video/"
+},
+{
+"t": "ColorOS Hawa Mahal",
+"b": "OPPO",
+"k": "orange",
+"n": "Jaipur's palace of winds, with colours that follow the time of day. It's in the Day & Night package with two others. 16 MB.",
+"w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-day-night-package/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/",
+"s": "https://www.xatakandroid.com/personalizacion/puedes-instalar-nuevos-fondos-pantalla-animados-oppo-tu-android"
+},
+{
+"t": "ColorOS Fluid Smoke",
+"b": "OPPO",
+"k": "grey",
+"n": "Coloured smoke that moves with your finger and when you swipe between pages.",
+"w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-fluid-smoke-package/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
+},
+{
+"t": "ColorOS Light Flow",
+"b": "OPPO",
+"k": "blue",
+"n": "Another of the ColorOS 7 packages.",
+"w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-light-flow-package/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
+},
+{
+"t": "ColorOS Organic",
+"b": "OPPO",
+"k": "green",
+"n": "Four soft moving shapes in one package.",
+"w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-organic-package/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
+},
+{
+"t": "ColorOS Moon",
+"b": "OPPO",
+"k": "black",
+"n": "A moon that shifts as you tilt the phone. Lock and unlock once after setting it.",
+"w": "Made for Android 8 and newer, last updated in 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/coloros-7-live-wallpapers-by-linuxct-moon-package/",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/8-0-coloros-7-live-wallpapers-ported-to-any-android-device.4166279/"
+},
+{
+"t": "Xiaomi Super Earth",
+"b": "Xiaomi",
+"k": "blue",
+"n": "Zooms from space down to the ground when you unlock, and follows the time of day and dark mode. 140 MB.",
+"w": "Made for Android 8 and newer, last updated in 2021. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/earth-super-wallpapers-default-linuxcts-port/",
+"ul": "Open APKMirror",
+"u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
+"s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
+},
+{
+"t": "Xiaomi Super Mars",
+"b": "Xiaomi",
+"k": "red",
+"n": "The same flight, down to the surface of Mars. 103 MB.",
+"w": "Made for Android 8 and newer, last updated in 2021. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/mars-super-wallpapers-default-linuxcts-port/",
+"ul": "Open APKMirror",
+"u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
+"s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
+},
+{
+"t": "Xiaomi Faraway Rings",
+"b": "Xiaomi",
+"k": "gold",
+"n": "Saturn, with the camera flying in towards its rings.",
+"w": "Made for Android 8 and newer. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/faraway-rings-vertical-by-linuxct/",
+"ul": "Open APKMirror",
+"u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
+"s": "https://www.youtube.com/watch?v=luSpIL6d7bk"
+},
+{
+"t": "Xiaomi Geometry",
+"b": "Xiaomi",
+"k": "teal",
+"n": "Simple solid shapes that come together when you unlock. There's a bright one as well as this dark one.",
+"w": "Made for Android 8 and newer. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/geometry-super-wallpaper-dark/",
+"ul": "Open APKMirror",
+"u2": "https://forum.xda-developers.com/t/mod-8-0-updated-miui-12-live-super-wallpapers-ported-to-any-android-device.4095037/",
+"s": "https://www.youtube.com/watch?v=uz_tzFLdwPU"
+},
+{
+"t": "HyperOS Moon and Snow",
+"b": "Xiaomi",
+"k": "white",
+"n": "The newer Moon and Snow Mountain super wallpapers.",
+"w": "Made for Android 10 and newer. One Galaxy S23 Ultra owner got a black screen after each restart and had to set it again. The always-on part doesn't work on Samsung phones.",
+"u": "https://appuals.com/moon-super-wallpaper-android-port",
+"ul": "Open the guide",
+"s": "https://www.youtube.com/watch?v=oWzKGjUsK8Y"
+},
+{
+"t": "OxygenOS 11",
+"b": "OnePlus",
+"k": "red",
+"n": "OnePlus's 2020 wallpaper, whose colours follow the time of day.",
+"w": "Last updated in 2021. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/oxygenos-11-lwp-by-linuxct/",
+"ul": "Open APKMirror"
+},
+{
+"t": "HyperOS 4 set",
+"b": "Xiaomi",
+"k": "purple",
+"n": "13 clips: Light Painting, Sparkle and AI presets. They're offered only as an app on a blog, so they can't be in the list here.",
+"w": "Nobody has checked this app for safety. Look before you install it.",
+"u": "https://gizdev.com/hyperos-4-0-live-wallpapers-app/",
+"ul": "Open the page"
+},
+{
+"t": "Flyme Alive",
+"b": "Meizu",
+"k": "teal",
+"n": "27 moving wallpapers from the Meizu 21, in one app. 190 MB.",
+"w": "Ported in May 2024. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/ouxyl/flyme-alive-wallpapers-ouxyls-port",
+"ul": "Open APKMirror"
+},
+{
+"t": "Flyme OS 8",
+"b": "Meizu",
+"k": "blue",
+"n": "Nine older Meizu wallpapers: six in 3D and three of the sea.",
+"w": "Ported around 2020. Not confirmed on One UI 8.",
+"u": "https://www.apkmirror.com/apk/linuxct/meizu-flymeos-8-live-wallpapers-port-by-linuxct/meizu-flymeos-8-live-wallpapers-port-by-linuxct-1-7-1-linuxct-release/meizu-flymeos-8-live-wallpapers-port-by-linuxct-1-7-1-linuxct-android-apk-download/",
+"ul": "Open APKMirror",
+"u2": "https://www.getdroidtips.com/meizu-flyme-os-8-live-wallpapers/"
+},
+{
+"t": "Moto Interactive",
+"b": "Motorola",
+"k": "orange",
+"n": "Motorola's own app for the wallpapers that react to touch on its Razr and Edge phones.",
+"w": "Made for Motorola phones. Nobody has confirmed it on a Samsung.",
+"u": "https://www.apkmirror.com/apk/motorola-mobility-llc/moto-interactive-wallpaper",
+"ul": "Open APKMirror",
+"u2": "https://xdaforums.com/t/moto-interactive-live-wallpapers-ports-the-most-comprehensive-collection.4608679/"
+},
+{
+"t": "Find X5 Pro set",
+"b": "OPPO",
+"k": "gold",
+"n": "The live wallpapers of the 2022 Find X5 Pro as an app.",
+"w": "Made for any Android phone in 2022. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1686492",
+"ul": "Open its page"
+},
+{
+"t": "Axon 30 Ultra set",
+"b": "ZTE",
+"k": "purple",
+"n": "The live wallpapers of ZTE's 2021 flagship as an app.",
+"w": "Ported in 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1561050",
+"ul": "Open its page"
+},
+{
+"t": "Black Shark 4 set",
+"b": "Xiaomi",
+"k": "green",
+"n": "The live wallpapers of the Black Shark 4 gaming phone as an app.",
+"w": "Ported in 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1616187",
+"ul": "Open its page"
+},
+{
+"t": "Mi 10 set",
+"b": "Xiaomi",
+"k": "teal",
+"n": "The live wallpapers of the Mi 10 as an app.",
+"w": "Ported around 2021. Not confirmed on One UI 8.",
+"u": "https://store.kde.org/p/1560097",
+"ul": "Open its page"
+}
 ]
