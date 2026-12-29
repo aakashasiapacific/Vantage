@@ -13,6 +13,7 @@
         </activity>
         <activity android:name="app.vantage.Show" android:exported="false" android:configChanges="keyboard|keyboardHidden|navigation" />
         <activity android:name="app.vantage.Sets" android:exported="false" android:configChanges="keyboard|keyboardHidden|navigation" />
+        <activity android:name="app.vantage.Engine" android:exported="false" android:configChanges="keyboard|keyboardHidden|navigation" />
         <activity android:name="app.vantage.Page" android:exported="false" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation" />
         <service android:name="app.vantage.LoadService" android:exported="false" android:foregroundServiceType="dataSync" />
         <service android:name="app.vantage.Wall" android:label="@string/app" android:permission="android.permission.BIND_WALLPAPER" android:exported="true">

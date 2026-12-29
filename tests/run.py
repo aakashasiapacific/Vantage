@@ -1,0 +1,68 @@
+"""The whole journey on an emulator, with real downloads. Run as: python3 tests/run.py OUT CATALOG"""
+import json, re, sys, time
+from device import *
+cat = json.load(open(sys.argv[2])); items = cat['items']; shell('settings put global window_animation_scale 1')
+def pick(f): return next((i for i in items if f(i)), None)
+stock = pick(lambda i: i['g'] == 'Stock' and i['x'] == 'h264' and i['l'] != 2 and i['z'] < 12e6 and i['w'] < i['h']) or pick(lambda i: i['g'] == 'Stock')
+once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); webb = pick(lambda i: i['b'] == 'ESA/Webb'); eso = pick(lambda i: i['b'] == 'ESO'); noir = pick(lambda i: i['b'] == 'NOIRLab')
+def main(*x): return shell(f'am start -W -n {APP}/app.vantage.Main ' + ' '.join(x))
+def frames(): x = shell(f'dumpsys gfxinfo {APP}'); g = lambda k: (re.search(k + r':\s*([\d.]+)', x) or [0, '?'])[1]; return f"{g('Total frames rendered')} frames, median {g('50th percentile')} ms, 90% {g('90th percentile')} ms, 99% {g('99th percentile')} ms"
+def codecs(): x = shell('dumpsys media.resource_manager'); return len(re.findall(r'Id: |Name: ', x)) and len(re.findall(APP.replace('.', r'\.'), x))
+def prefs(): return shell(f'cat /data/data/{APP}/shared_prefs/vantage.xml')
+
+# ---- opening and browsing
+shell('logcat -c'); t = main(); ok('opens', see('Wallpapers'), re.sub(r'\s+', ' ', ' '.join(re.findall(r'TotalTime: \d+', t)))); time.sleep(6); coarse('home'); n = [x for x, d, b, c in nodes() if x]; ok('home lists brands', 'Samsung' in n and 'Interactive' in n, ', '.join(n)[:300])
+tap('Browse'); ok('browse shows every wallpaper', see(f'{len(items)} wallpapers')); shell(f'dumpsys gfxinfo {APP} reset'); t0 = time.time(); last = ''; same = 0; k = 0
+while time.time()-t0 < 240 and same < 3:
+    shell('input swipe 540 1900 540 300 90'); k += 1
+    if k % 12 == 0: time.sleep(1); x = '|'.join(d for t, d, b, c in nodes() if d)[:400]; same = same + 1 if x == last else 0; last = x
+ok('scrolls the full list to its end', same >= 3, f'{k} flings, {frames()}'); coarse('browse_end'); ok('nothing crashed while scrolling', not crashed())
+mem = re.search(r'TOTAL PSS:\s*(\d+)', shell(f'dumpsys meminfo {APP}')); print('memory after scrolling', int(mem[1])//1024 if mem else '?', 'MB')
+tap('Browse'); time.sleep(1); shell('input swipe 540 500 540 1700 80'); tap('Browse'); time.sleep(2)
+b = find("Search 'S25', 'blue', 'jellyfish'"); shell(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}') if b else None; time.sleep(1); shell('input text nebula'); time.sleep(3); shell('input keyevent 111'); time.sleep(3); shot('search_nebula'); r = [x for x, d, b, c in nodes() if re.match(r'\d+ wallpaper', x)]; ok('search finds nebulae', bool(r) and 0 < int(r[0].split()[0]) < len(items), str(r))
+main('-f 0x10008000'); time.sleep(3); tap('Interactive'); ok('interactive list', see('Pixel New Horizons')); shot('interactive'); tap('ColorOS Hawa Mahal'); ok('interactive page', see('Open APKMirror')); shot('interactive_page'); shell('input keyevent 4'); shell('input keyevent 4')
+
+# ---- downloading and playing, each from its own source
+def play(name, i, words, keep):
+    if not i: print('SKIP', name, 'none in the list'); return False
+    g, why = get(i['id'], words); ok(f'{name}: downloads "{i["t"]}"', g, why)
+    if not g: shot('fail_' + i['id'][:20]) if keep else None; return False
+    time.sleep(2.5); m, lit = moving('play_' + name, 1.5, keep); ok(f'{name}: plays and moves', m > .02 and lit > .5 or i['l'] == 2 and lit > .5, f'change {m:.2f}, light {lit:.0f}'); return True
+play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
+print(files())
+if got:
+    show(webb['id']); tap('Options'); time.sleep(1); shot('options'); tap('Set wallpaper'); time.sleep(1); shot('where'); shell('input keyevent 4')
+    # over several loops: never black, never frozen
+    show(webb['id']); low, still, old = 999, 0, None
+    for n in range(14):
+        p = shot('t'); a = pic(p); os.remove(p); low = min(low, a[20:130].mean()); still += old is not None and abs(a[20:130]-old[20:130]).mean() < .01; old = a; time.sleep(.9)
+    ok('loops without a black or frozen moment', low > .5 and still < 3, f'darkest {low:.1f}, still {still} of 13')
+
+# ---- a broken connection, and an app that was closed halfway
+big = pick(lambda i: i['b'] == 'ESA/Webb' and i is not webb and i['z'] < 125e6)
+if big:
+    show(big['id']); tap('Full video', exact=False); time.sleep(4); part = lambda: int((re.findall(r'\s(\d+)\s\S+\s\S+\s' + re.escape(big['id']) + r'\.part', files()) or ['0'])[0]); a = part(); shell('svc wifi disable; svc data disable'); time.sleep(6); mid = part(); shell('svc wifi enable; svc data enable'); time.sleep(16); z = part(); ok('carries on after the connection breaks', z > mid >= a > 0, f'{a>>20} MB, cut at {mid>>20} MB, then {z>>20} MB')
+    shell(f'am force-stop {APP}'); time.sleep(1); z = part(); show(big['id']); see('Carry on', wait=8); shot('carry_on'); tap('Carry on', exact=False); time.sleep(5); y = part(); done = f"{big['id']}.mp4" in files(); ok('carries on after the app was closed', y > z or done, f'{z>>20} MB, then ' + ('finished' if done else f'{y>>20} MB'))
+    t0 = time.time()
+    while time.time()-t0 < 200 and f"{big['id']}.mp4" not in files(): time.sleep(3)
+    size = int((re.findall(r'\s(\d+)\s\S+\s\S+\s' + re.escape(big['id']) + r'\.mp4', files()) or ['0'])[0]); ok('the resumed file is whole', size == big['z'], f'{size} of {big["z"]}')
+
+# ---- setting it
+if got:
+    show(webb['id']); tap('Set wallpaper'); tap('Both'); time.sleep(5); n = [x or d for x, d, b, c in nodes() if x or d]; print('system picker:', ' | '.join(n)[:300]); shot('picker')
+    for w in ('Set wallpaper', 'SET WALLPAPER', 'Set', 'Apply'):
+        if tap(w, wait=3): break
+    time.sleep(2); n = [x for x, d, b, c in nodes() if x]; w = next((x for x in n if re.search('home.*lock|both', x, re.I)), None); tap(w) if w else None; time.sleep(4); shell('input keyevent 3'); time.sleep(3)
+    d = shell('dumpsys wallpaper'); ok('Android runs it as the wallpaper', f'{APP}/app.vantage.Wall' in d); m, lit = moving('on_home', 1.5, True, (60, 170)); ok('moves on the home screen', m > .01, f'change {m:.2f}, light {lit:.0f}')
+    shell('am start -a android.settings.SETTINGS'); time.sleep(12); ok('its decoder is let go when hidden', codecs() == 0, f'{codecs()} left'); shell('input keyevent 3'); time.sleep(3); m, lit = moving('on_home_again', 1.5, False, (60, 170)); ok('comes back and moves', m > .01 and lit > .5, f'change {m:.2f}')
+    shell('locksettings set-disabled false; input keyevent 223'); time.sleep(3); shell('input keyevent 224'); time.sleep(3); m, lit = moving('on_lock', 1.5, True, (60, 170)); ok('moves on the lock screen', m > .01, f'change {m:.2f}, light {lit:.0f}'); shell('wm dismiss-keyguard'); time.sleep(2)
+    show(webb['id']); tap('Options'); tap('Once on unlock'); time.sleep(1); shell('input keyevent 3'); time.sleep(1); shell('input keyevent 223'); time.sleep(2); shell('input keyevent 224; wm dismiss-keyguard'); time.sleep(2.2); a, _ = moving('once_a', .6, False, (60, 170)); time.sleep(int(min(25, webb['s'])) + 3); b, _ = moving('once_b', 1, False, (60, 170)); ok('plays once on unlock, then stays still', a > .005 and b < .005, f'change {a:.3f}, later {b:.3f}, decoders {codecs()}')
+    # a new favourite each day
+    other = stock['id']; shell(f'am force-stop {APP}'); x = prefs(); day = int(time.time()//86400) - 1
+    if x: x = re.sub(r'\s*<(string name="favs".*?</string>|long name="day"[^>]*/>|boolean name="daily"[^>]*/>)', '', x, flags=re.S).replace('</map>', f'<string name="favs">{webb["id"]}\n{other}</string><long name="day" value="{day-1}" /><boolean name="daily" value="true" /></map>'); open('/tmp/v.xml', 'w').write(x); sh('push', '/tmp/v.xml', '/data/local/tmp/v.xml'); shell(f'cat /data/local/tmp/v.xml > /data/data/{APP}/shared_prefs/vantage.xml'); shell('input keyevent 223'); time.sleep(3); shell('input keyevent 224; wm dismiss-keyguard; input keyevent 3'); time.sleep(6); y = prefs(); ok('changes to the next favourite on a new day', f'<string name="home">{other}</string>' in y, ' '.join(re.findall(r'<string name="home">[^<]*', y)))
+
+# ---- light theme and a monitor
+main('-f 0x10008000'); time.sleep(2); shell('cmd uimode night no'); main('-f 0x10008000'); time.sleep(4); coarse('home_light'); shell('cmd uimode night yes')
+shell('wm size 1920x1080; wm density 160'); time.sleep(4); main('-f 0x10008000'); time.sleep(6); coarse('dex_home'); ok('opens at monitor size', see('Wallpapers')); show(webb['id'] if webb else stock['id']); time.sleep(2); shot('dex_show'); shell('wm size reset; wm density reset'); time.sleep(3)
+ok('nothing crashed', not crashed()); x = log(); print(x[-5000:])
+print('\nFAILED: ' + '; '.join(bad) if bad else '\nEVERYTHING PASSED')

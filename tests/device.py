@@ -39,6 +39,9 @@ def moving(name, gap=1.0, keep=True, box=(20, 130)):
     if not keep: os.remove(f'{OUT}/{name}.png')
     return d, lit
 def show(i): shell(f'am start -n {APP}/app.vantage.Show --es id "{i}"'); time.sleep(2.5)
+def coarse(name):
+    """A picture of the screen too coarse to show anyone's artwork, enough to judge the layout."""
+    from PIL import Image; p = shot(name); im = Image.open(p).convert('RGB'); im.resize((im.width//26, im.height//26), Image.BOX).resize((im.width//3, im.height//3), Image.NEAREST).save(p)
 def get(i, words, limit=240):
     """Downloads one from its real source and waits for it."""
     show(i)

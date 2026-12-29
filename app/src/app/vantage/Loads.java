@@ -20,7 +20,7 @@ import java.util.Map;
 
 /** Downloads, one at a time. A broken connection carries on from where it stopped, also after the app was closed. */
 final class Loads {
-    static final int WAIT = 0, RUN = 1, FAIL = 2, DONE = 3; static final float CUT = 20;
+    static final int WAIT = 0, RUN = 1, FAIL = 2, DONE = 3;
     static final class Load { Item item; String url; boolean cut; volatile int state; volatile long done, total; volatile String why = ""; volatile boolean stop; String cookie, agent, from; float part() { return total <= 0 ? 0 : Math.min(1, done/(float)total); } }
     interface On { void load(Load l); }
     private static final Map<String, Load> live = new LinkedHashMap<String, Load>(); private static final List<On> ons = new ArrayList<On>(); private static final Handler ui = new Handler(Looper.getMainLooper()); private static Thread worker;
@@ -30,7 +30,7 @@ final class Loads {
     static int count() { int n = 0; synchronized (live) { for (Load l : live.values()) if (l.state <= RUN) n++; } return n; }
     /** Is part of this one already here from an earlier try? */
     static long begun(Context c, String id) { return new File(Store.dir(c), id + ".part").length(); }
-    static void start(Context c, Item i, String url, boolean cut) { Load l = new Load(); l.item = i; l.url = url; l.cut = cut; l.total = cut ? i.loopSize(CUT, url.equals(i.big)) : url.equals(i.big) ? i.bigSize : i.size; start(c, l); }
+    static void start(Context c, Item i, String url, boolean cut) { Load l = new Load(); l.item = i; l.url = url; l.cut = cut; l.total = cut ? i.loopSize(url.equals(i.big)) : url.equals(i.big) ? i.bigSize : i.size; start(c, l); }
     static void start(final Context any, Load l) {
         final Context c = any.getApplicationContext(); synchronized (live) { Load x = live.get(l.item.id); if (x != null && x.state <= RUN) return; l.done = l.cut ? 0 : begun(c, l.item.id); live.put(l.item.id, l); if (worker == null || !worker.isAlive()) { worker = new Thread("vantage-load") { @Override public void run() { work(c); } }; worker.start(); } live.notifyAll(); }
         tell(l); try { Intent s = new Intent(c, LoadService.class); if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(s); else c.startService(s); } catch (RuntimeException e) { /* not in front: carries on without the notice */ }
@@ -70,8 +70,8 @@ final class Loads {
     private static void drop(File d, String id) { new File(d, id + ".mp4").delete(); new File(d, id + ".webm").delete(); }
     static long total(String range) { try { return range == null ? -1 : Long.parseLong(range.substring(range.indexOf('/') + 1).trim()); } catch (NumberFormatException e) { return -1; } }
     private static void cut(Context c, final Load l) throws IOException {
-        File d = Store.dir(c), t = new File(d, l.item.id + ".cut"); t.delete(); final long[] last = {0};
-        try { String e = Cut.run(l.url, t, l.item.secs > 120 ? 12 : Math.min(6, l.item.secs*.1f), CUT, new Cut.On() { @Override public boolean at(float part, long bytes) { l.done = bytes; if (part > .03f) l.total = (long)(bytes/part); long now = android.os.SystemClock.elapsedRealtime(); if (now - last[0] > 200) { last[0] = now; tell(l); } return !l.stop; } }); if (l.stop) return; drop(d, l.item.id); if (!t.renameTo(new File(d, l.item.id + e))) throw new IOException("couldn't save"); } finally { t.delete(); }
+        File d = Store.dir(c), t = new File(d, l.item.id + ".cut"); t.delete(); final long[] last = {0}; final float len = l.item.loopSecs(l.url.equals(l.item.big));
+        try { String e = Cut.run(l.url, t, l.item.loopFrom(len), len, new Cut.On() { @Override public boolean at(float part, long bytes) { l.done = bytes; if (part > .03f) l.total = (long)(bytes/part); long now = android.os.SystemClock.elapsedRealtime(); if (now - last[0] > 200) { last[0] = now; tell(l); } return !l.stop; } }); if (l.stop) return; drop(d, l.item.id); if (!t.renameTo(new File(d, l.item.id + e))) throw new IOException("couldn't save"); } finally { t.delete(); }
     }
     /** Notes what a clip from a page turned out to be. */
     private static void finish(Context c, Load l) {

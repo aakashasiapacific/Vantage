@@ -35,7 +35,7 @@ final class Store {
     // ---- options for one wallpaper
     static float speed(SharedPreferences p, String id) { return p.getFloat("speed_" + id, 1f); }
     static float dim(SharedPreferences p, String id) { return p.getFloat("dim_" + id, 0f); }
-    static float place(SharedPreferences p, String id) { return p.getFloat("place_" + id, .5f); }
+    static float place(SharedPreferences p, String id, float usual) { return p.getFloat("place_" + id, usual); }
     /** Loop or play once. Short clips that end somewhere else than they began play once unless told otherwise. */
     static int play(SharedPreferences p, String id, int loop) { return p.getInt("play_" + id, loop == Item.ONCE ? ONCE : LOOP); }
     static void forget(SharedPreferences p, String id) { p.edit().remove("speed_" + id).remove("dim_" + id).remove("place_" + id).remove("play_" + id).remove("end_" + id).apply(); }

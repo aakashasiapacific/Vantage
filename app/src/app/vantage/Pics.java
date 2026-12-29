@@ -46,14 +46,14 @@ final class Pics {
     }
     private Bitmap fetch(Item i, File f) throws IOException {
         byte[] d = Net.get(i.preview, 12<<20); BitmapFactory.Options o = new BitmapFactory.Options(); o.inJustDecodeBounds = true; BitmapFactory.decodeByteArray(d, 0, d.length, o); int s = 1; while (o.outWidth/(s*2) >= W*(o.outWidth > o.outHeight ? 2 : 1)) s *= 2;
-        o.inJustDecodeBounds = false; o.inSampleSize = s; Bitmap b = BitmapFactory.decodeByteArray(d, 0, d.length, o); if (b == null) throw new IOException("not a picture"); b = small(b); keep(f, b); return b;
+        o.inJustDecodeBounds = false; o.inSampleSize = s; Bitmap b = BitmapFactory.decodeByteArray(d, 0, d.length, o); if (b == null) throw new IOException("not a picture"); b = small(b, i.place); keep(f, b); return b;
     }
     /** Cuts to a phone's shape and size. */
-    static Bitmap small(Bitmap b) {
-        int w = b.getWidth(), h = b.getHeight(); float want = 9/19.5f; int cw = w, ch = h; if (w/(float)h > want) cw = Math.round(h*want); else if (w/(float)h < want*.9f) ch = Math.round(w/want); float s = Math.min(1, W/(float)cw); Matrix m = new Matrix(); m.setScale(s, s); Bitmap r = Bitmap.createBitmap(b, (w-cw)/2, (h-ch)/2, Math.max(1, cw), Math.max(1, ch), m, true); return r;
+    static Bitmap small(Bitmap b, float place) {
+        int w = b.getWidth(), h = b.getHeight(); float want = 9/19.5f; int cw = w, ch = h; if (w/(float)h > want) cw = Math.round(h*want); else if (w/(float)h < want*.9f) ch = Math.round(w/want); float s = Math.min(1, W/(float)cw); Matrix m = new Matrix(); m.setScale(s, s); Bitmap r = Bitmap.createBitmap(b, Math.round((w-cw)*place), (h-ch)/2, Math.max(1, cw), Math.max(1, ch), m, true); return r;
     }
     @SuppressWarnings("deprecation") private static void keep(File f, Bitmap b) { File t = new File(f.getPath() + Thread.currentThread().getId() + ".tmp"); FileOutputStream o = null; boolean ok = false; try { o = new FileOutputStream(t); ok = b.compress(Build.VERSION.SDK_INT >= 30 ? Bitmap.CompressFormat.WEBP_LOSSY : Bitmap.CompressFormat.WEBP, 82, o); } catch (IOException e) { /* kept only in memory */ } finally { Net.shut(o); } if (!ok || !t.renameTo(f)) t.delete(); }
-    private static Bitmap frame(File f) { android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(f.getPath()); Bitmap b = m.getFrameAtTime(500000, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); return b == null ? null : small(b); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } } }
+    private static Bitmap frame(File f) { android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(f.getPath()); Bitmap b = m.getFrameAtTime(500000, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); return b == null ? null : small(b, .5f); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } } }
 
     // ---- keeping every preview for browsing with no internet
     List<Item> left(List<Item> all) { ArrayList<Item> l = new ArrayList<Item>(); for (Item i : all) if (i.preview.startsWith("https://") && !packed.contains(i.id) && !kept(i.id).exists()) l.add(i); return l; }

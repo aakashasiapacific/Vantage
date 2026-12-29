@@ -1,0 +1,27 @@
+name: on a device
+on: { push: { paths: ['tests/**', 'app/**', 'build.sh', 'catalog/catalog.json', '.github/workflows/device.yml'] } }
+permissions: { contents: write }
+concurrency: { group: device, cancel-in-progress: true }
+jobs:
+  android16:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: { APP_ID: app.vantage, LIST: tests/first.json }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build
+        run: |
+          B=$(ls -d $ANDROID_HOME/build-tools/3[56].* | tail -1); export PATH=$B:$PATH ANDROID_JAR=$(ls $ANDROID_HOME/platforms/android-3[56]*/android.jar | tail -1); CATALOG=${LIST:-catalog/catalog.json} ./build.sh
+      - name: Start Android 16
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules >/dev/null; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          S=$ANDROID_HOME/cmdline-tools/latest/bin; $S/sdkmanager --install emulator platform-tools 'system-images;android-36;google_apis;x86_64' >/dev/null
+          echo no | $S/avdmanager create avd -n t -k 'system-images;android-36;google_apis;x86_64' -d pixel_6 >/dev/null; printf 'hw.lcd.width=1080\nhw.lcd.height=2340\nhw.lcd.density=420\nhw.ramSize=4096\nhw.cpu.ncore=4\ndisk.dataPartition.size=6G\n' >> ~/.android/avd/t.avd/config.ini
+          (nohup $ANDROID_HOME/emulator/emulator -avd t -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none > emulator.log 2>&1 &)
+          timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'; tail -3 emulator.log
+      - name: Drive the app
+        run: |
+          export PATH=$ANDROID_HOME/platform-tools:$PATH; pip -q install numpy pillow; adb root; sleep 3; adb wait-for-device; adb install -r build/app.apk; adb shell pm grant app.vantage android.permission.POST_NOTIFICATIONS || true
+          cd tests; python3 -u run.py ../device ../${LIST:-catalog/catalog.json} 2>&1 | tee ../device-log.txt
+      - if: always()
+        run: mkdir -p device; cp device-log.txt device/log.txt || true; tools/catalog/keep.sh "Tried on Android 16" device

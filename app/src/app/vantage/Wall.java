@@ -56,7 +56,7 @@ public class Wall extends WallpaperService {
     }
     static Player.Look look(Context c, SharedPreferences p, String id) {
         Player.Look l = new Player.Look(); l.id = id; l.file = Store.file(c, id); Item i = Catalog.get(c).item(c, id); int end = i == null ? Item.FADE : i.loop; if (p.contains("end_" + id)) end = p.getInt("end_" + id, end);
-        l.loop = end; l.once = Store.play(p, id, end) == Store.ONCE; if (l.loop == Item.ONCE) l.loop = Item.FADE; l.speed = Store.speed(p, id); l.dim = Store.dim(p, id); l.place = Store.place(p, id); return l;
+        l.loop = end; l.once = Store.play(p, id, end) == Store.ONCE; if (l.loop == Item.ONCE) l.loop = Item.FADE; l.speed = Store.speed(p, id); l.dim = Store.dim(p, id); l.place = Store.place(p, id, i == null ? .5f : i.place); return l;
     }
 
     /** Which screens show this app right now: 1 home, 2 lock, 3 both. */
