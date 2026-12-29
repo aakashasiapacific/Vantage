@@ -1,0 +1,11 @@
+name: small previews
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  try:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: git fetch -q origin lists && git worktree add -q ../lists FETCH_HEAD && python3 -u tools/catalog/small_previews.py ../lists small-apple.json
+      - run: tools/catalog/keep.sh "Small previews" small-apple.json
