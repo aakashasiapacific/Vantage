@@ -134,6 +134,16 @@ def archive_makers():
         if v: out.append(dict(x, files=v)); print(i, '|', str(x.get('title'))[:80], '|', x.get('creator'), '|', len(v), 'files', sum(1 for k in v if min(k['w'], k['h']) >= 1080), 'at 1080 |', [k['n'][:40] for k in v[:2]], flush=True)
     save('archive_makers', out)
 
+def archive_thumbs():
+    """The small pictures the Internet Archive makes of each video it holds: {item: {video: [[picture, bytes]]}}."""
+    out = {}
+    for i in ('SonyXperiaMedia', 'ios-wallpapers-up-to-ios-17', 'ios-wallpapers', 'samsung-galaxy-s23-wallpapers', 'one-plus-6-t-mc-laren-edition-wallpaper-1', 'genshin-impact-oneplus-wallpapers'):
+        r = out.setdefault(i, {})
+        for f in (js('https://archive.org/metadata/' + i) or {}).get('files', []):
+            if '.thumbs/' in f['name'] and f.get('original'): r.setdefault(f['original'], []).append([f['name'], int(f.get('size') or 0)])
+        print(i, len(r), 'videos with pictures', flush=True)
+    json.dump(out, open(f'{OUT}/archive_thumbs.json', 'w'), ensure_ascii=False, indent=0)
+
 def nasa():
     rows = {}
     for q in 'earth from space night timelapse|aurora space station|earth views 4k|ISS timelapse|solar dynamics observatory 4k|jupiter juno|nebula flythrough|galaxy zoom|ocean currents perpetual ocean|hurricane from space|moon 4k|mars flyover|milky way|sun ultra hd|city lights at night from space|eclipse'.split('|'):
@@ -142,7 +152,7 @@ def nasa():
             i = x['data'][0]; rows.setdefault(i['nasa_id'], {'id': i['nasa_id'], 'title': i.get('title'), 'date': i.get('date_created', '')[:10], 'center': i.get('center'), 'desc': (i.get('description') or '')[:300], 'files': x['href'], 'pv': next((l['href'] for l in x.get('links') or [] if l['href'].endswith('.jpg')), None), 'q': q})
     save('nasa', list(rows.values()))
 
-JOBS = {'archive': archive, 'archive_makers': archive_makers, 'commons_cats': commons_cats, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
+JOBS = {'archive': archive, 'archive_makers': archive_makers, 'archive_thumbs': archive_thumbs, 'commons_cats': commons_cats, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
 with cf.ThreadPoolExecutor(8) as ex:
     fs = {ex.submit(JOBS[k]): k for k in (sys.argv[1:] or JOBS)}
     for f in cf.as_completed(fs):
