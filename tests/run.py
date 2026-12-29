@@ -1,7 +1,7 @@
 """The whole journey on an emulator, with real downloads. Run as: python3 tests/run.py OUT CATALOG"""
 import json, re, sys, time
 from device import *
-cat = json.load(open(sys.argv[2])); items = cat['items'] + cat.get('new', []); shell('settings put global window_animation_scale 1')
+cat = json.load(open(sys.argv[2])); items = cat['items'] + cat.get('new', []); every = len(items); items = [i for i in items if i.get('q') != 10]; shell('settings put global window_animation_scale 1')
 def pick(f): return next((i for i in items if f(i)), None)
 stock = pick(lambda i: i['g'] == 'Stock' and i['x'] == 'h264' and i['l'] != 2 and i['z'] < 12e6 and i['w'] < i['h']) or pick(lambda i: i['g'] == 'Stock')
 once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); soft = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i and i is not apple); webb = pick(lambda i: 'esawebb' in i['id']); eso = pick(lambda i: i['id'].startswith('eso')); noir = pick(lambda i: i['id'].startswith('noirlab')); stream = pick(lambda i: '.m3u8' in i['u']); scene = pick(lambda i: i.get('n') and '.m3u8' not in i['u']); film = pick(lambda i: i.get('n') and i['z'] > 5e9)
@@ -12,7 +12,7 @@ def prefs(): return shell(f'cat /data/data/{APP}/shared_prefs/vantage.xml')
 
 # ---- opening and browsing
 shell('logcat -c'); t = main(); ok('opens', see('Wallpapers'), re.sub(r'\s+', ' ', ' '.join(re.findall(r'TotalTime: \d+', t)))); time.sleep(6); coarse('home'); n = [x for x, d, b, c in nodes() if x]; ok('home lists brands', 'Samsung' in n and 'Interactive' in n, ', '.join(n)[:300])
-tap('Browse'); b = see(f'{len(items)} wallpapers'); ok('browse shows every wallpaper', b, '' if b else ' / '.join(x or d for x, d, _, _ in nodes() if x or d)[:300]); shell(f'dumpsys gfxinfo {APP} reset'); t0 = time.time(); last = ''; same = 0; k = 0
+tap('Browse'); b = see(f'{every} wallpapers'); ok('browse shows every wallpaper', b, '' if b else ' / '.join(x or d for x, d, _, _ in nodes() if x or d)[:300]); shell(f'dumpsys gfxinfo {APP} reset'); t0 = time.time(); last = ''; same = 0; k = 0
 while time.time()-t0 < 240 and same < 3:
     shell('input swipe 540 1900 540 300 90'); k += 1
     if k % 12 == 0: time.sleep(1); x = '|'.join(d for t, d, b, c in nodes() if d)[:400]; same = same + 1 if x == last else 0; last = x
@@ -83,5 +83,5 @@ if got:
 # ---- light theme and a monitor
 main('-f 0x10008000'); time.sleep(2); shell('cmd uimode night no'); main('-f 0x10008000'); time.sleep(4); coarse('home_light'); shell('cmd uimode night yes')
 shell('wm size 1920x1080; wm density 160'); time.sleep(4); main('-f 0x10008000'); time.sleep(6); coarse('dex_home'); ok('opens at monitor size', see('Wallpapers')); show(webb or eso); time.sleep(2); shot('dex_show'); shell('wm size reset; wm density reset'); time.sleep(3)
-ok('nothing crashed', not crashed()); x = log(); print(x[-5000:])
+e = shell(f'dumpsys activity exit-info {APP}'); w = [l.strip() for l in e.split('\n') if 'reason=' in l]; print('why the app ended each time:', w); ok('the app never died by itself', not any(re.search(r'reason=(4|5|6) ', l) for l in w)); ok('nothing crashed', not crashed()); x = log(); print(x[-5000:])
 print('\nFAILED: ' + '; '.join(bad) if bad else '\nEVERYTHING PASSED')
