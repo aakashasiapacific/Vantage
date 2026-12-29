@@ -16,112 +16,120 @@
 -rw-r--r--  1 root root    7629 2025-08-06 22:12 media_codecs_performance_c2.xml
 
 ===== galaxy-m35-113bc57c Teal and rose crystal 1080 2340 60 hevc 15341329
-no comparison cannot identify image file '/tmp/tmpl8shyrmo/a.webp'
-picture ['24762'] 6 s
-12-29 22:22:20.436  4497  4546 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:22:20.458  4497  4546 D CCodecConfig: config failed => CORRUPTED
-12-29 22:22:20.458  4497  4546 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+against ffmpeg: (324, 702) as it is 1.5, upside down 47.5, mirrored 30.1, turned 52.3
+picture ['24762'] 9 s
+12-29 22:31:32.159  4348  4409 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:31:32.172  4348  4409 D CCodecConfig: config failed => CORRUPTED
+12-29 22:31:32.173  4348  4409 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
-10 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
-15 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+5 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+10 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+15 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
 on screen: change 0.00, light 137
-
+12-29 22:31:30.197   223   223 I lowmemorykiller: lmkd data connection established
+12-29 22:31:30.236   223   223 I lowmemorykiller: Wakeup counter is reset from 75 to 0
+12-29 22:31:30.237   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-29 22:31:30.237   223   223 I lowmemorykiller: Properties reinitilized
+12-29 22:31:30.240  4397  4397 I lowmemorykiller: lmkd updated properties successfully
+12-29 22:31:30.240   223   223 I lowmemorykiller: lmkd data connection dropped
+12-29 22:31:30.241   223   223 I lowmemorykiller: closing lmkd data connection
+12-29 22:31:30.435     0     0 I init    : Service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4397) exited with status 0 oneshot service took 0.087000 seconds in background
+12-29 22:31:30.439     0     0 I init    : Sending signal 9 to service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4397) process group...
+12-29 22:31:39.841     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-29 22:31:39.854     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-29 22:31:39.859     0     0 I init    : starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-29 22:31:39.887     0     0 I init    : ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 4706
+12-29 22:31:39.722   223   223 I lowmemorykiller: lmkd data connection established
+12-29 22:31:39.768   223   223 I lowmemorykiller: Wakeup counter is reset from 0 to 0
+12-29 22:31:39.768   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-29 22:31:39.768   223   223 I lowmemorykiller: Properties reinitilized
+12-29 22:31:39.768  4706  4706 I lowmemorykiller: lmkd updated properties successfully
+12-29 22:31:39.768   223   223 I lowmemorykiller: lmkd data connection dropped
+12-29 22:31:39.768   223   223 I lowmemorykiller: closing lmkd data connection
+12-29 22:31:39.965     0     0 I init    : Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 4706) exited with status 0 oneshot service took 0.100000 seconds in background
+12-29 22:31:39.969     0     0 I init    : Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 4706) process group...
 ===== galaxy-a41-3e1e3970 Candy shapes 1080 2400 30 h264 33989972
-no comparison cannot identify image file '/tmp/tmpbsi0ew83/a.webp'
-picture ['20698'] 5 s
-12-29 22:22:58.178  4497  4941 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:22:58.198  4497  4941 D CCodecConfig: config failed => CORRUPTED
-12-29 22:22:58.199  4497  4941 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+against ffmpeg: (324, 720) as it is 64.6, upside down 72.2, mirrored 73.1, turned 77.6
+picture ['20698'] 7 s
+12-29 22:32:16.329  4348  4973 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:32:16.414  4348  4973 D CCodecConfig: config failed => CORRUPTED
+12-29 22:32:16.414  4348  4973 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-10 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-15 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-on screen: change 55.30, light 184
-12-29 22:23:00.249  1846  1846 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
-12-29 22:23:00.264   671  1398 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1846) has died: cch+5 CEM 
-12-29 22:23:01.046   671   743 I ActivityManager: Killing 3558:com.google.android.settings.intelligence/u0a136 (adj 250): change com.google.android.settings.intelligence
+5 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+10 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+15 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+on screen: change 31.70, light 184
+12-29 22:32:22.459  1931  1931 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-29 22:32:22.545   672  2218 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1931) has died: cch+5 CEM 
 ===== galaxy-s22-61df85bc Green powder 1080 2340 60 h264 25017086
-no comparison cannot identify image file '/tmp/tmpvfw9ufyk/a.webp'
-picture ['37054'] 6 s
-12-29 22:23:45.918  4497  5422 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:23:45.939  4497  5422 D CCodecConfig: config failed => CORRUPTED
-12-29 22:23:45.940  4497  5422 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+against ffmpeg: (324, 702) as it is 3.6, upside down 25.6, mirrored 69.3, turned 69.1
+picture ['37054'] 7 s
+12-29 22:33:10.318  4348  5349 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:33:10.341  4348  5349 D CCodecConfig: config failed => CORRUPTED
+12-29 22:33:10.346  4348  5349 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-10 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-15 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-on screen: change 4.69, light 203
-12-29 22:23:53.965   671   717 I ActivityManager: Killing 1708:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
+5 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+10 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+15 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+on screen: change 7.24, light 208
+
 ===== xperia-xz3-6d05fda6 Black bubbles 1440 2880 30 h264 4094239
-no comparison cannot identify image file '/tmp/tmpdgsrc00c/a.webp'
-picture ['9188'] 11 s
-12-29 22:24:40.895  4497  5751 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:24:40.900  4497  5751 D CCodecConfig: config failed => CORRUPTED
-12-29 22:24:40.900  4497  5751 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+against ffmpeg: (324, 702) as it is 11.7, upside down 14.4, mirrored 14.7, turned 16.1
+picture ['9188'] 13 s
+12-29 22:34:09.705  4348  5655 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:34:09.711  4348  5655 D CCodecConfig: config failed => CORRUPTED
+12-29 22:34:09.712  4348  5655 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
-10 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
-15 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+5 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+10 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+15 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
 on screen: change 0.00, light 9
 
 ===== zenfone-9-081d456a Pink loops 2400 2400 60 h264 22260178
 picture ['21114'] 4 s
-12-29 22:25:11.801  4497  5931 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:25:11.808  4497  5931 D CCodecConfig: config failed => CORRUPTED
-12-29 22:25:11.809  4497  5931 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:34:41.986  4348  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:34:41.999  4348  5799 D CCodecConfig: config failed => CORRUPTED
+12-29 22:34:42.001  4348  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
-10 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
-15 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+5 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+10 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+15 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
 on screen: change 0.00, light 18
-
+12-29 22:34:47.182     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-29 22:34:47.185     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-29 22:34:47.188     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-29 22:34:47.222     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 5880
+12-29 22:34:47.054   223   223 I lowmemorykiller: lmkd data connection established
+12-29 22:34:47.088   223   223 I lowmemorykiller: Wakeup counter is reset from 0 to 0
+12-29 22:34:47.088   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-29 22:34:47.088   223   223 I lowmemorykiller: Properties reinitilized
+12-29 22:34:47.088  5880  5880 I lowmemorykiller: lmkd updated properties successfully
+12-29 22:34:47.088   223   223 I lowmemorykiller: lmkd data connection dropped
+12-29 22:34:47.088   223   223 I lowmemorykiller: closing lmkd data connection
+12-29 22:34:47.283     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5880) exited with status 0 oneshot service took 0.091000 seconds in background
+12-29 22:34:47.288     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5880) process group...
+12-29 22:34:47.109   672   705 I ActivityManager: Killing 2019:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
 ===== pixel-10-pro-fold-2c0b71d2 Sterling folds, dark 2650 2208 60 h264 23025999
-no comparison cannot identify image file '/tmp/tmpvgnidum8/a.webp'
-picture ['4398'] 14 s
-12-29 22:25:56.948  4497  6121 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:25:56.952  4497  6121 D CCodecConfig: config failed => CORRUPTED
-12-29 22:25:56.953  4497  6121 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+against ffmpeg: (299, 648) as it is 1.7, upside down 39.8, mirrored 52.1, turned 53.0
+picture ['4398'] 17 s
+12-29 22:35:28.703  4348  6030 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:35:28.707  4348  6030 D CCodecConfig: config failed => CORRUPTED
+12-29 22:35:28.708  4348  6030 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
-10 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
-15 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+5 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+10 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+15 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
 on screen: change 0.00, light 103
-12-29 22:26:14.432     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
-12-29 22:26:14.436     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
-12-29 22:26:14.438     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
-12-29 22:26:14.468     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 6238
-12-29 22:26:14.231   221   221 I lowmemorykiller: lmkd data connection established
-12-29 22:26:14.274   221   221 I lowmemorykiller: Wakeup counter is reset from 0 to 0
-12-29 22:26:14.274   221   221 I lowmemorykiller: Using psi monitors for memory pressure detection
-12-29 22:26:14.274   221   221 I lowmemorykiller: Properties reinitilized
-12-29 22:26:14.274  6238  6238 I lowmemorykiller: lmkd updated properties successfully
-12-29 22:26:14.278   221   221 I lowmemorykiller: lmkd data connection dropped
-12-29 22:26:14.278   221   221 I lowmemorykiller: closing lmkd data connection
-12-29 22:26:14.524     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6238) exited with status 0 oneshot service took 0.082000 seconds in background
-12-29 22:26:14.527     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6238) process group...
-12-29 22:26:14.348   671   717 I ActivityManager: Killing 5749:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
-===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
-no comparison cannot identify image file '/tmp/tmp8i9xph5u/a.webp'
-picture ['3346'] 14 s
-12-29 22:26:40.020  4497  6370 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:26:40.024  4497  6370 D CCodecConfig: config failed => CORRUPTED
-12-29 22:26:40.025  4497  6370 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
-10 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
-15 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
-on screen: change 4.83, light 170
 
-===== galaxy-a53-8f82b9b5 Ribbon of coloured sand 1080 2400 30 h264 33044823
-no comparison cannot identify image file '/tmp/tmpdrqsn4jg/a.webp'
-picture ['61490'] 5 s
-12-29 22:27:31.524  4497  6574 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:27:31.535  4497  6574 D CCodecConfig: config failed => CORRUPTED
-12-29 22:27:31.535  4497  6574 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
+against ffmpeg: (324, 756) as it is 5.5, upside down 43.5, mirrored 23.3, turned 52.5
+picture ['3346'] 15 s
+12-29 22:36:14.414  4348  6339 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:36:14.419  4348  6339 D CCodecConfig: config failed => CORRUPTED
+12-29 22:36:14.419  4348  6339 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
-10 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
-15 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
-on screen: change 0.00, light 196
+5 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
+10 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+15 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+on screen: change 7.86, light 170
 
