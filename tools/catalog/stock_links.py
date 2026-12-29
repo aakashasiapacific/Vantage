@@ -16,7 +16,7 @@ for x in read('folders.json', {'files': []})['files']:
     m = next((p for p in PHONE if re.search(p[0], x['title'], re.I)), None)
     if not m: print('  no phone for', x['title'][:90], x['name']); continue
     if re.search(r'-\d{8}\.mp4$', x['url']): continue      # a small copy made for the post itself
-    add(m[1], m[2], x['name'], x['url'], x['z'], x['post'], x.get('zip'))
+    add(m[1], 'Galaxy S22' if x['name'].startswith('s22-') else m[2], x['name'], x['url'], x['z'], x['post'], x.get('zip'))      # one S23 post holds the S22's
 for f in ('more_folders.json', 'drive_folders.json', 'brand_folders.json'):
     for x in read(f, {'files': []})['files']: b, _, p = x['phone'].partition(' '); full = b in ('OnePlus', 'Redmi', 'POCO'); b == 'Sony' and 'zip' in x or b == 'Phone' or b == 'Live' or p == 'Pixel apps' or add('Xiaomi' if b in ('Redmi', 'POCO') else b, x['phone'] if full else p, x['name'], x['url'], x['z'], x['post'] if not x['post'].startswith('https://drive.google.com') else x['post'], x.get('zip'))
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forge.txt')):

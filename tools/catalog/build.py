@@ -1,7 +1,7 @@
 """Puts the catalogue together: python3 build.py LISTS OUT
 LISTS holds what collect.py and check.py found; picks.json holds the open videos a person chose by eye.
 Prints how many each source gave and why the others were left out."""
-import collections, json, os, re, sys, time
+import collections, glob, json, os, re, sys, time, urllib.parse, zlib
 HERE = os.path.dirname(os.path.abspath(__file__)); lists, out = sys.argv[1:3]
 def read(n, d=None): p = os.path.join(lists, n); return json.load(open(p)) if os.path.exists(p) else d
 drop = collections.defaultdict(list); items = []; prints = []
@@ -68,6 +68,44 @@ def stock():
 DATE = {'Galaxy S25 Edge': '2025-05-13', 'Galaxy S25 Ultra': '2025-01-22', 'Galaxy S24 Ultra': '2024-01-17', 'Galaxy S23 Series': '2023-02-01', 'Galaxy A56 5G': '2025-03-02', 'Galaxy A36 5G': '2025-03-02', 'Galaxy Z Flip7': '2025-07-09', 'Pixel 10 Pro Fold': '2025-08-20', 'X200 Ultra': '2025-04-21', 'X Fold5': '2025-06-25', 'X Fold2': '2023-04-20', 'Xiaomi 17': '2025-09-25', 'Find X9': '2025-10-16', 'Reno14 Series': '2025-05-15', 'Reno15 Pro 5G': '2025-11-17', 'OnePlus 15': '2025-10-27', 'GT8 Pro': '2025-10-21', 'Magic8 Pro': '2025-10-15', 'ColorOS 15': '2024-10-17', 'ROG Phone 9 FE': '2024-11-19',
         'Galaxy S23': '2023-02-01', 'OnePlus 11': '2023-01-04', 'iPhone 13': '2021-09-14', 'Galaxy S21': '2021-01-14', 'iPhone 12': '2020-10-13', 'Galaxy Note20 Ultra': '2020-08-05', 'Galaxy S20': '2020-02-11', 'OnePlus 7 Pro': '2019-05-14'}
 
+# ---- phone makers' videos kept on other sites: blogs' Google Drive folders and albums, the Internet Archive, SourceForge
+def apple_name(s):
+    """Apple calls its own files by shape, colour and light or dark: 'Twist_Blue_Dark' becomes 'Blue twist, dark'."""
+    s = s.replace('_', ' '); m = re.match(r'(Orbs|Twist|Light Beams|light beams|Resonance|Screen Pop) (.+?) (Dark|Light|dark|light)\b', s); b = re.match(r'Bubble([ABC])$', s)
+    if b: return 'Soap bubble ' + b[1]
+    if not m: return None
+    return f"Light pop {m[2]}, {m[3].lower()}" if m[1] == 'Screen Pop' else f"{m[2].capitalize()} {m[1].lower()}, {m[3].lower()}"
+def more_stock():
+    """stock_names.json holds what a person saw in them: names, what each set shows, release dates and the ones to leave out."""
+    E = json.load(open(os.path.join(HERE, 'stock_names.json'))); seen = {}; small = read('archive_thumbs.json', {}); pics = read('checked-pics.json', {}); made = []
+    for p in sorted(glob.glob(os.path.join(lists, 'checked-stock*.json'))): seen.update(json.load(open(p)))
+    def order(x): u = x['url']; return ('archive.org' not in u, 'zip' in x, 'sourceforge' in u, 'drive.' not in u, 'lh3.' in u, -min(seen[x['key']].get('w') or 0, seen[x['key']].get('h') or 0) if x['key'] in seen else 0)
+    rows = read('stock_links.json', []); short = lambda x: 'video/' + x['name'] if 'zip' in x else x['key'].split('id=')[-1].split('&')[0] if 'drive.' in x['key'] else urllib.parse.unquote(x['key'].split('/download/')[-1])
+    for x in sorted(rows, key=order):
+        r = seen.get(x['key']); why = bad(r) or (E['out'].get(short(x)))
+        if not why and r['codec'] == 'h264' and '10' in r.get('pix', ''): why = 'a format phones can\'t play'
+        if not why and r['codec'] == 'av1': why = 'AV1, which this phone has no chip for'
+        if why: drop['Makers on other sites: ' + why].append(x['brand'] + ' ' + x['phone'] + ' ' + x['name'][-50:]); continue
+        twin = next((j for j, q, s in prints if j['g'] == 'Stock' and abs(s - r['s']) < .35 and (near(q, r['fp']) <= 6 and hue(j['c'], r['tones']) < 10 or near(q, r['fp']) <= 9 and hue(j['c'], r['tones']) < 1.5)), None)
+        if twin: drop['Makers on other sites: the same clip again'].append(f"{x['brand']} {x['phone']} {x['name'][-50:]} = {twin['id']}"); continue
+        phone = E['phone'].get(short(x)) or E['phone'].get(x['phone'], x['phone']); u = x['url']
+        if re.match('Galaxy Z Fold[67]$', phone) and r['h'] > 2.2*r['w']: phone = phone.replace('Fold', 'Flip')      # one folder holds both
+        once = r['gap'] > max(1.2, 2.6*r['step']) and r['s'] < 11 or x['brand'] == 'Sony'; box = {n: z for n, _, z in r.get('box', [])}; v, vz = 'frame', int(r['first'].split(',')[1]) + box.get('moov', 0) + 131072
+        if r.get('pv') == 200 and min(r.get('pvs') or [0]) >= 160 and not ('lh3.' in x['pv'] and r['ends'][0] < 3): v, vz = x['pv'] + ('-no' if 'lh3.' in x['pv'] else ''), r['vz']
+        elif 'archive.org/download/' in u:
+            i, _, f = u.split('/download/')[1].partition('/'); l = (small.get(i) or {}).get(urllib.parse.unquote(f)) or []
+            if l: n, vz = l[-1] if once else l[len(l)//2]; v = f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
+        t = E['names'].get(short(x)) or apple_name(x['name']) or SHARP[r['colour']] + ' ' + (E['noun'].get(phone) or 'motion')
+        i = {'id': f"{slug(phone)}-{zlib.crc32(x['key'].encode()):08x}", 't': t, 'b': x['brand'], 'p': phone, 'g': 'Stock', 'u': u, 'zp': x.get('zip') and [x['zip'][0], x['zip'][1], 1 if x['zip'][2] == 8 else 0], 'v': v, 'z': r['z'], 'vz': vz, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 0 if r['gap'] <= max(1.2, 2.6*r['step']) and x['brand'] != 'Sony' else 2 if once else 1, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *(E['mood'].get(short(x)) or E['mood'].get(phone) or 'Abstract').split()), 'd': E['date'].get(phone) or DATE.get(phone) or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
+        k = pics.get(i['id'])       # a black picture is worse than a frame read from the video
+        if k and k['v'] == v != 'frame' and k.get('pic', 99) < 14 and k.get('frame', 0) > k['pic'] + 4: i['v'] = 'frame'; i['vz'] = k['kz'] + box.get('moov', 0) + 131072
+        prints.append((i, r['fp'], r['s'])); made.append(i)
+    c = collections.Counter((i['p'], i['t']) for i in items + made); n = collections.Counter()
+    for i in sorted(made, key=lambda i: i['id']):
+        q = (i['p'], i['t'])
+        if c[q] > 1: n[q] += 1; i['t'] += f' {n[q] + sum(1 for j in items if j["p"] == q[0] and j["t"].startswith(q[1]))}'
+    items.extend(made); return len(rows)
+
 # ---- Apple TV
 PLACE = {'New York Night': 'New York from space', 'Caribbean Day': 'Caribbean by day', 'Africa Night': 'Africa at night', 'Korea and Japan Night': 'Korea and Japan at night'}
 WHEN = {'day': 'by day', 'night': 'at night', 'sunset': 'at sunset', 'sunrise': 'at sunrise'}
@@ -122,7 +160,7 @@ def sets():
         l.append({'t': re.sub(r'^HUAWEI', 'Huawei', x['name']), 'b': BR[x['brand']], 'c': x['count'], 'n': '' if len(big) == len(x['resolutions']) else 'some are under 1080 px', 'u': x['url'], 'd': x['releaseDate'].replace('/', '-')})
     return l + json.load(open(os.path.join(HERE, 'more_sets.json')))     # sets found one by one on other sites
 
-found = {'stock': stock(), 'apple': apple(), 'open': opened()}; ids = collections.Counter(i['id'] for i in items); assert max(ids.values(), default=1) == 1, [k for k, v in ids.items() if v > 1]
+found = {'stock': stock(), 'makers elsewhere': more_stock(), 'apple': apple(), 'open': opened()}; ids = collections.Counter(i['id'] for i in items); assert max(ids.values(), default=1) == 1, [k for k, v in ids.items() if v > 1]
 rank = {'Stock': 0, 'Apple TV': 1}; items.sort(key=lambda i: i['d'], reverse=True); items.sort(key=lambda i: rank.get(i['g'], 2))
 S = sets(); cat = {'v': 1, 'updated': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'items': [{k: (r2(v) if k in ('s', 'a', 'o', 'n') else v) for k, v in i.items() if v not in (None, '', 0) or k == 'l'} for i in items], 'sets': S, 'engines': json.load(open(os.path.join(HERE, '..', '..', 'catalog', 'engines.json')))}
 json.dump(cat, open(out, 'w'), ensure_ascii=False, separators=(',', ':')); c = collections.Counter(i['b'] for i in items)

@@ -1,0 +1,15 @@
+name: look at the small pictures
+on: { workflow_dispatch: { inputs: { minutes: { default: '40' } } } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q numpy pillow && sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+      - run: |
+          mkdir -p lists out && git fetch -q origin lists && git --work-tree=lists checkout FETCH_HEAD -- . && git reset -q
+          python3 tools/catalog/stock_links.py lists lists/stock_links.json && python3 tools/catalog/build.py lists /tmp/c.json && cp lists/checked-pics.json out/ 2>/dev/null || true
+      - run: python3 -u tools/catalog/check_pics.py /tmp/c.json out/checked-pics.json ${{ inputs.minutes }}
+      - run: tools/catalog/keep.sh "The small pictures of the makers' videos" out/checked-pics.json
