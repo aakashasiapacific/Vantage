@@ -7529,6 +7529,890 @@
 },
 "first": "23146,4990,K__"
 },
+"https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/flyme-video/mz_video_wallpaper_v3_1080.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7953042,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+7949712
+],
+[
+"moov",
+7949752,
+3290
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 9.97,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 598,
+"gap": 0.4,
+"step": 0.5,
+"move": 28.1,
+"dead": false,
+"far": 9.7,
+"ends": [
+89.6,
+89.6
+],
+"cambi": 21.36,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "062BB5,0341C7,1541DA",
+"fp": [
+"40c0a0a0e0700e030048301008020202",
+"7f4fc7d78f871904020110080a080402",
+"80c0a0a0e0700e030048301008020202"
+],
+"tones": "0430B9,053ABD,1E4DE5",
+"luma": 0.247,
+"colour": "blue",
+"mix": {
+"blue": 0.738
+},
+"first": "13480,48,K__"
+},
+"https://raw.githubusercontent.com/AyraHikari/AndroidWallpaperPorts/master/AsusZen8/assets/media/dark.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 51138467,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+4700
+],
+[
+"uuid",
+4724,
+5054
+],
+[
+"free",
+9778,
+5131
+],
+[
+"mdat",
+14909,
+51123558
+]
+],
+"w": 2400,
+"h": 2400,
+"s": 4.5,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 270,
+"gap": 9.45,
+"step": 1.211,
+"move": 33.24,
+"dead": false,
+"far": 7.7,
+"ends": [
+19.9,
+22.8
+],
+"cambi": 11.72,
+"stuck": [
+2,
+27,
+39,
+4
+],
+"end": "040E2C,021036,000E35",
+"fp": [
+"e8e8f8f0c0d0d0e8f8f8e8ecf0f0f0f0",
+"e8f8f0f0f0f0f0e0e0e0e0e8f4f0f0f0",
+"f8b09090d0c8f0f0f0f0f0f0f0f0f0f0"
+],
+"tones": "081128,1B213A,010B21",
+"luma": 0.082,
+"colour": "blue",
+"mix": {
+"blue": 0.099
+},
+"first": "777696,14925,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51_5g.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 11039944,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3589
+],
+[
+"uuid",
+3613,
+5903
+],
+[
+"free",
+9516,
+4287
+],
+[
+"mdat",
+13803,
+11026141
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 3.0,
+"step": 4.851,
+"move": 122.63,
+"dead": false,
+"far": 51.1,
+"ends": [
+134.3,
+134.6
+],
+"cambi": 0.4,
+"stuck": [
+1,
+55,
+12,
+3
+],
+"end": "92A172,769476,B17F62",
+"fp": [
+"060707c38281adb878ac23830e0f0006",
+"0000088983ce23c78f8f1f9e01410303",
+"07030783c281adf878ac23830e0f0006"
+],
+"tones": "91A079,79AA8B,9B8566",
+"luma": 0.576,
+"colour": "gold",
+"mix": {
+"red": 0.06,
+"gold": 0.154,
+"teal": 0.099,
+"blue": 0.043
+},
+"first": "288484,13819,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a70s.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10088597,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3585
+],
+[
+"uuid",
+3609,
+5877
+],
+[
+"free",
+9486,
+4313
+],
+[
+"mdat",
+13799,
+10074798
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 1.6,
+"step": 4.726,
+"move": 104.05,
+"dead": false,
+"far": 42.9,
+"ends": [
+139.8,
+139.8
+],
+"cambi": 3.48,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "9F7D8F,7567AB,7B98A1",
+"fp": [
+"c1efef3e3eb8f8ff7ffeb770f0e0e23c",
+"f1f7b6bfdcfcfcfeff1e134346ae7e3c",
+"c1efef3e3eb8f8ff7ffeb770f0f0e23c"
+],
+"tones": "656C80,7966B2,4670BA",
+"luma": 0.436,
+"colour": "blue",
+"mix": {
+"red": 0.017,
+"green": 0.059,
+"blue": 0.215,
+"purple": 0.132,
+"pink": 0.022
+},
+"first": "228741,13815,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a71.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 61588033,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+5455
+],
+[
+"uuid",
+5479,
+6543
+],
+[
+"free",
+12022,
+49458
+],
+[
+"mdat",
+61480,
+61526553
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 0.47,
+"step": 13.734,
+"move": 302.54,
+"dead": false,
+"far": 68.9,
+"ends": [
+179.6,
+179.4
+],
+"cambi": 0.15,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "8FC9D4,C1B7A7,BCA0A4",
+"fp": [
+"f1c4dc9c8c84203371c7830813e66492",
+"f0c049dcb8b83c3e0f8d0f023084044a",
+"f1c4dc9c8c84203371c7830813e66412"
+],
+"tones": "A3BCA7,CBA46B,9F9085",
+"luma": 0.648,
+"colour": "orange",
+"mix": {
+"red": 0.061,
+"orange": 0.074,
+"gold": 0.065,
+"green": 0.052,
+"teal": 0.041,
+"blue": 0.029,
+"pink": 0.015
+},
+"first": "611605,61496,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a72.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 8346929,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+4162
+],
+[
+"uuid",
+4186,
+13245
+],
+[
+"free",
+17431,
+44049
+],
+[
+"mdat",
+61480,
+8285449
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 1.13,
+"step": 1.384,
+"move": 29.44,
+"dead": false,
+"far": 13.4,
+"ends": [
+151.9,
+152.1
+],
+"cambi": 0.02,
+"stuck": [
+23,
+24,
+69,
+28
+],
+"end": "E3C15D,97505C,B6A3B6",
+"fp": [
+"20604010383c1c0e070b1318383a60c0",
+"20604080181c0e070f0b1b98383a40c0",
+"2060403038381c0e070b1318383a60c0"
+],
+"tones": "DFB75A,853A68,B7A5BC",
+"luma": 0.582,
+"colour": "gold",
+"mix": {
+"orange": 0.129,
+"gold": 0.156,
+"blue": 0.019,
+"purple": 0.142
+},
+"first": "402077,61496,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m30s.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6049200,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3586
+],
+[
+"uuid",
+3610,
+13605
+],
+[
+"mdat",
+17215,
+6031985
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 0.55,
+"step": 3.26,
+"move": 89.38,
+"dead": false,
+"far": 19.6,
+"ends": [
+137.1,
+137.2
+],
+"cambi": 0.91,
+"stuck": [
+951,
+75,
+7,
+8642
+],
+"end": "D8A029,8D9764,D08D49",
+"fp": [
+"0068f3f6e7e716163636664656525054",
+"00000306838d860e1636665656525058",
+"0468f3f6e7e716163636664656525054"
+],
+"tones": "ECB432,869273,CD8847",
+"luma": 0.616,
+"colour": "gold",
+"mix": {
+"orange": 0.243,
+"gold": 0.28,
+"teal": 0.019,
+"blue": 0.053,
+"purple": 0.026
+},
+"first": "58666,17231,K__"
+},
+"https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/HyperOS/Xiaomi-18-Pro-Max/wallpaper_CY.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7271959,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+1467
+],
+[
+"mdat",
+1495,
+7270464
+]
+],
+"w": 1120,
+"h": 2436,
+"s": 2.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 120,
+"gap": 17.43,
+"step": 1.601,
+"move": 53.88,
+"dead": false,
+"far": 24.5,
+"ends": [
+48.0,
+50.1
+],
+"cambi": 4.68,
+"stuck": [
+249,
+19,
+14,
+2356
+],
+"end": "5A150E,80271B,561810",
+"fp": [
+"88d0e0d8f2e7efce8c1820841c78746c",
+"cbd1e5cf99b9f3c6983030a2ec78742c",
+"c6d3e1d8ba73e3c786102386cc5834ac"
+],
+"tones": "53130C,8F2F1F,53140D",
+"luma": 0.197,
+"colour": "red",
+"mix": {
+"red": 0.308,
+"orange": 0.022
+},
+"first": "50031,1511,K__"
+},
+"https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1015.greenx-375w-812h.m4v": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1240315,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"mdat",
+32,
+1236167
+],
+[
+"moov",
+1236199,
+4116
+]
+],
+"w": 904,
+"h": 1976,
+"s": 4.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 240,
+"gap": 75.79,
+"step": 1.182,
+"move": 46.44,
+"dead": false,
+"far": 67.6,
+"ends": [
+146.3,
+149.4
+],
+"cambi": 1.55,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "CA6280,718E8D,9BA6C2",
+"fp": [
+"c080834141400343e1f1f8f1f367ef6f",
+"0000080d0f0f07070f07e3f0829e9f9e",
+"e0c2606030139181810497e6c0808086"
+],
+"tones": "3E6B86,8E7F73,ABB4CC",
+"luma": 0.534,
+"colour": "blue",
+"mix": {
+"red": 0.016,
+"orange": 0.054,
+"green": 0.022,
+"teal": 0.032,
+"blue": 0.13
+},
+"first": "27814,48,K__"
+},
+"https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk#assets/cid65/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 24964943,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1778
+],
+[
+"uuid",
+1802,
+14437
+],
+[
+"mdat",
+16239,
+24948704
+]
+],
+"w": 1440,
+"h": 2880,
+"s": 2.97,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 89,
+"gap": 7.74,
+"step": 4.493,
+"move": 70.12,
+"dead": false,
+"far": 8.5,
+"ends": [
+1.8,
+6.9
+],
+"cambi": 0.79,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "020202,0C0D0F,040404",
+"fp": [
+"00000000000830307820300400000000",
+"000000282a38252ab2b02c70c8d0d000",
+"030315111015d5a7c6d235926031181d"
+],
+"tones": "000001,090A0C,090A0B",
+"luma": 0.028,
+"colour": "black",
+"mix": {},
+"first": "107715,16255,K__"
+},
+"https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ssung1/ssung1.apk#assets/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 2255831,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"mdat",
+24,
+43323
+],
+[
+"mdat",
+43347,
+29942
+],
+[
+"mdat",
+73289,
+31874
+],
+[
+"mdat",
+105163,
+29338
+],
+[
+"mdat",
+134501,
+30609
+],
+[
+"mdat",
+165110,
+31820
+],
+[
+"mdat",
+196930,
+39120
+],
+[
+"mdat",
+236050,
+33007
+],
+[
+"mdat",
+269057,
+30425
+],
+[
+"mdat",
+299482,
+31287
+],
+[
+"mdat",
+330769,
+30845
+]
+],
+"w": 1440,
+"h": 3040,
+"s": 4.57,
+"fps": 59.78,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 273,
+"gap": 7.97,
+"step": 1.27,
+"move": 39.95,
+"dead": false,
+"far": 15.3,
+"ends": [
+5.7,
+3.2
+],
+"cambi": 4.17,
+"stuck": [
+1,
+1,
+43,
+1
+],
+"end": "030202,020000,080403",
+"fp": [
+"00302b42c28c888a82c2a3a33d1e1611",
+"00060c306444d4959494a4f474060704",
+"003c62424149919195515151743f0302"
+],
+"tones": "0A0406,010101,0A0504",
+"luma": 0.019,
+"colour": "black",
+"mix": {},
+"first": "43307,40,K__"
+},
+"https://raw.githubusercontent.com/wacko1805/live-wallpaper-pack/main/system/product/app/ssung2/ssung2.apk#assets/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 2112564,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"mdat",
+24,
+33370
+],
+[
+"mdat",
+33394,
+41373
+],
+[
+"mdat",
+74767,
+28307
+],
+[
+"mdat",
+103074,
+32396
+],
+[
+"mdat",
+135470,
+32788
+],
+[
+"mdat",
+168258,
+33197
+],
+[
+"mdat",
+201455,
+28699
+],
+[
+"mdat",
+230154,
+34123
+],
+[
+"mdat",
+264277,
+35109
+],
+[
+"mdat",
+299386,
+31685
+],
+[
+"mdat",
+331071,
+36029
+]
+],
+"w": 1440,
+"h": 3040,
+"s": 4.33,
+"fps": 59.77,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 259,
+"gap": 14.93,
+"step": 0.558,
+"move": 20.3,
+"dead": false,
+"far": 11.5,
+"ends": [
+230.2,
+240.6
+],
+"cambi": 0.01,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "EFF4F9,F4F6FB,E2E0EF",
+"fp": [
+"fffddfbe3e7c3c7a26a2f0d3f7f1f8fc",
+"fff8f3ecdebcbc7e7af8deefe3f9fcfc",
+"fff0fcf8f0f0f0e0ecbcedcec6e4fefc"
+],
+"tones": "E6F1F5,E3EFF7,CDD5E5",
+"luma": 0.899,
+"colour": "white",
+"mix": {
+"blue": 0.012
+},
+"first": "33354,40,K__"
+},
 "https://technastic.com/wp-content/uploads/2026/03/Samsung-Galaxy-S26-live-wallpapers-preview.mp4": {
 "seen": "2026-12-29",
 "status": 200,
