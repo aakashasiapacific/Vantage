@@ -1,135 +1,134 @@
-      1       "OMX.google.hevc.decoder" ]
-      1     hal name: "c2.android.hevc.decoder"
-      1     hal name: "c2.goldfish.hevc.decoder"
-      1   Decoder "c2.android.hevc.decoder" supports
-      1   Decoder "c2.goldfish.hevc.decoder" supports
+PASS opens TotalTime: 2128
+PASS home lists brands Wallpapers, Samsung, Sony, Apple, Xiaomi, OnePlus, New, See all, Browse with no internet, Save the 555 previews that aren't in the app, about 57 MB. This line then goes away., Interactive, 27 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and 
+PASS browse shows every wallpaper 
+PASS scrolls the full list to its end 96 flings, 550 frames, median 109 ms, 90% 150 ms, 99% 200 ms
+PASS nothing crashed while scrolling 
+memory after scrolling 85 MB
+PASS search finds nebulae typed nebula, box holds ['nebula'], ['118 wallpapers']
+PASS interactive list 
+PASS interactive page 
+PASS stock: downloads "Blue S curve" 3 s
+PASS stock: plays and moves change 65.50, light 174
+PASS stock_once: downloads "Blue and violet galaxy swirl" 3 s
+PASS stock_once: plays and moves change 3.63, light 51
+PASS stock_webm: downloads "Violet glass ribbon" 3 s
+PASS stock_webm: plays and moves change 2.55, light 189
+PASS apple: downloads "Caribbean at night 2" 6 s
+PASS apple: plays and moves change 23.50, light 95
+PASS apple_2: downloads "Nile Delta" 6 s
+PASS apple_2: plays and moves change 42.39, light 152
+PASS webb: downloads "Red heart of NGC 602" 8 s
+PASS webb: plays and moves change 28.63, light 102
+PASS eso: downloads "Golden star" 10 s
+PASS eso: plays and moves change 5.64, light 164
+PASS noirlab: downloads "Moonrise over Tucson" 6 s
+PASS noirlab: plays and moves change 6.01, light 81
+PASS github: downloads "Glass pyramids on gold" 3 s
+PASS github: plays and moves change 13.25, light 148
+PASS drive: downloads "Archer under the blossoms" 3 s
+PASS drive: plays and moves change 6.82, light 186
+PASS drive_once: downloads "Violet and blue glass blades" 3 s
+PASS drive_once: plays and moves change 0.00, light 189
+PASS iphone_mov: downloads "Light pop B, dark" 5 s
+PASS iphone_mov: plays and moves change 9.22, light 36
+PASS sony: downloads "White bubbles" 3 s
+PASS sony: plays and moves change 0.00, light 201
+PASS in_a_zip: downloads "Blue loops 1" 5 s
+PASS in_a_zip: plays and moves change 17.31, light 107
+SKIP photo_album none in the list
+PASS sourceforge: downloads "Blue planes 1" 51 s
+PASS sourceforge: plays and moves change 23.83, light 134
+PASS picture read out of the video, drive.usercontent.google.com Sterling folds, dark: 4398 bytes after 10 s
+PASS picture read out of the video, downloads.sourceforge.net Grey planes 1: 2326 bytes after 2 s
+PASS picture read out of the video, raw.githubusercontent.com Teal and rose crystal: 24762 bytes after 2 s
+PASS picture read out of the video, drive.usercontent.google.com zip Blue loops 1: 924 bytes after 2 s
+PASS picture read out of the video, videos.files.wordpress.com Orange powder: 66604 bytes after 2 s
+PASS picture read out of the video, archive.org Black bubbles: 9188 bytes after 8 s
+PASS stream: downloads "Frozen river" 9 s
+PASS stream: plays and moves change 10.14, light 112
+PASS scene: downloads "Earth sets behind the Moon" 20 s
+PASS scene: plays and moves change 26.84, light 46
+PASS hour_long_film: downloads "The Sun, golden" 8 s
+PASS hour_long_film: plays and moves change 21.26, light 75
+total 296664
+-rw------- 1 u0_a216 u0_a216 17091490 2026-12-29 22:44 apple-a050-c004-1027v8.mp4
+-rw------- 1 u0_a216 u0_a216 17091285 2026-12-29 22:44 apple-a105-c002.mp4
+-rw------- 1 u0_a216 u0_a216 20429084 2026-12-29 22:52 dareful-frozen-river-landscape.mp4
+-rw------- 1 u0_a216 u0_a216 26941175 2026-12-29 22:45 esawebb-potm2612a.mp4
+-rw------- 1 u0_a216 u0_a216 40439028 2026-12-29 22:46 eso-eso2616c.mp4
+-rw------- 1 u0_a216 u0_a216  6049200 2026-12-29 22:47 galaxy-m30s-3310cad2.mp4
+-rw------- 1 u0_a216 u0_a216  1535763 2026-12-29 22:43 galaxy-s26-fe-galaxy-s26-violet-glass-ribbon.webm
+-rw------- 1 u0_a216 u0_a216 61027953 2026-12-29 22:50 galaxy-z-flip7-36c48f73.mp4
+-rw------- 1 u0_a216 u0_a216 10539020 2026-12-29 22:48 iphone-11-pro-fe2c8120.mp4
+-rw------- 1 u0_a216 u0_a216 23311928 2026-12-29 22:52 nasa-art002m1200962241-goodnight-earth-mp4.mp4
+-rw------- 1 u0_a216 u0_a216 24818830 2026-12-29 22:53 nasa-sdo-10-year-sun-4k-20mbps-2012.mp4
+-rw------- 1 u0_a216 u0_a216 20839459 2026-12-29 22:46 noirlab-tucson-moonrise-tl-cc.mp4
+-rw------- 1 u0_a216 u0_a216  3573631 2026-12-29 22:43 oneplus-16-3.mp4
+-rw------- 1 u0_a216 u0_a216  1722712 2026-12-29 22:48 oneplus-9-b0d4f5bd.mp4
+-rw------- 1 u0_a216 u0_a216  5684755 2026-12-29 22:47 rog-phone-5-3ded2b77.mp4
+-rw------- 1 u0_a216 u0_a216  5600180 2026-12-29 22:43 samsung-galaxy-s25-edge-2.mp4
+-rw------- 1 u0_a216 u0_a216   642243 2026-12-29 22:49 xperia-xz2-premium-a0e4382b.mp4
+-rw------- 1 u0_a216 u0_a216 16309741 2026-12-29 22:49 zenfone-9-0d90a3f4.mp4
 
-/apex/com.android.media.swcodec/etc:
--rw-r--r-- 1 system system 23445 1970-01-01 00:00 media_codecs.xml
--rw-r--r-- 1 system system   223 1970-01-01 00:00 mediaswcodec.32rc
--rw-r--r-- 1 system system   290 1970-01-01 00:00 mediaswcodec.rc
--rw-r--r--  1 root root    4552 2025-08-06 22:12 media_codecs.xml
--rw-r--r--  1 root root    4831 2025-08-06 22:12 media_codecs_google_audio.xml
--rw-r--r--  1 root root     973 2025-08-06 22:12 media_codecs_google_telephony.xml
--rw-r--r--  1 root root   14358 2025-08-06 22:12 media_codecs_google_video.xml
--rw-r--r--  1 root root    6275 2025-08-06 22:12 media_codecs_performance.xml
--rw-r--r--  1 root root    7629 2025-08-06 22:12 media_codecs_performance_c2.xml
+PASS apple-a050-c004-1027v8.mp4 decodes cleanly h264,1920,1080,20.020200,601
+PASS apple-a105-c002.mp4 decodes cleanly h264,1920,1080,20.020200,601
+PASS dareful-frozen-river-landscape.mp4 decodes cleanly h264,3840,2160,9.009400,541
+PASS esawebb-potm2612a.mp4 decodes cleanly h264,3840,2160,7.080300,178
+PASS eso-eso2616c.mp4 decodes cleanly h264,3840,2160,6.000000,150
+PASS galaxy-m30s-3310cad2.mp4 decodes cleanly h264,1080,2340,5.000000,300
+PASS galaxy-s26-fe-galaxy-s26-violet-glass-ribbon.webm decodes cleanly vp9,1440,3120,N/A,N/A
+PASS galaxy-z-flip7-36c48f73.mp4 decodes cleanly hevc,1080,2520,4.383333,526
+PASS iphone-11-pro-fe2c8120.mp4 decodes cleanly hevc,1356,2934,3.000000,180
+PASS nasa-art002m1200962241-goodnight-earth-mp4.mp4 decodes cleanly h264,2160,3840,19.000000,570
+PASS nasa-sdo-10-year-sun-4k-20mbps-2012.mp4 decodes cleanly h264,3840,2160,9.999900,240
+PASS noirlab-tucson-moonrise-tl-cc.mp4 decodes cleanly h264,3840,2160,6.906900,207
+PASS oneplus-16-3.mp4 decodes cleanly h264,1272,2772,3.000000,180
+PASS oneplus-9-b0d4f5bd.mp4 decodes cleanly h264,1080,2400,2.666667,160
+PASS rog-phone-5-3ded2b77.mp4 decodes cleanly h264,1088,2352,5.033333,151
+PASS samsung-galaxy-s25-edge-2.mp4 decodes cleanly h264,1440,3120,11.666667,700
+PASS xperia-xz2-premium-a0e4382b.mp4 decodes cleanly h264,1080,1920,2.500000,75
+PASS zenfone-9-0d90a3f4.mp4 decodes cleanly h264,2400,2400,3.633333,218
+PASS loops without a black or frozen moment darkest 60.8, still 0 of 13
+PASS carries on after the connection breaks 38 MB, cut at 39 MB, then 45 MB
+PASS carries on after the app was closed 45 MB, then 95 MB
+PASS the resumed file is whole 114582602 of 114582602
+system picker: Navigate up | Preview | Settings… | Vantage | Set wallpaper
+PASS Android runs it as the wallpaper 
+PASS moves on the home screen change 14.80, light 125
+PASS its decoder is let go when hidden 0 left
+PASS comes back and moves change 19.76
+PASS moves on the lock screen change 99.18, light 120
+PASS plays once on unlock, then stays still change 43.068, light 125, later 0.000, decoders 0, unlocked after 3 looks
+in front: mCurrentFocus=Window{d998b1c u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{90793801 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+saved: Saved / Search / Surprise me / Settings / Favourites / On this phone / New one every day / Your home screen moves to the next favourite each morning. It uses the ones you've downloaded: 2 so far. / Golden star, Space Stars, On your phone, favourite / Red heart of NGC 602, Space Nebulae, On your phone, favourite, in use / Home / Home / Browse / Browse / Saved / Saved
+PASS changes to the next favourite on a new day ['<string name="home">esawebb-potm2612a'] then ['<string name="home">eso-eso2616c']
+PASS opens at monitor size 
+why the app ended each time: ['process=app.vantage reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0']
+PASS the app never died by itself 
+PASS nothing crashed 
+--------- beginning of main
+12-29 23:01:54.534  4446  9030 W vantage : load esawebb-weic2624a
+12-29 23:01:54.534  4446  9030 W vantage : java.net.SocketException: Software caused connection abort
+12-29 23:01:54.534  4446  9030 W vantage : 	at java.net.SocketInputStream.socketRead0(Native Method)
+12-29 23:01:54.534  4446  9030 W vantage : 	at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+12-29 23:01:54.534  4446  9030 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:173)
+12-29 23:01:54.534  4446  9030 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:994)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:958)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readUntilDataAvailable(ConscryptEngineSocket.java:873)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.read(ConscryptEngineSocket.java:846)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.okhttp.okio.Okio$2.read(Okio.java:138)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:213)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.okhttp.okio.RealBufferedSource.read(RealBufferedSource.java:51)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.okhttp.internal.http.Http1xStream$FixedLengthSource.read(Http1xStream.java:395)
+12-29 23:01:54.534  4446  9030 W vantage : 	at com.android.okhttp.okio.RealBufferedSource$1.read(RealBufferedSource.java:372)
+12-29 23:01:54.534  4446  9030 W vantage : 	at app.vantage.Loads.fetch(Loads.java:67)
+12-29 23:01:54.534  4446  9030 W vantage : 	at app.vantage.Loads.work(Loads.java:45)
+12-29 23:01:54.534  4446  9030 W vantage : 	at app.vantage.Loads.access$000(Loads.java:22)
+12-29 23:01:54.534  4446  9030 W vantage : 	at app.vantage.Loads$1.run(Loads.java:35)
+12-29 23:01:56.035  4446  9030 W vantage : load esawebb-weic2624a
+12-29 23:01:59.036  4446  9030 W vantage : load esawebb-weic2624a
 
-===== galaxy-m35-113bc57c Teal and rose crystal 1080 2340 60 hevc 15341329
-against ffmpeg: (324, 702) as it is 1.5, upside down 47.5, mirrored 30.1, turned 52.3
-picture ['24762'] 9 s
-12-29 22:31:32.159  4348  4409 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:31:32.172  4348  4409 D CCodecConfig: config failed => CORRUPTED
-12-29 22:31:32.173  4348  4409 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
-10 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
-15 s 4348 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
-on screen: change 0.00, light 137
-12-29 22:31:30.197   223   223 I lowmemorykiller: lmkd data connection established
-12-29 22:31:30.236   223   223 I lowmemorykiller: Wakeup counter is reset from 75 to 0
-12-29 22:31:30.237   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
-12-29 22:31:30.237   223   223 I lowmemorykiller: Properties reinitilized
-12-29 22:31:30.240  4397  4397 I lowmemorykiller: lmkd updated properties successfully
-12-29 22:31:30.240   223   223 I lowmemorykiller: lmkd data connection dropped
-12-29 22:31:30.241   223   223 I lowmemorykiller: closing lmkd data connection
-12-29 22:31:30.435     0     0 I init    : Service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4397) exited with status 0 oneshot service took 0.087000 seconds in background
-12-29 22:31:30.439     0     0 I init    : Sending signal 9 to service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4397) process group...
-12-29 22:31:39.841     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
-12-29 22:31:39.854     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
-12-29 22:31:39.859     0     0 I init    : starting service 'exec 23 (/system/bin/lmkd --reinit)'...
-12-29 22:31:39.887     0     0 I init    : ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 4706
-12-29 22:31:39.722   223   223 I lowmemorykiller: lmkd data connection established
-12-29 22:31:39.768   223   223 I lowmemorykiller: Wakeup counter is reset from 0 to 0
-12-29 22:31:39.768   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
-12-29 22:31:39.768   223   223 I lowmemorykiller: Properties reinitilized
-12-29 22:31:39.768  4706  4706 I lowmemorykiller: lmkd updated properties successfully
-12-29 22:31:39.768   223   223 I lowmemorykiller: lmkd data connection dropped
-12-29 22:31:39.768   223   223 I lowmemorykiller: closing lmkd data connection
-12-29 22:31:39.965     0     0 I init    : Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 4706) exited with status 0 oneshot service took 0.100000 seconds in background
-12-29 22:31:39.969     0     0 I init    : Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 4706) process group...
-===== galaxy-a41-3e1e3970 Candy shapes 1080 2400 30 h264 33989972
-against ffmpeg: (324, 720) as it is 64.6, upside down 72.2, mirrored 73.1, turned 77.6
-picture ['20698'] 7 s
-12-29 22:32:16.329  4348  4973 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:32:16.414  4348  4973 D CCodecConfig: config failed => CORRUPTED
-12-29 22:32:16.414  4348  4973 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-10 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-15 s 4348 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
-on screen: change 31.70, light 184
-12-29 22:32:22.459  1931  1931 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
-12-29 22:32:22.545   672  2218 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1931) has died: cch+5 CEM 
-===== galaxy-s22-61df85bc Green powder 1080 2340 60 h264 25017086
-against ffmpeg: (324, 702) as it is 3.6, upside down 25.6, mirrored 69.3, turned 69.1
-picture ['37054'] 7 s
-12-29 22:33:10.318  4348  5349 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:33:10.341  4348  5349 D CCodecConfig: config failed => CORRUPTED
-12-29 22:33:10.346  4348  5349 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-10 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-15 s 4348 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
-on screen: change 7.24, light 208
 
-===== xperia-xz3-6d05fda6 Black bubbles 1440 2880 30 h264 4094239
-against ffmpeg: (324, 702) as it is 11.7, upside down 14.4, mirrored 14.7, turned 16.1
-picture ['9188'] 13 s
-12-29 22:34:09.705  4348  5655 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:34:09.711  4348  5655 D CCodecConfig: config failed => CORRUPTED
-12-29 22:34:09.712  4348  5655 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
-10 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
-15 s 4348 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
-on screen: change 0.00, light 9
-
-===== zenfone-9-081d456a Pink loops 2400 2400 60 h264 22260178
-picture ['21114'] 4 s
-12-29 22:34:41.986  4348  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:34:41.999  4348  5799 D CCodecConfig: config failed => CORRUPTED
-12-29 22:34:42.001  4348  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
-10 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
-15 s 4348 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
-on screen: change 0.00, light 18
-12-29 22:34:47.182     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
-12-29 22:34:47.185     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
-12-29 22:34:47.188     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
-12-29 22:34:47.222     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 5880
-12-29 22:34:47.054   223   223 I lowmemorykiller: lmkd data connection established
-12-29 22:34:47.088   223   223 I lowmemorykiller: Wakeup counter is reset from 0 to 0
-12-29 22:34:47.088   223   223 I lowmemorykiller: Using psi monitors for memory pressure detection
-12-29 22:34:47.088   223   223 I lowmemorykiller: Properties reinitilized
-12-29 22:34:47.088  5880  5880 I lowmemorykiller: lmkd updated properties successfully
-12-29 22:34:47.088   223   223 I lowmemorykiller: lmkd data connection dropped
-12-29 22:34:47.088   223   223 I lowmemorykiller: closing lmkd data connection
-12-29 22:34:47.283     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5880) exited with status 0 oneshot service took 0.091000 seconds in background
-12-29 22:34:47.288     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5880) process group...
-12-29 22:34:47.109   672   705 I ActivityManager: Killing 2019:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
-===== pixel-10-pro-fold-2c0b71d2 Sterling folds, dark 2650 2208 60 h264 23025999
-against ffmpeg: (299, 648) as it is 1.7, upside down 39.8, mirrored 52.1, turned 53.0
-picture ['4398'] 17 s
-12-29 22:35:28.703  4348  6030 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:35:28.707  4348  6030 D CCodecConfig: config failed => CORRUPTED
-12-29 22:35:28.708  4348  6030 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
-10 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
-15 s 4348 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
-on screen: change 0.00, light 103
-
-===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
-against ffmpeg: (324, 756) as it is 5.5, upside down 43.5, mirrored 23.3, turned 52.5
-picture ['3346'] 15 s
-12-29 22:36:14.414  4348  6339 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:36:14.419  4348  6339 D CCodecConfig: config failed => CORRUPTED
-12-29 22:36:14.419  4348  6339 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
-10 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
-15 s 4348 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
-on screen: change 7.86, light 170
-
+EVERYTHING PASSED
