@@ -19,24 +19,17 @@ def dareful():
     save('dareful', rows)
 
 def svs():
-    rows = {}; s, h, b, u = fetch('https://svs.gsfc.nasa.gov/api/search/?search=4k&limit=5'); print('svs', s, u, b[:300])
-    for q in 'ultra hd|4k earth|4k sun|solar flare|prominence|coronal loops|sunspot|aurora|ocean currents|perpetual ocean|sea surface temperature|black marble|city lights|earth at night|earth rotating|blue marble|clouds simulation|hurricane|aerosols|dust|lightning|sea ice|moon phase|moon rotation|lunar flyover|apollo|earthrise|eclipse|black hole|neutron star|pulsar|supernova|galaxy|nebula|star field|milky way|comet|asteroid bennu|mars|jupiter|saturn|venus|exoplanet|magnetosphere|solar wind|phytoplankton|gulf stream|water vapor|carbon dioxide|chlorophyll|snow|fire'.split('|'):
-        try: d = js('https://svs.gsfc.nasa.gov/api/search/?limit=60&search=' + urllib.parse.quote(q)) or {}
-        except ValueError: print('not JSON for', q); continue
-        for x in d.get('results', []): rows.setdefault(x['id'], {'id': x['id'], 'title': x['title'], 'date': (x.get('release_date') or '')[:10], 'type': x.get('result_type'), 'q': q})
-    print(len(rows), 'pages'); out = []
-    for i, x in rows.items():
-        try: d = js(f'https://svs.gsfc.nasa.gov/api/{i}') or {}
-        except ValueError: continue
-        v = []; todo = [d.get('main_video')] + (d.get('media_groups') or [])
-        while todo:
-            m = todo.pop()
-            if isinstance(m, list): todo += m
-            elif isinstance(m, dict):
-                if str(m.get('media_type', '')).lower() == 'movie' and (m.get('width') or 0) >= 1080: v.append([m['url'], m['width'], m.get('height'), (m.get('alt_text') or '')[:160]])
-                todo += [z for z in m.values() if isinstance(z, (dict, list))]
-        v = [z for z in v if z[1] >= 3200 or z[2] and z[2] > z[1]*1.4]
-        if v: x.update(v=v, page=d.get('url') or f'https://svs.gsfc.nasa.gov/{i}', desc=re.sub('<[^>]+>', '', d.get('description') or '')[:300], credit=[[c.get('role'), [p.get('name') for p in c.get('people') or []]] for c in d.get('credits') or []][:4], pv=(d.get('main_image') or {}).get('url')); out.append(x)
+    """NASA's Scientific Visualization Studio, on its new pages. Public domain unless a page says otherwise."""
+    B = 'https://science.nasa.gov/svs/'; link = lambda p: [u.split('#')[0].split('?')[0].rstrip('/') + '/' for u in re.findall(r'https://science\.nasa\.gov/svs/[a-z0-9-]+(?:/[a-z0-9-]+)*/?', p)]; seen, pages, tops = set(), {}, ['galleries/', 'svs-search/', 'visualizations-for-museums-and-planetariums/', 'nasa-hyperwall/', 'svs-search/?search=4k']
+    todo = [B + t for t in tops]; print(fetch(B)[0]); import time; t0 = time.time(); out = []
+    while todo and time.time()-t0 < 33*60 and len(seen) < 1500:
+        u = todo.pop(0)
+        if u in seen: continue
+        seen.add(u); p = text(u); mv = [html.unescape(m) for m in re.findall(r'https?://[^"\'\s<>\\]+?\.(?:mp4|webm)', p)]; big = [m for m in dict.fromkeys(mv) if re.search(r'2160|3840|4k|uhd|1080x1920|1080x2|vertical|portrait', m, re.I)]
+        t = html.unescape((re.search(r'<h1[^>]*>(.*?)</h1>', p, re.S) or ['', ''])[1]); t = re.sub(r'<[^>]+>|\s+', ' ', t).strip()
+        if big: out.append({'id': u.rstrip('/').split('/')[-1], 'title': t, 'page': u, 'v': big, 'date': (re.search(r'"datePublished":"(\d{4}-\d\d-\d\d)', p) or ['', ''])[1], 'desc': html.unescape((re.search(r'property="og:description" content="([^"]*)', p) or ['', ''])[1])[:300]})
+        n = [x for x in link(p) if x not in seen]; g = 'galler' in u or 'search' in u or u.count('/') < 5; todo = (list(dict.fromkeys(n)) + todo) if g else todo + list(dict.fromkeys(n))
+        if len(seen) <= 6 or len(seen) % 50 == 0: print(len(seen), len(todo), len(out), u, len(p), len(mv), mv[:2], flush=True)
     save('svs', out)
 
 def nasa4k():
