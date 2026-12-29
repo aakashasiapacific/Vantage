@@ -58,9 +58,10 @@ if big:
 # ---- setting it
 if got:
     show(webb); tap('Set wallpaper'); tap('Both'); time.sleep(5); n = [x or d for x, d, b, c in nodes() if x or d]; print('system picker:', ' | '.join(n)[:300]); shot('picker')
-    for w in ('Set wallpaper', 'SET WALLPAPER', 'Set', 'Apply'):
-        if tap(w, wait=3): break
-    time.sleep(2); n = [x for x, d, b, c in nodes() if x]; w = next((x for x in n if re.search('home.*lock|both', x, re.I)), None); tap(w) if w else None; time.sleep(4); shell('input keyevent 3'); time.sleep(3)
+    for go in range(4):      # Android's own picker is slow here and now and then misses a tap
+        tap('Set wallpaper', wait=4); time.sleep(3); n = [x for x, d, b, c in nodes() if x]; w = next((x for x in n if re.search('home.*lock|both', x, re.I)), None); tap(w) if w else None; time.sleep(4)
+        if f'{APP}/app.vantage.Wall' in shell('dumpsys wallpaper'): break
+    time.sleep(2); shell('input keyevent 3'); time.sleep(3)
     d = shell('dumpsys wallpaper'); ok('Android runs it as the wallpaper', f'{APP}/app.vantage.Wall' in d); m, lit = moving('on_home', 1.5, True, (60, 170)); ok('moves on the home screen', m > .01, f'change {m:.2f}, light {lit:.0f}')
     shell('am start -a android.settings.SETTINGS'); time.sleep(12); ok('its decoder is let go when hidden', codecs() == 0, f'{codecs()} left'); shell('input keyevent 3'); time.sleep(3); m, lit = moving('on_home_again', 1.5, False, (60, 170)); ok('comes back and moves', m > .01 and lit > .5, f'change {m:.2f}')
     shell('locksettings set-disabled false; input keyevent 223'); time.sleep(3); shell('input keyevent 224'); time.sleep(3); m, lit = moving('on_lock', 1.5, True, (60, 170)); ok('moves on the lock screen', m > .01, f'change {m:.2f}, light {lit:.0f}'); unlock(); time.sleep(2)
