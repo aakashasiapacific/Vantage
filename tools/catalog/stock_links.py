@@ -22,6 +22,12 @@ for f in ('more_folders.json', 'drive_folders.json', 'brand_folders.json'):
 for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'forge.txt')):
     size, path = l.rstrip('\n').split(' | '); add('Samsung', 'Galaxy Z Fold7' if 'Fold 7' in path else 'Galaxy Z Fold6', path.rsplit('/', 1)[1], 'https://downloads.sourceforge.net/project/androidsage/' + urllib.parse.quote(path), int(float(size)*1e6), 'https://sourceforge.net/projects/androidsage/files/' + urllib.parse.quote(path.rsplit('/', 1)[0]) + '/')
 for x in read('albums.json', []): b, _, p = x['phone'].partition(' '); add(b, x['phone'] if b == 'OnePlus' else p, x['key'][-12:], x['url'], 0, x['page'], pv=x['pv'], key='album:' + x['key'])
+# public repositories: which folder holds which phone; {} is filled from the file's name
+REPO = [(r'Jewel/.*/raw$', r'video_([ams]\d+\w*?)(_5g|_black|_silver)?\.mp4', 'Samsung', 'Galaxy {}'), (r'LivePaper/.*/raw$', r'.', 'Google', 'Pixel 11 Pro Fold'), (r'Alive-Wallpaper/app/assets/flyme-video$', r'.', 'Meizu', 'Meizu 21'), (r'miui-24h-wallpaper/app/', r'.', 'Xiaomi', 'MIUI 11'), (r'LiquidWallpaper\.apk$', r'.', 'Sony', 'Xperia XZ3'), (r'Live-X/', r'.', 'Apple', 'iPhone X'),
+        (r'AsusZen8/', r'^(dark|light)\.mp4', 'ASUS', 'Zenfone 8'), (r'Nova/wall/HyperOS/Xiaomi-18-Pro-Max$', r'.', 'Xiaomi', 'Xiaomi 18 Pro Max'), (r'Nova/wall/HyperOS/Xiaomi-18-Pro$', r'.', 'Xiaomi', 'Xiaomi 18 Pro'), (r'Nova/wall/ColorOS$', r'.', 'OPPO', 'ColorOS 17'), (r'live-wallpaper-pack/.*/ssung\d\.apk$', r'.', 'Samsung', 'Galaxy')]
+for x in read('repos.json', {'files': []})['files']:
+    k = x['repo'].split('/')[1] + '/' + x['path']; h = next((h for h in REPO if re.search(h[0], k)), None); m = h and re.search(h[1], x['name'])
+    if m: add(h[2], h[3].format((m[1] if m.groups() else '').upper().replace('S20FE', 'S20 FE')), x['name'], x['url'], x['z'], 'https://github.com/' + x['repo'], x.get('zip'))
 best = {}
 for x in read('archive_makers.json', []):
     i = x['identifier']; at = lambda n: f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
