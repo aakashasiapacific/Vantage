@@ -1,4 +1,196 @@
 {
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#FishBlueYellow": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 6061865,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+6058967
+],
+[
+"moov",
+6059003,
+2862
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 17.47,
+"step": 1.308,
+"move": 56.32,
+"dead": false,
+"far": 18.0,
+"ends": [
+25.4,
+16.6
+],
+"cambi": 2.94,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "0A0808,231C17,0E0A09",
+"fp": [
+"000000089870e0e0f4e8e86064240000",
+"00000000302870101030383804040000",
+"00008010307060303030303090100004"
+],
+"tones": "070606,1D1812,0C0A09",
+"luma": 0.056,
+"colour": "black",
+"mix": {},
+"first": "101312,44,K__"
+},
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#FishLightBlue": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 6022042,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+6018852
+],
+[
+"moov",
+6018888,
+3154
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 300,
+"gap": 18.61,
+"step": 1.011,
+"move": 38.63,
+"dead": false,
+"far": 15.8,
+"ends": [
+224.9,
+227.8
+],
+"cambi": 0.0,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "F2F2F3,BED3DA,E9E9EC",
+"fp": [
+"00000004060e0e160e16161700000000",
+"0000000002060434071f163600000000",
+"000000001c0c243626270c0c18000000"
+],
+"tones": "F4F3F4,BECED6,EDEDEE",
+"luma": 0.895,
+"colour": "white",
+"mix": {
+"teal": 0.011,
+"blue": 0.018
+},
+"first": "89434,44,K__"
+},
+"https://archive.org/download/iOS-Wallpapers-master/iOS-Wallpapers-master.zip#InkPurple": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 6042247,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+6039153
+],
+[
+"moov",
+6039189,
+3058
+]
+],
+"w": 990,
+"h": 1760,
+"s": 5.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 301,
+"gap": 25.32,
+"step": 0.656,
+"move": 28.84,
+"dead": false,
+"far": 23.6,
+"ends": [
+105.9,
+92.8
+],
+"cambi": 1.97,
+"stuck": [
+2,
+4,
+19,
+2
+],
+"end": "32336D,515D97,425591",
+"fp": [
+"2f1999d570716ff6f0f0e3b66cde5f77",
+"0f993ad479710fc3e0d0d0cdd6be2f8f",
+"40394fd4f16123c3e2f0d8d5c6c3030f"
+],
+"tones": "33326D,56669F,445794",
+"luma": 0.328,
+"colour": "blue",
+"mix": {
+"blue": 0.266,
+"purple": 0.022
+},
+"first": "88096,44,K__"
+},
 "https://archive.org/download/ios-wallpapers-up-to-ios-17/iPhone/5.4_/iOS%2014.1/Live/1692.Orbs_White_Dark-375w-812h%403x~iphone.mov": {
 "seen": "2026-12-29",
 "status": 200,
