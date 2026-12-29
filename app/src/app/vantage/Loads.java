@@ -51,19 +51,20 @@ final class Loads {
     }
     private static final class Gone extends IOException { Gone(String s) { super(s); } }
     private static HttpURLConnection open(Load l, long from) throws IOException {
+        if (l.item.zipLen > 0) return Net.open(l.url, l.item.zipAt + from, l.item.zipAt + l.item.zipLen);      // one byte more than it needs, which the unpacker wants
         if (l.cookie == null && l.agent == null) return Net.open(l.url, from, -1);
         HttpURLConnection h = (HttpURLConnection)new java.net.URL(l.url).openConnection(); h.setConnectTimeout(15000); h.setReadTimeout(25000); h.setRequestProperty("Accept-Encoding", "identity"); if (l.cookie != null) h.setRequestProperty("Cookie", l.cookie); if (l.agent != null) h.setRequestProperty("User-Agent", l.agent); if (l.from != null) h.setRequestProperty("Referer", l.from); if (from > 0) h.setRequestProperty("Range", "bytes=" + from + "-"); return h;
     }
     private static String ext(String url) { String u = url.toLowerCase(java.util.Locale.ROOT); int q = u.indexOf('?'); if (q > 0) u = u.substring(0, q); return u.endsWith(".webm") ? ".webm" : ".mp4"; }
     private static void fetch(Context c, Load l) throws IOException {
-        File d = Store.dir(c), part = new File(d, l.item.id + ".part"), tag = new File(d, l.item.id + ".tag"); String was = tag.exists() ? new String(Catalog.read(new FileInputStream(tag)), "UTF-8") : ""; long have = was.isEmpty() ? 0 : part.length();
+        File d = Store.dir(c), part = new File(d, l.item.id + ".part"), tag = new File(d, l.item.id + ".tag"); String was = tag.exists() ? new String(Catalog.read(new FileInputStream(tag)), "UTF-8") : ""; long have = was.isEmpty() ? 0 : part.length(); final boolean zip = l.item.zipLen > 0; if (l.item.packed) have = 0;
         HttpURLConnection h = open(l, have);
         try {
-            int s = h.getResponseCode(); if (s == 404 || s == 410 || s == 403) throw new Gone("The source no longer offers this one."); if (s == 416) { part.delete(); tag.delete(); throw new IOException("start over"); } if (s != 200 && s != 206) throw new IOException("HTTP " + s);
-            String type = String.valueOf(h.getContentType()); if (type.startsWith("text/")) throw new Gone("The source sent a page, not a video."); long all = s == 206 ? total(h.getHeaderField("Content-Range")) : h.getContentLengthLong(); String mark = l.url + "\n" + h.getHeaderField("ETag") + "\n" + all;
-            if (s == 206 && !mark.equals(was)) { part.delete(); tag.delete(); throw new IOException("the file changed at the source"); } if (s == 200) have = 0; if (d.getUsableSpace() < (all < 0 ? 0 : all - have) + (50L<<20)) throw new Gone("Not enough space on the phone."); FileOutputStream t = new FileOutputStream(tag); try { t.write(mark.getBytes("UTF-8")); } finally { Net.shut(t); }
-            if (all > 0) l.total = all; l.done = have; InputStream in = h.getInputStream(); FileOutputStream o = new FileOutputStream(part, have > 0); long last = 0;
-            try { byte[] b = new byte[1<<16]; int n; while (!l.stop && (n = in.read(b)) > 0) { o.write(b, 0, n); l.done += n; long now = android.os.SystemClock.elapsedRealtime(); if (now - last > 200) { last = now; tell(l); } } } finally { Net.shut(o); }
+            int s = h.getResponseCode(); if (s == 404 || s == 410 || s == 403) throw new Gone("The source no longer offers this one."); if (s == 416) { part.delete(); tag.delete(); throw new IOException("start over"); } if (s != 200 && s != 206 || zip && s != 206) throw new IOException("HTTP " + s);
+            String type = String.valueOf(h.getContentType()); if (type.startsWith("text/")) throw new Gone("The source sent a page, not a video."); long all = zip ? l.item.size : s == 206 ? total(h.getHeaderField("Content-Range")) : h.getContentLengthLong(); String mark = l.url + "\n" + h.getHeaderField("ETag") + "\n" + all;
+            if (s == 206 && have > 0 && !mark.equals(was)) { part.delete(); tag.delete(); throw new IOException("the file changed at the source"); } if (s == 200) have = 0; if (d.getUsableSpace() < (all < 0 ? 0 : all - have) + (50L<<20)) throw new Gone("Not enough space on the phone."); FileOutputStream t = new FileOutputStream(tag); try { t.write(mark.getBytes("UTF-8")); } finally { Net.shut(t); }
+            if (all > 0) l.total = all; l.done = have; InputStream in = h.getInputStream(); if (l.item.packed) in = new java.util.zip.InflaterInputStream(in, new java.util.zip.Inflater(true), 1<<16); FileOutputStream o = new FileOutputStream(part, have > 0); long last = 0;
+            try { byte[] b = new byte[1<<16]; int n; while (!l.stop && (all <= 0 || !zip || l.done < all) && (n = in.read(b, 0, zip ? (int)Math.min(b.length, all - l.done) : b.length)) > 0) { o.write(b, 0, n); l.done += n; long now = android.os.SystemClock.elapsedRealtime(); if (now - last > 200) { last = now; tell(l); } } } finally { Net.shut(o); }
             if (l.stop) return; if (all > 0 && part.length() != all) throw new IOException("cut short"); drop(d, l.item.id); if (!part.renameTo(new File(d, l.item.id + ext(l.url)))) throw new IOException("couldn't save"); tag.delete(); Store.of(c).edit().remove("cut_" + l.item.id).apply();
         } finally { h.disconnect(); }
     }
