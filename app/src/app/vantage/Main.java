@@ -36,7 +36,7 @@ import java.util.Set;
 /** Home, Browse, Saved and Settings. Every page is one recycled list. */
 public class Main extends Activity implements Loads.On, SharedPreferences.OnSharedPreferenceChangeListener {
     static final int HOME = 0, BROWSE = 1, SAVED = 2, SETTINGS = 3; private static final int ADD = 7;
-    private Ui u; private SharedPreferences p; private Catalog cat; private FrameLayout stage; private LinearLayout nav; private final PageView[] pages = new PageView[4]; private int tab, top, bottom, left, right; private final Catalog.Pick pick = new Catalog.Pick(); private String open = ""; private boolean wide, typing; private Set<String> here = new HashSet<String>(); private int covers; private boolean saved;
+    private Ui u; private SharedPreferences p; private Catalog cat; private FrameLayout stage; private LinearLayout nav; private final PageView[] pages = new PageView[4]; private int tab, top, bottom, left, right; private final Catalog.Pick pick = new Catalog.Pick(); private String open = ""; private boolean wide; private Set<String> here = new HashSet<String>(); private int covers; private boolean saved;
 
     // ---- the frame
     @Override protected void onCreate(Bundle b) {
@@ -71,13 +71,13 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
     private void clear() { pick.brand = pick.phone = pick.colour = pick.mood = pick.words = ""; pick.fresh = false; open = ""; }
     private void browse(String brand, String mood, boolean fresh) { clear(); pick.brand = brand; pick.mood = mood; pick.fresh = fresh; if (pages[BROWSE] != null) { pages[BROWSE].fill(); pages[BROWSE].setSelection(0); } go(BROWSE); }
     @Override public boolean dispatchKeyEvent(KeyEvent e) { if (e.getAction() == KeyEvent.ACTION_DOWN && e.getKeyCode() == KeyEvent.KEYCODE_F && e.isCtrlPressed()) { search(); return true; } return super.dispatchKeyEvent(e); }
-    private void search() { go(BROWSE); typing = true; pages[BROWSE].setSelection(0); pages[BROWSE].fill(); }
+    private void search() { go(BROWSE); pages[BROWSE].setSelection(0); focus(); }
     private void surprise() { List<Item> l = cat.find(tab == BROWSE ? pick : new Catalog.Pick()); if (l.isEmpty()) return; Collections.shuffle(l, new Random()); show(l.get(0), l); }
     void show(Item i, List<Item> around) { Show.around = around; startActivity(new Intent(this, Show.class).putExtra("id", i.id)); }
     void web(String url) { try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (ActivityNotFoundException e) { say("No browser on this phone."); } }
 
     // ---- rows
-    private static final int HEAD = 0, SECTION = 1, RAIL = 2, GRID = 3, PILLS = 4, LINE = 5, NOTE = 6, FIND = 7, KINDS = 8;
+    private static final int HEAD = 0, SECTION = 1, RAIL = 2, GRID = 3, PILLS = 4, LINE = 5, NOTE = 6, KINDS = 7;
     static class Row { final int kind; String a = "", b = ""; List<Item> l; int n, icon = -1; Object tag; View.OnClickListener go; Boolean on; List<Chip> chips; Row(int k) { kind = k; } }
     static final class Chip { final String s; final boolean on; final int dot; final Runnable r; Chip(String s, boolean on, int dot, Runnable r) { this.s = s; this.on = on; this.dot = dot; this.r = r; } }
     private Row section(String a, String b, final Runnable more) { Row r = new Row(SECTION); r.a = a; r.b = b; if (more != null) r.go = new View.OnClickListener() { @Override public void onClick(View v) { more.run(); } }; return r; }
@@ -88,14 +88,14 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
 
     final class PageView extends ListView {
         final int which; boolean old; private final ArrayList<Row> rows = new ArrayList<Row>(); private int cols = 3; private final Rows ad = new Rows();
-        PageView(int w) { super(Main.this); which = w; setDivider(null); setSelector(new android.graphics.drawable.ColorDrawable(0)); setVerticalScrollBarEnabled(false); setClipToPadding(false); setItemsCanFocus(true); setOverScrollMode(OVER_SCROLL_IF_CONTENT_SCROLLS); setPadding(0, top, 0, bottom + u.dp(16)); setFastScrollEnabled(false); setScrollingCacheEnabled(false); setAdapter(ad); setBackgroundColor(u.bg); }
+        PageView(int w) { super(Main.this); which = w; setDivider(null); setSelector(new android.graphics.drawable.ColorDrawable(0)); setVerticalScrollBarEnabled(false); setClipToPadding(false); setItemsCanFocus(true); setOverScrollMode(OVER_SCROLL_IF_CONTENT_SCROLLS); setPadding(0, top, 0, bottom + u.dp(16)); setFastScrollEnabled(false); setScrollingCacheEnabled(false); if (w == BROWSE) addHeaderView(finder(), null, false); setAdapter(ad); setBackgroundColor(u.bg); }
         @Override protected void onSizeChanged(int w, int h, int ow, int oh) { super.onSizeChanged(w, h, ow, oh); int n = Math.max(3, Math.round(w/(float)u.dp(wide ? 156 : 124))); if (n != cols || rows.isEmpty()) { cols = n; post(new Runnable() { @Override public void run() { fill(); } }); } }
-        void fill() { old = false; rows.clear(); if (which == HOME) home(rows); else if (which == BROWSE) browse(rows, cols); else if (which == SAVED) kept(rows, cols); else settings(rows); ad.notifyDataSetChanged(); }
+        void fill() { old = false; rows.clear(); if (which == HOME) home(rows); else if (which == BROWSE) { if (!box.getText().toString().equals(pick.words)) { box.setText(pick.words); box.setSelection(pick.words.length()); } browse(rows, cols); } else if (which == SAVED) kept(rows, cols); else settings(rows); ad.notifyDataSetChanged(); }
 
         final class Rows extends BaseAdapter {
             @Override public int getCount() { return rows.size(); } @Override public Object getItem(int i) { return rows.get(i); } @Override public long getItemId(int i) { return i; } @Override public int getViewTypeCount() { return KINDS; } @Override public int getItemViewType(int i) { return rows.get(i).kind; } @Override public boolean areAllItemsEnabled() { return false; } @Override public boolean isEnabled(int i) { return false; }
             @Override public View getView(int i, View v, ViewGroup g) {
-                final Row r = rows.get(i); switch (r.kind) { case HEAD: return head(r); case SECTION: return v == null ? sectionView(null, r) : sectionView((LinearLayout)v, r); case RAIL: return railView((Rail)v, r); case GRID: return gridView((LinearLayout)v, r, cols); case PILLS: return pills(r); case LINE: return lineView((LinearLayout)v, r); case FIND: return find(r); default: TextView t = v == null ? u.para("", 13.5f, u.sub) : (TextView)v; t.setText(r.a); t.setPadding(u.dp(20), u.dp(6), u.dp(20), u.dp(14)); return t; }
+                final Row r = rows.get(i); switch (r.kind) { case HEAD: return head(r); case SECTION: return v == null ? sectionView(null, r) : sectionView((LinearLayout)v, r); case RAIL: return railView((Rail)v, r); case GRID: return gridView((LinearLayout)v, r, cols); case PILLS: return pills(r); case LINE: return lineView((LinearLayout)v, r); default: TextView t = v == null ? u.para("", 13.5f, u.sub) : (TextView)v; t.setText(r.a); t.setPadding(u.dp(20), u.dp(6), u.dp(20), u.dp(14)); return t; }
             }
         }
     }
@@ -146,10 +146,10 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
 
     // ---- Browse
     private void browse(List<Row> o, int cols) {
-        Row h = new Row(HEAD); h.a = "Browse"; o.add(h); o.add(new Row(FIND)); Row f = new Row(PILLS); f.chips = new ArrayList<Chip>(); if (!pick.none()) f.chips.add(new Chip("Clear", false, 0, new Runnable() { @Override public void run() { clear(); fill(); } }));
+        Row f = new Row(PILLS); f.chips = new ArrayList<Chip>(); if (!pick.none()) f.chips.add(new Chip("Clear", false, 0, new Runnable() { @Override public void run() { clear(); fill(); } }));
         f.chips.add(new Chip("New", pick.fresh, 0, new Runnable() { @Override public void run() { pick.fresh = !pick.fresh; fill(); } })); String[][] k = {{"Brand", pick.brand}, {maker() ? "Phone" : "Kind", pick.phone}, {"Colour", cap(pick.colour)}, {"Mood", pick.mood}}; for (final String[] x : k) f.chips.add(new Chip(x[1].isEmpty() ? x[0] : x[1], !x[1].isEmpty() || open.equals(x[0]), 0, new Runnable() { @Override public void run() { open = open.equals(x[0]) ? "" : x[0]; fill(); } })); o.add(f);
-        if (!open.isEmpty()) o.add(choices()); List<Item> l = cat.find(pick); o.add(note(l.isEmpty() ? "Nothing matches. Try fewer filters." : l.size() + (l.size() == 1 ? " wallpaper" : " wallpapers"))); grid(o, l, cols);
-        String[] w = pick.words.trim().toLowerCase(java.util.Locale.ROOT).split("\\s+"); if (pick.phone.isEmpty() && pick.colour.isEmpty() && pick.mood.isEmpty() && !pick.fresh && !(pick.brand.isEmpty() && pick.words.trim().isEmpty())) { boolean first = true; for (final Catalog.Link x0 : cat.sets) { String hay = (x0.by + " " + x0.title).toLowerCase(java.util.Locale.ROOT); boolean ok = pick.brand.isEmpty() || pick.brand.equals(x0.by); for (String x : w) ok &= hay.contains(x); if (!ok) continue; if (first) { o.add(section("On PhWalls", "", null)); first = false; } o.add(line(x0.title, x0.count + (x0.count == 1 ? " live wallpaper" : " live wallpapers") + ", on its own page", Ui.Icon.NEXT, new View.OnClickListener() { @Override public void onClick(View v) { startActivity(new Intent(Main.this, Page.class).putExtra("url", x0.url).putExtra("name", x0.title).putExtra("tip", x0.tip)); } })); } }
+        if (!open.isEmpty()) o.add(choices()); List<Item> l = cat.find(pick); final Row note = note(l.isEmpty() ? "Nothing matches. Try fewer filters." : l.size() + (l.size() == 1 ? " wallpaper" : " wallpapers")); o.add(note); grid(o, l, cols);
+        String[] w = pick.words.trim().toLowerCase(java.util.Locale.ROOT).split("\\s+"); if (pick.phone.isEmpty() && pick.colour.isEmpty() && pick.mood.isEmpty() && !pick.fresh && !(pick.brand.isEmpty() && pick.words.trim().isEmpty())) { boolean first = true; for (final Catalog.Link x0 : cat.sets) { String hay = (x0.by + " " + x0.title).toLowerCase(java.util.Locale.ROOT); boolean ok = pick.brand.isEmpty() || pick.brand.equals(x0.by); for (String x : w) ok &= hay.contains(x); if (!ok) continue; if (first) { if (l.isEmpty()) note.a = "None to download here, but these open on their own page."; o.add(section("On other sites", "", null)); first = false; } o.add(line(x0.title, x0.count + (x0.count == 1 ? " live wallpaper" : " live wallpapers") + ", on its own page", Ui.Icon.NEXT, new View.OnClickListener() { @Override public void onClick(View v) { startActivity(new Intent(Main.this, Page.class).putExtra("url", x0.url).putExtra("name", x0.title).putExtra("tip", x0.tip)); } })); } }
     }
     /** Is a phone maker chosen, or no brand at all? */
     private boolean maker() { if (pick.brand.isEmpty()) return true; for (Item i : cat.all) if (i.brand.equals(pick.brand)) return i.stock(); return true; }
@@ -161,15 +161,13 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
         else if (w.equals("Mood")) for (final String s : Catalog.MOODS) r.chips.add(new Chip(s, s.equals(pick.mood), 0, new Runnable() { @Override public void run() { pick.mood = s.equals(pick.mood) ? "" : s; fill(); } }));
         else for (final Map.Entry<String, Integer> e : cat.count(w.equals("Brand") ? 'b' : 'p', pick).entrySet()) { final String s = e.getKey(); boolean on = s.equals(w.equals("Brand") ? pick.brand : pick.phone); r.chips.add(new Chip(s + "  " + e.getValue(), on, 0, new Runnable() { @Override public void run() { if (w.equals("Brand")) { pick.brand = s.equals(pick.brand) ? "" : s; pick.phone = ""; } else pick.phone = s.equals(pick.phone) ? "" : s; fill(); } })); } return r;
     }
-    private EditText box; private View find(Row r) {
-        if (box == null) {
+    /** The title and the search box. They stay put while the list under them changes, so no typed letter is lost. */
+    private EditText box; private View finder() {
             box = new EditText(this); box.setHint("Search 'S25', 'blue', 'jellyfish'"); box.setHintTextColor(u.sub); box.setTextColor(u.text); box.setTextSize(16); box.setSingleLine(true); box.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_SEARCH | android.view.inputmethod.EditorInfo.IME_FLAG_NO_FULLSCREEN); box.setBackground(u.round(u.card, 22, u.line)); box.setPadding(u.dp(18), 0, u.dp(18), 0); box.setText(pick.words);
             box.addTextChangedListener(new TextWatcher() { @Override public void beforeTextChanged(CharSequence s, int a, int b, int c) {} @Override public void onTextChanged(CharSequence s, int a, int b, int c) {} @Override public void afterTextChanged(Editable s) { if (s.toString().equals(pick.words)) return; pick.words = s.toString(); box.removeCallbacks(late); box.postDelayed(late, 120); } });
-        }
-        if (!box.getText().toString().equals(pick.words)) { box.setText(pick.words); box.setSelection(pick.words.length()); } if (box.getParent() != null) { View old = (View)box.getParent(); if (typing) { typing = false; focus(); } return old; }
-        FrameLayout f = new FrameLayout(this); f.setPadding(u.dp(20), u.dp(4), u.dp(20), u.dp(8)); f.addView(box, new FrameLayout.LayoutParams(-1, u.dp(46))); if (typing) { typing = false; focus(); } return f;
+        Row h = new Row(HEAD); h.a = "Browse"; LinearLayout top = new LinearLayout(this); top.setOrientation(LinearLayout.VERTICAL); top.addView(head(h)); FrameLayout f = new FrameLayout(this); f.setPadding(u.dp(20), u.dp(4), u.dp(20), u.dp(8)); f.addView(box, new FrameLayout.LayoutParams(-1, u.dp(46))); top.addView(f); return top;
     }
-    private final Runnable late = new Runnable() { @Override public void run() { if (pages[BROWSE] != null) { boolean had = box.hasFocus(); pages[BROWSE].fill(); if (had) box.post(new Runnable() { @Override public void run() { if (!box.hasFocus()) box.requestFocus(); } }); } } };
+    private final Runnable late = new Runnable() { @Override public void run() { if (pages[BROWSE] != null) pages[BROWSE].fill(); } };
     private void focus() { box.postDelayed(new Runnable() { @Override public void run() { box.requestFocus(); ((android.view.inputmethod.InputMethodManager)getSystemService(INPUT_METHOD_SERVICE)).showSoftInput(box, 0); } }, 60); }
 
     private String day(String t) { try { java.text.SimpleDateFormat f = new java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm'Z'", java.util.Locale.ROOT); f.setTimeZone(java.util.TimeZone.getTimeZone("UTC")); return java.text.DateFormat.getDateInstance(java.text.DateFormat.MEDIUM).format(f.parse(t)); } catch (java.text.ParseException e) { return t; } }

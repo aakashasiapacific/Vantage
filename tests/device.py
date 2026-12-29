@@ -33,6 +33,13 @@ def shot(name, keep=True):
     keep = keep and (free[0] or name.startswith('interactive'))
     p = f'{OUT}/{name}.png' if keep else f'/tmp/{name}.png'; open(p, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout); return p
 def log(tag='vantage'): return sh('logcat', '-d', '-s', tag + ':V', 'AndroidRuntime:E')
+def unlock():
+    """Wakes the phone and gets past the lock screen, however long that takes here."""
+    shell('input keyevent 224; wm dismiss-keyguard')
+    for n in range(12):
+        if not re.search(r'(isKeyguardShowing|mShowing|showing)=true', shell('dumpsys window policy; dumpsys activity activities | grep -i keyguardshowing')): return n
+        time.sleep(.5); shell('wm dismiss-keyguard') if n % 4 else shell('input swipe 540 1900 540 500 150')
+    print('still locked:', shell('dumpsys window policy | grep -i -A6 keyguard')[:600]); return -1
 def crashed(): x = sh('logcat', '-d', '-s', 'AndroidRuntime:E'); return 'FATAL' in x and APP in x
 def pic(p):
     from PIL import Image; import numpy as np; return np.asarray(Image.open(p).convert('RGB').resize((108, 234)), dtype=float)

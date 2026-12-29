@@ -23,7 +23,7 @@ public class Wall extends WallpaperService {
     @Override public Engine onCreateEngine() { return new Eng(); }
 
     final class Eng extends Engine implements SharedPreferences.OnSharedPreferenceChangeListener, Player.Trouble {
-        private Player r; private SharedPreferences p; private KeyguardManager km; private boolean locked, seen; private String now = ""; private int which = 3; private final Handler ui = new Handler(Looper.getMainLooper());
+        private Player r; private SharedPreferences p; private KeyguardManager km; private boolean locked, seen; private long freed; private String now = ""; private int which = 3; private final Handler ui = new Handler(Looper.getMainLooper());
         private final BroadcastReceiver rx = new BroadcastReceiver() { @Override public void onReceive(Context c, Intent i) { String a = i.getAction(); if (Intent.ACTION_USER_PRESENT.equals(a)) unlock(); else if (Intent.ACTION_SCREEN_OFF.equals(a)) lock(); } };
 
         @Override public void onCreate(SurfaceHolder s) {
@@ -38,11 +38,13 @@ public class Wall extends WallpaperService {
             if (Build.VERSION.SDK_INT >= 34 && which == WallpaperManager.FLAG_LOCK) return l; if (Build.VERSION.SDK_INT >= 34 && which == WallpaperManager.FLAG_SYSTEM) return h; return locked ? l : h;
         }
         private void choose() { String k = key(); boolean swap = !k.equals(now); now = k; if (r == null) return; r.look(look(Wall.this, p, k)); if (swap && seen && Build.VERSION.SDK_INT >= 27) notifyColorsChanged(); seen = true; }
-        private void unlock() { boolean was = locked; locked = false; if (r == null) return; choose(); if (was) r.replay(); }
+        private void unlock() { boolean was = locked; locked = false; freed = android.os.SystemClock.elapsedRealtime(); if (r == null) return; choose(); if (was) r.replay(); }
         private void lock() { if (isPreview() || monitor()) return; locked = true; if (r == null) return; choose(); r.hold(); }
         @Override public void onVisibilityChanged(boolean v) {
-            if (r == null) return; if (v && !isPreview()) { if (Store.turn(Wall.this, p)) choose(); if (!monitor()) { boolean k = km != null && km.isKeyguardLocked(); if (k && !locked) lock(); else if (!k && locked) unlock(); } } r.visible(v);
+            if (r == null) return; if (v && !isPreview()) { if (Store.turn(Wall.this, p)) choose(); if (!monitor()) { boolean k = km != null && km.isKeyguardLocked(); if (k && !locked && android.os.SystemClock.elapsedRealtime() - freed > 1500) lock(); else if (!k && locked) unlock(); } ui.removeCallbacks(late); ui.postDelayed(late, 1000); } r.visible(v);
         }
+        /** The lock screen can still count as there for a moment after a fast fingerprint unlock, so look once more. */
+        private final Runnable late = new Runnable() { @Override public void run() { if (r != null && locked && km != null && !km.isKeyguardLocked() && isVisible()) unlock(); } };
         /** Android tells wallpapers the moment the lock screen starts to leave, a little before the unlock broadcast. */
         @Override public Bundle onCommand(String a, int x, int y, int z, Bundle b, boolean w) { if ("android.wallpaper.keyguardgoingaway".equals(a) && locked) unlock(); return super.onCommand(a, x, y, z, b, w); }
         @Override public void onWallpaperFlagsChanged(int f) { which = f; ui.post(new Runnable() { @Override public void run() { choose(); } }); }

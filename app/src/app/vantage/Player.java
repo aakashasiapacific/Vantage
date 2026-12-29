@@ -29,7 +29,7 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     private static final float FADE = .8f, SWAP = .25f; private static final long LINGER = 8000;
     private final Context c; private final HandlerThread th; private final Handler h; private Trouble trouble;
     private EGLDisplay dpy = EGL14.EGL_NO_DISPLAY; private EGLContext ctx = EGL14.EGL_NO_CONTEXT; private EGLConfig cfg; private EGLSurface out = EGL14.EGL_NO_SURFACE, idle = EGL14.EGL_NO_SURFACE; private int prog, w, hh;
-    private Look look, want; private Clip a, b; private long aBase, bBase, aAt; private boolean visible, held, queued, failed, dirty; private float mix, page, strip; private long mixAt, last; private boolean swapping, soft, single, told; private final int[] u = new int[9];
+    private Look look, want; private Clip a, b; private long aBase, bBase, aAt; private boolean visible, held, queued, failed, dirty; private float mix, page, strip; private long mixAt, last; private boolean swapping, soft, single, told; private int tries; private long triedAt, softAt; private final int[] u = new int[9];
 
     Player(Context c) { this.c = c; th = new HandlerThread("vantage-play", android.os.Process.THREAD_PRIORITY_DISPLAY); th.start(); h = new Handler(th.getLooper()); }
     void trouble(Trouble t) { trouble = t; }
@@ -38,7 +38,7 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     void surface(final Surface s, final int w, final int h) { sync(new Runnable() { @Override public void run() { bind(s, w, h); } }); }
     void noSurface() { sync(new Runnable() { @Override public void run() { unbind(); } }); }
     /** Changes the wallpaper, or only its options if it's the same one. */
-    void look(final Look l) { h.post(new Runnable() { @Override public void run() { boolean same = l.same(look); if (same) { retime(l.speed); look = l; dirty = true; if (failed) { failed = false; same = false; } else { kick(0); return; } } want = l; failed = soft = single = false; next(); } }); }
+    void look(final Look l) { h.post(new Runnable() { @Override public void run() { boolean same = l.same(look); if (same) { retime(l.speed); look = l; dirty = true; if (failed) { failed = false; same = false; } else { kick(0); return; } } want = l; failed = soft = single = false; tries = 0; next(); } }); }
     void visible(final boolean v) { h.post(new Runnable() { @Override public void run() { show(v); } }); }
     /** Starts a play-once clip from its beginning. */
     void replay() { h.post(new Runnable() { @Override public void run() { held = false; if (look == null || !look.once || !visible) return; if (a != null && !a.resting() && aAt == 0 && aBase == 0) { kick(0); return; } want = look; next(); } }); }
@@ -85,11 +85,11 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     private void next() {
         if (want == null || out == EGL14.EGL_NO_SURFACE && a == null) return; if (dpy == EGL14.EGL_NO_DISPLAY) return; current(); Look l = want; want = null; if (l.file == null) { drop(); look = l; dirty = true; kick(0); return; }
         try { if (b != null) { b.close(); b = null; } Clip n = new Clip(l.file, l.loop == Item.CLEAN && !l.once, 0, soft, h, this); if (look == null || !l.id.equals(look.id)) told = false; look = l; if (a == null || !a.shown) { if (a != null) a.close(); a = n; aBase = aAt = 0; mix = 0; swapping = false; } else { a.rest(); b = n; bBase = 0; mix = 0; mixAt = 0; swapping = true; } kick(0); }
-        catch (Exception e) { look = l; fail(e); }
+        catch (Exception e) { look = l; retry(e); }
     }
     private void show(boolean v) {
         if (v == visible) return; visible = v; h.removeCallbacks(sleep); since = lastDraw = 0;
-        if (v) { current(); if (a != null && a.resting() && b == null && look != null && !look.once) { want = look; next(); } else if (aAt > 0 && aBase == 0 && a != null && !a.resting()) aBase = now(); dirty = true; kick(0); }
+        if (v) { current(); if (look != null && (failed || soft && now()-softAt > 600000000L)) { failed = soft = false; tries = 0; want = look; next(); } if (a != null && a.resting() && b == null && look != null && !look.once) { want = look; next(); } else if (aAt > 0 && aBase == 0 && a != null && !a.resting()) aBase = now(); dirty = true; kick(0); }
         else { Choreographer.getInstance().removeFrameCallback(this); queued = false; if (aBase != 0) { aAt = at(); aBase = 0; } if (b != null && !swapping) { b.close(); b = null; mix = 0; aAt = 0; if (a != null) a.rest(); } h.postDelayed(sleep, LINGER); }
     }
     /** Hidden for a while: give the video chip back and keep the last picture. */
@@ -98,11 +98,16 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     @Override public void frame(Clip x) { if (x == a || x == b) { if (x.fresh) dirty = true; kick(0); } }
     @Override public void broken(Clip x, Throwable t) { if (x != a && x != b) return; current();
         if (x == b && !swapping) { Log.w("vantage", "no second decoder", t); b.close(); b = null; mix = 0; single = true; kick(0); return; }       // it then starts over without the long fade
-        if (!x.soft() && look != null) { Log.w("vantage", "the video chip gave up, trying Android's decoder", t); soft = true; want = look; drop(); next(); return; } fail(t);
+        if (x == b) { b.close(); b = null; swapping = false; mix = 0; } else { a.rest(); if (b != null) { b.close(); b = null; mix = 0; } } retry(t);
     }
+    /** Another app can take the video chip away, and a chip can trip over a video. The last picture stays while this tries again: first the same way, then with Android's own decoder. */
+    private void retry(Throwable t) {
+        if (look == null || ++tries > 4) { fail(t); return; } Log.w("vantage", "playing stopped, try " + tries, t); triedAt = now(); if (tries == 2 && !soft) { soft = true; softAt = now(); } want = look; aAt = aBase = 0; h.removeCallbacks(again); h.postDelayed(again, tries == 1 ? 150 : 500L*tries);
+    }
+    private final Runnable again = new Runnable() { @Override public void run() { kick(0); } };
 
     @Override public void doFrame(long ns) {
-        queued = false; if (!visible || out == EGL14.EGL_NO_SURFACE || failed) return; current(); if (want != null) next(); if (a == null) { if (dirty) draw(); return; } long wait = Long.MAX_VALUE;
+        queued = false; if (!visible || out == EGL14.EGL_NO_SURFACE || failed) return; current(); if (want != null && now()-triedAt > 100000) next(); if (tries > 0 && now()-triedAt > 8000000 && aBase != 0) tries = 0; if (a == null) { if (dirty) draw(); return; } long wait = Long.MAX_VALUE;
         if (swapping) {
             b.show(0); if (b.fresh && mixAt == 0) mixAt = now(); if (mixAt > 0) { mix = Math.min(1, (now()-mixAt)/1e6f/SWAP); dirty = true; if (mix >= 1) { if (b.fresh) b.latch(); a.close(); a = b; b = null; swapping = false; mix = 0; aAt = 0; aBase = look.once && held ? 0 : now(); } wait = 0; }
         } else if (!a.resting()) {
