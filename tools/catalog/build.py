@@ -7,6 +7,9 @@ def read(n, d=None): p = os.path.join(lists, n); return json.load(open(p)) if os
 drop = collections.defaultdict(list); items = []; prints = []
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', s.lower())).strip('-')
 def near(a, b): return sum(bin(int(x, 16) ^ int(y, 16)).count('1') for x, y in zip(a, b))/max(1, min(len(a), len(b)))
+def hue(a, b):
+    """How far apart two clips' colours are, so that one shape in five colours stays five wallpapers."""
+    v = lambda t: [int(t[n*7+k:n*7+k+2], 16) for n in range(3) for k in (0, 2, 4)]; return sum(abs(x-y) for x, y in zip(v(a), v(b)))/9
 def r2(x): return round(x, 2) if x else x
 def moods(r, *more):
     m = list(more); l = r.get('luma', .4); v = r.get('move')
@@ -18,8 +21,8 @@ def bad(r):
     """Why a link can't be used, or nothing."""
     if not r: return 'not opened yet'
     if r.get('status') not in (200, 206): return f"dead link ({r.get('status')})"
+    if r.get('w') and min(r['w'], r['h']) < 1080: return 'under 1080 px'
     if r.get('bad'): return "wouldn't play"
-    if min(r['w'], r['h']) < 1080: return 'under 1080 px'
     if r.get('dead'): return "doesn't move"
     if r.get('hdr'): return 'HDR only'
     if r['codec'] not in ('h264', 'hevc', 'vp9', 'av1'): return 'a format phones can\'t play'
@@ -31,13 +34,13 @@ BRAND = [('Samsung ', 'Samsung'), ('Apple iPhone', 'Apple'), ('OnePlus', 'OnePlu
 # What each set shows, so that its clips can be called by colour and shape instead of a number.
 NOUN = {'oppo-find-x10-pro-max': 'soft overlap', 'google-pixel-11-pro-fold': 'shoreline', 'oppo-find-x9-ultra': 'lens', 'oneplus-15t': 'unfolding panels', 'oneplus-15': 'curved panels', 'oppo-find-n6': 'rings', 'oppo-reno15': 'outline', 'oneplus-turbo-6': 'mirror panels', 'honor-magic8': 'glow',
         'realme-gt8-pro': 'seam', 'oppo-find-x9': 'lit panels', 'google-pixel-10-pro-fold': 'folds', 'xiaomi-17': 'bloom', 'samsung-galaxy-z-flip7': 'planes', 'oppo-reno14': 'waves', 'vivo-x-fold5': 'wings', 'vivo-x-fold2': 'mirror wings', 'samsung-galaxy-s25': 'S curve', 'coloros-15': 'layers', 'samsung-galaxy-s24': 'gem',
-        'samsung-galaxy-s23': 'sand', 'oneplus-11': 'flow', 'apple-iphone-13': 'light trail', 'samsung-galaxy-s21': 'S21 light', 'apple-iphone-12': 'iPhone 12 light', 'samsung-galaxy-note20': 'Note20 drift', 'samsung-galaxy-s20': 'S20 drift', 'oneplus-7-pro': 'never settle'}
+        'samsung-galaxy-s23': 'sand', 'oneplus-11': 'flow', 'apple-iphone-13': 'light trail', 'samsung-galaxy-s21': 'S21 light', 'apple-iphone-12': 'iPhone 12 light', 'samsung-galaxy-note20': 'Note20 drift', 'samsung-galaxy-s20': 'S20 drift', 'oneplus-7-pro': 'Never Settle'}
 FIXED = {'samsung-galaxy-a37': 'Pink rising orb', 'samsung-galaxy-a57': 'Blue rising orb', 'honor-magic-v6': 'Black hole flare', 'samsung-galaxy-a36': 'Violet bubble', 'samsung-galaxy-a56': 'Pastel bubbles', 'asus-rog-phone-9': 'Particle burst'}
 SHARP = {'red': 'Red', 'orange': 'Orange', 'gold': 'Gold', 'green': 'Green', 'teal': 'Teal', 'blue': 'Blue', 'purple': 'Violet', 'pink': 'Pink', 'black': 'Black', 'grey': 'Grey', 'white': 'White'}
 WORDS = [('Ocean', r'shoreline|ocean|sea\b'), ('Space', r'galaxy|black hole|planet|moon|star'), ('Nature', r'shoreline|sand|flower|mountain')]
 def key(page, d):
-    s = page.rstrip('/').split('/')[-1]
-    return max((k for k in d if s.startswith(k)), key=len, default=None)
+    plain = lambda s: re.sub(r'^(samsung|google|apple)-', '', s).replace('-', ''); s = plain(page.rstrip('/').split('/')[-1])
+    return max((k for k in d if s.startswith(plain(k))), key=len, default=None)
 def stock():
     seen = read('checked-binarycores.json', {}); rows = [x for x in read('binarycores.json', []) if '-preview.' not in x['url']]; files = {}; names = collections.Counter(); made = []
     for x in rows:
@@ -51,8 +54,8 @@ def stock():
         elif not t or re.search(r'live wallpaper \d', x['title']): t = SHARP[r['colour']] + ' ' + (NOUN.get(k) or 'motion')
         p = x['page'].rstrip('/').split('/')[-1]; n = re.search(r'(\d+)(-live)?\.\w+$', f); ident = slug(re.sub(r'-(stock|and|live|wallpapers)\b', '', p) + '-' + (n[1].lstrip('0') if f.startswith('bc-live') or not re.search(r'[a-z]{4,}.*[a-z]{4,}', re.sub(r'\d', '', f.replace(slug(p[:9]), ''))) and n else re.sub(r'(-live)?\.\w+$', '', f)))
         kind = 0 if r['gap'] <= max(1.2, 2.6*r['step']) else 2 if r['s'] < 7.5 else 1; words = (t + ' ' + x['desc'])
-        i = {'id': ident[:70], 't': t, 'b': brand, 'p': phone, 'g': 'Stock', 'u': x['url'], 'v': x['pv'] or re.sub(r'\.\w+$', '.webp', x['url']), 'z': r['z'], 'vz': r.get('vz') or None, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': kind, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *([m for m, q in WORDS if re.search(q, words, re.I)] or ['Abstract'])), 'd': x['date'] or DATE.get(phone, ''), 'pg': x['page'], 'x': r['codec']}
-        twin = next((j for j, q, s in prints if abs(s - r['s']) < .3 and near(q, r['fp']) <= 5), None)
+        i = {'id': ident[:70], 't': t, 'b': brand, 'p': phone, 'g': 'Stock', 'u': x['url'], 'v': x['pv'] or re.sub(r'\.\w+$', '.webp', x['url']), 'z': r['z'], 'vz': r.get('vz') or None, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': kind, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *([m for m, q in WORDS if re.search(q, words, re.I)] or ['Abstract'])), 'd': DATE.get(phone) or x['date'] or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
+        twin = next((j for j, q, s in prints if abs(s - r['s']) < .3 and near(q, r['fp']) <= 5 and hue(j['c'], r['tones']) < 9), None)
         if twin: drop['the same clip listed under a second phone'].append(x['url']); continue
         prints.append((i, r['fp'], r['s'])); files[f] = i; made.append(i)
     # two clips of one phone with one name get a number
@@ -61,7 +64,9 @@ def stock():
         q = (i['p'], i['t'])
         if c[q] > 1: n[q] += 1; i['t'] += f' {n[q]}'
     items.extend(made); return len(rows)
-DATE = {'Galaxy S23': '2023-02-01', 'OnePlus 11': '2023-01-04', 'iPhone 13': '2021-09-14', 'Galaxy S21': '2021-01-14', 'iPhone 12': '2020-10-13', 'Galaxy Note20 Ultra': '2020-08-05', 'Galaxy S20': '2020-02-11', 'OnePlus 7 Pro': '2019-05-14'}
+# When older phones came out. The site gives the day it listed them, which would put a 2024 phone under New.
+DATE = {'Galaxy S25 Edge': '2025-05-13', 'Galaxy S25 Ultra': '2025-01-22', 'Galaxy S24 Ultra': '2024-01-17', 'Galaxy S23 Series': '2023-02-01', 'Galaxy A56 5G': '2025-03-02', 'Galaxy A36 5G': '2025-03-02', 'Galaxy Z Flip7': '2025-07-09', 'Pixel 10 Pro Fold': '2025-08-20', 'X200 Ultra': '2025-04-21', 'X Fold5': '2025-06-25', 'X Fold2': '2023-04-20', 'Xiaomi 17': '2025-09-25', 'Find X9': '2025-10-16', 'Reno14 Series': '2025-05-15', 'Reno15 Pro 5G': '2025-11-17', 'OnePlus 15': '2025-10-27', 'GT8 Pro': '2025-10-21', 'Magic8 Pro': '2025-10-15', 'ColorOS 15': '2024-10-17', 'ROG Phone 9 FE': '2024-11-19',
+        'Galaxy S23': '2023-02-01', 'OnePlus 11': '2023-01-04', 'iPhone 13': '2021-09-14', 'Galaxy S21': '2021-01-14', 'iPhone 12': '2020-10-13', 'Galaxy Note20 Ultra': '2020-08-05', 'Galaxy S20': '2020-02-11', 'OnePlus 7 Pro': '2019-05-14'}
 
 # ---- Apple TV
 PLACE = {'New York Night': 'New York from space', 'Caribbean Day': 'Caribbean by day', 'Africa Night': 'Africa at night', 'Korea and Japan Night': 'Korea and Japan at night'}

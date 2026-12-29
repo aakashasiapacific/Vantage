@@ -128,7 +128,7 @@
 "credit": "ESO/L. Calçada/N. Risinger (skysurvey.org)/VMC Survey/Digitized Sky Survey 2/VPHAS+ team/VVV team. Music: Azul Cobalto",
 "lic": "CC BY 4.0",
 "page": "https://www.eso.org/public/videos/eso2518b/",
-"at": 46.0
+"at": 38.0
 },
 {
 "key": "eso-eso2512c",
@@ -178,7 +178,7 @@
 "credit": "ESO/L. Calçada/N. Risinger (skysurvey.org)/Digitized Sky Survey 2/E. Congiu et al. Music: Azul Cobalto",
 "lic": "CC BY 4.0",
 "page": "https://www.eso.org/public/videos/eso2510b/",
-"at": 46.0
+"at": 38.0
 },
 {
 "key": "eso-eso2509c",
@@ -262,7 +262,7 @@
 "credit": "ESO/spaceengine.org",
 "lic": "CC BY 4.0",
 "page": "https://www.eso.org/public/videos/cs0007e/",
-"at": 19.0
+"at": 14.0
 },
 {
 "key": "eso-eso2408b",
@@ -1909,7 +1909,7 @@
 "credit": "ALMA (ESO/NAOJ/NRAO), J. Bally/H. Drass et al./N. Risinger (skysurvey.org). Music: Johan B. Monell",
 "lic": "CC BY 4.0",
 "page": "https://www.eso.org/public/videos/eso1711b/",
-"at": 46.0
+"at": 30.0
 },
 {
 "key": "eso-eso1707c",
@@ -1959,23 +1959,6 @@
 "credit": "ESO/N. Bartmann. Music credit: Johan B. Monell",
 "lic": "CC BY 4.0",
 "page": "https://www.eso.org/public/videos/eso1705c/"
-},
-{
-"key": "eso-eso1701c",
-"src": "eso",
-"title": "Orion A in infrared",
-"sub": "Nebulae",
-"mood": "Space",
-"url": "https://cdn.eso.org/videos/ultra_hd/eso1701c.mp4",
-"w": 3840,
-"h": 2160,
-"s": 50.0,
-"z": 195265359,
-"date": "2017-01-04",
-"credit": "Credits: ESO/VISION survey/N. Risinger (skysurvey.org).Music: Johan B. Monell",
-"lic": "CC BY 4.0",
-"page": "https://www.eso.org/public/videos/eso1701c/",
-"at": 41.0
 },
 {
 "key": "eso-timelapse-horalek-alma5",
@@ -4546,25 +4529,8 @@
 "credit": "CTIO/NOIRLab/DOE/NSF/AURA/R. Proctor\r\nImage Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)\r\nImages and Videos: NOIRLab/NSF/AURA/E. Slawik/M. Zamani/NASA/Goddard Space Flight Center Scientific Visualization Studio/Gaia DR2/ESA/Gaia/DPAC/Digitized Sky Survey (DSS)/STScI/AURA/Palomar/Caltech/UKSTU/AAO/D. De Martin",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2629b/",
-"at": 38.0,
+"at": 44.0,
 "place": 0.84
-},
-{
-"key": "noirlab-noirlab2628a",
-"src": "noirlab",
-"title": "Galaxy NGC 1433",
-"sub": "Galaxies",
-"mood": "Space",
-"url": "https://storage.noirlab.edu/media/archives/videos/ultra_hd/noirlab2628a.mp4",
-"w": 3840,
-"h": 2160,
-"s": 60.06,
-"z": 297222732,
-"date": "2026-11-12",
-"credit": "Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA\r\nAcknowledgment: PIs: G. Narayan & T. Murphey (University of Illinois at Urbana-Champaign)\r\nImages and Videos: Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA/ESO/Digitized Sky Survey 2.\r\nImage Processing: M. Zamani & D. de Martin (NSF NOIRLab)\r\nMotion Graphics: R. Proctor (NSF NOIRLab)",
-"lic": "CC BY 4.0",
-"page": "https://noirlab.edu/public/videos/noirlab2628a/",
-"at": 18.0
 },
 {
 "key": "noirlab-noirlab2624a",
@@ -4633,7 +4599,7 @@
 "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/Dark Energy Survey/DOE/FNAL/DECam/CTIO/DSS2/E. Slawik/N. Bartmann\r\nImage Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)\r\nMusic: “Through the Looking Glass” by zero-project",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2621b/",
-"at": 34.0
+"at": 42.0
 },
 {
 "key": "noirlab-noirlab2620a",
@@ -4667,7 +4633,7 @@
 "credit": "DESI Legacy Imaging Surveys/LBNL/DOE & KPNO/Dark Energy Survey/FNAL/DECam/CTIO/NOIRLab/NSF/AURA/DSS2/E. Slawik\r\nImage Processing: M. Rodriguez (Gemini Observatory/NSF NOIRLab), J. Miller (Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)\r\nMotion Graphics: N. Bartmann\r\nMusic: zero project - Through the Looking Glass",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2620b/",
-"at": 34.0
+"at": 44.0
 },
 {
 "key": "noirlab-noirlab2618b",
@@ -4684,7 +4650,7 @@
 "credit": "NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2618b/",
-"at": 20.0
+"at": 43.0
 },
 {
 "key": "noirlab-corona-australis-pan",
@@ -4790,7 +4756,7 @@
 "credit": "International Gemini Observatory/NOIRLab/NSF/AURA/N. Bartmann\r\nImage Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)\r\nMusic: zero project - Through the Looking Glass",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2613b/",
-"at": 34.0
+"at": 44.0
 },
 {
 "key": "noirlab-noirlab2612c",
@@ -4807,7 +4773,7 @@
 "credit": "CTIO/NOIRLab/DOE/NSF/AURA/N. BartmannImage Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab)Music: zero project - Through the Looking Glass",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2612c/",
-"at": 38.0
+"at": 48.0
 },
 {
 "key": "noirlab-noirlab2610d",
@@ -4976,7 +4942,7 @@
 "credit": "International Gemini Observatory/NOIRLab/NSF/AURA",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2530b/",
-"at": 36.0
+"at": 46.0
 },
 {
 "key": "noirlab-2025-04-19-20-pachon-tls-15mm-soar-cirrusc-mt-cc",
@@ -5391,7 +5357,7 @@
 "credit": "NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA\r\nMusic: Konstantino\r\nStar Map: E. Slawik/NOIRLab/NSF/AURA/M. Zamani. Constellation figures based on those developed for the IAU by Alan MacRobert of Sky and Telescope magazine (Roger Sinnott and Rick Fienberg).",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2521h/",
-"at": 26.0,
+"at": 33.0,
 "place": 0.77
 },
 {
@@ -5445,7 +5411,7 @@
 "credit": "CTIO/NOIRLab/DOE/NSF/AURAImage Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), M. Zamani & D. de Martin (NSF NOIRLab)",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2519b/",
-"at": 44.0
+"at": 51.0
 },
 {
 "key": "noirlab-noirlab2519a",
@@ -5706,7 +5672,7 @@
 "credit": "Images and Videos: Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA/NASA/Digitized Sky Survey 2/D. de Martin & N. Bartmann (NSF NOIRLab)\r\nMusic: Zero-project - Through the Looking Glass (zero-project.gr)",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2430d/",
-"at": 44.0,
+"at": 50.0,
 "place": 0.43
 },
 {
@@ -5829,7 +5795,7 @@
 "credit": "Images and Videos: International Gemini Observatory/NOIRLab/NSF/AURA/N. Bartmann (NSF NOIRLab)Image Processing: J. Miller & M. Rodriguez (International Gemini Observatory/NSF NOIRLab), T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), M. Zamani (NSF NOIRLab)Acknowledgements: PI: Jisu Kang (Seoul National University)Music: Zero-project - Through the Looking Glass (zero-project.gr)",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2426c/",
-"at": 42.0
+"at": 48.0
 },
 {
 "key": "noirlab-tsuchinshan-atlas-over-wiyn-cc",
@@ -5864,7 +5830,7 @@
 "credit": "CTIO/NOIRLab/DOE/NSF/AURA/ESO/N. Bartmann/E. Slawik/S. GuisardImage Processing: T.A. Rector (University of Alaska Anchorage/NSF NOIRLab), D. de Martin & M. Zamani (NSF NOIRLab), Music: Zero-project - Through the Looking Glass (zero-project.gr)",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2424b/",
-"at": 24.0,
+"at": 34.0,
 "place": 0.5
 },
 {
@@ -5900,7 +5866,7 @@
 "credit": "CTIO/NOIRLab/DOE/NSF/AURA/N. BartmannImage Processing: D. de Martin & M. Zamani (NSF NOIRLab)Music: Zero-project - Through the Looking Glass (zero-project.gr)",
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2420b/",
-"at": 42.0
+"at": 48.0
 },
 {
 "key": "noirlab-noirlab2420c",
@@ -5937,24 +5903,6 @@
 "page": "https://noirlab.edu/public/videos/Sampler-with-Speed-Ramp-CC/",
 "at": 42.0,
 "place": 0.64
-},
-{
-"key": "noirlab-ctio-4m-timelapse-dmunizaga-005-cc",
-"src": "noirlab",
-"title": "Dome under a turning sky",
-"sub": "Observatories",
-"mood": "Space Nature",
-"url": "https://storage.noirlab.edu/media/archives/videos/ultra_hd/CTIO_4m_Timelapse_DMunizaga-005-CC.mp4",
-"w": 3840,
-"h": 2160,
-"s": 40.01,
-"z": 250356568,
-"date": "2024-08-06",
-"credit": "CTIO/NOIRLab/NSF/AURA/D. Munizaga",
-"lic": "CC BY 4.0",
-"page": "https://noirlab.edu/public/videos/CTIO_4m_Timelapse_DMunizaga-005-CC/",
-"at": 2.0,
-"place": 0.5
 },
 {
 "key": "noirlab-noirlab2416b",
@@ -6076,23 +6024,6 @@
 "lic": "CC BY 4.0",
 "page": "https://noirlab.edu/public/videos/noirlab2408b/",
 "at": 24.0
-},
-{
-"key": "noirlab-noirlab2408b-near",
-"src": "noirlab",
-"title": "Through the galaxies",
-"sub": "Deep fields",
-"mood": "Space Abstract",
-"url": "https://storage.noirlab.edu/media/archives/videos/ultra_hd/noirlab2408b.mp4",
-"w": 3840,
-"h": 2160,
-"s": 60.06,
-"z": 302729262,
-"date": "2024-04-04",
-"credit": "DESI Collaboration/NOIRLab/NSF/AURA/R. Proctor",
-"lic": "CC BY 4.0",
-"page": "https://noirlab.edu/public/videos/noirlab2408b/",
-"at": 44.0
 },
 {
 "key": "noirlab-petr-kitt-peak-pachon-fulldome-14mm-cc",
@@ -6884,7 +6815,7 @@
 "page": "https://images.nasa.gov/details/mission_1min_2160p30",
 "scene": true,
 "at": 24.0,
-"place": 0.66
+"place": 0.58
 },
 {
 "key": "nasa-art002m1200962241-goodnight-earth-mp4",
@@ -6943,63 +6874,6 @@
 "place": 0.5
 },
 {
-"key": "nasa-gsfc-20160426-sdo-m12224-solarflare-4k-flare",
-"src": "nasa",
-"title": "Solar flare",
-"sub": "Sun",
-"mood": "Space",
-"url": "https://images-assets.nasa.gov/video/GSFC_20160426_SDO_m12224_SolarFlare_4K/GSFC_20160426_SDO_m12224_SolarFlare_4K~orig.mp4",
-"w": 3840,
-"h": 2160,
-"s": 79.57,
-"z": 394378094,
-"date": "2016-04-26",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
-"scene": true,
-"at": 24.0,
-"place": 0.97
-},
-{
-"key": "nasa-gsfc-20160426-sdo-m12224-solarflare-4k-close",
-"src": "nasa",
-"title": "Solar flare, close",
-"sub": "Sun",
-"mood": "Space",
-"url": "https://images-assets.nasa.gov/video/GSFC_20160426_SDO_m12224_SolarFlare_4K/GSFC_20160426_SDO_m12224_SolarFlare_4K~orig.mp4",
-"w": 3840,
-"h": 2160,
-"s": 79.57,
-"z": 394378094,
-"date": "2016-04-26",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
-"scene": true,
-"at": 32.5,
-"place": 0.64
-},
-{
-"key": "nasa-gsfc-20160426-sdo-m12224-solarflare-4k-disc",
-"src": "nasa",
-"title": "The Sun breathing",
-"sub": "Sun",
-"mood": "Space",
-"url": "https://images-assets.nasa.gov/video/GSFC_20160426_SDO_m12224_SolarFlare_4K/GSFC_20160426_SDO_m12224_SolarFlare_4K~orig.mp4",
-"w": 3840,
-"h": 2160,
-"s": 79.57,
-"z": 394378094,
-"date": "2016-04-26",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
-"scene": true,
-"at": 51.0,
-"place": 0.5
-},
-{
 "key": "nasa-gsfc-20191212-m4771-site-flyovers",
 "src": "nasa",
 "title": "Asteroid Bennu",
@@ -7016,7 +6890,7 @@
 "page": "https://images.nasa.gov/details/GSFC_20191212_M4771_site_flyovers",
 "scene": true,
 "at": 1.0,
-"place": 0.39
+"place": 0.5
 },
 {
 "key": "dareful-frozen-river-landscape",
@@ -7511,25 +7385,6 @@
 "place": 0.43
 },
 {
-"key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-79",
-"src": "nasa",
-"title": "Brown land, blue rim",
-"sub": "Earth from space",
-"mood": "Space",
-"url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
-"w": 4096,
-"h": 2160,
-"s": 3000.33,
-"z": 4166622077,
-"date": "2022-08-05",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
-"scene": true,
-"at": 76.0,
-"place": 0.36
-},
-{
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-109",
 "src": "nasa",
 "title": "Turquoise shallows",
@@ -7546,7 +7401,7 @@
 "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
 "scene": true,
 "at": 107.0,
-"place": 0.3
+"place": 0.84
 },
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-124",
@@ -7697,7 +7552,7 @@
 "lic": "Public domain",
 "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
 "scene": true,
-"at": 402.0,
+"at": 404.6,
 "place": 0.91
 },
 {
@@ -7737,25 +7592,6 @@
 "scene": true,
 "at": 506.0,
 "place": 0.57
-},
-{
-"key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-574",
-"src": "nasa",
-"title": "Desert meets sea",
-"sub": "Earth from space",
-"mood": "Space",
-"url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
-"w": 4096,
-"h": 2160,
-"s": 3000.33,
-"z": 4166622077,
-"date": "2022-08-05",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
-"scene": true,
-"at": 568.0,
-"place": 0.3
 },
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-649",
@@ -7811,8 +7647,8 @@
 "lic": "Public domain",
 "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
 "scene": true,
-"at": 792.0,
-"place": 0.5
+"at": 796.5,
+"place": 0.57
 },
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-859",
@@ -7893,7 +7729,7 @@
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-1174",
 "src": "nasa",
-"title": "Thunderheads from above",
+"title": "Land through cloud",
 "sub": "Earth from space",
 "mood": "Space",
 "url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
@@ -8026,7 +7862,7 @@
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-1654",
 "src": "nasa",
-"title": "Lights under cloud",
+"title": "Lights under night cloud",
 "sub": "Earth from space",
 "mood": "Space City",
 "url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
@@ -8039,13 +7875,13 @@
 "lic": "Public domain",
 "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
 "scene": true,
-"at": 1646.0,
+"at": 1651.0,
 "place": 0.5
 },
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-1669",
 "src": "nasa",
-"title": "Sunrise from orbit",
+"title": "Gold city lights",
 "sub": "Earth from space",
 "mood": "Space",
 "url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
@@ -8235,7 +8071,7 @@
 {
 "key": "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-2914",
 "src": "nasa",
-"title": "Desert, delta and sea",
+"title": "Islands in a blue sea",
 "sub": "Earth from space",
 "mood": "Space",
 "url": "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
@@ -8267,7 +8103,7 @@
 "lic": "Public domain",
 "page": "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition",
 "scene": true,
-"at": 2953.0,
+"at": 2957.5,
 "place": 0.8
 }
 ]

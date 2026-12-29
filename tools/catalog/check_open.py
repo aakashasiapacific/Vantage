@@ -17,7 +17,7 @@ def scene(u, at):
     cut = next((n for n, v in enumerate(d) if v > max(9, usual*3.2)), None); return round(min(20, (cut if cut is not None else len(f))/2 - .3), 1)
 def one(x):
     k = x['key']; f = f"{out}/p/{k}.webp"; mark = [x['url'], x.get('at'), x.get('place', .5)]
-    if seen.get(k, {}).get('mark') == mark and os.path.exists(f) and seen[k].get('status') in (200, 206): return
+    if seen.get(k, {}).get('mark') == mark and os.path.exists(f) and seen[k].get('status') in (200, 206) and seen[k].get('move') is not None and ('n' in seen[k] or not x.get('scene')): return
     r = {'mark': mark, 'seen': time.strftime('%Y-%m-%d')}; s, h, b, u = fetch(x['url'], 'HEAD'); r['status'] = s; r['z'] = int(h.get('content-length') or 0); r['parts'] = h.get('accept-ranges', ''); seen[k] = r
     if s != 200: return
     try:
