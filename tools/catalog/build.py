@@ -94,7 +94,7 @@ def more_stock():
         if r.get('pv') == 200 and min(r.get('pvs') or [0]) >= 160 and not ('lh3.' in x['pv'] and r['ends'][0] < 3): v, vz = x['pv'] + ('-no' if 'lh3.' in x['pv'] else ''), r['vz']
         elif 'archive.org/download/' in u:
             i, _, f = u.split('/download/')[1].partition('/'); l = (small.get(i) or {}).get(urllib.parse.unquote(f)) or []
-            if l: n, vz = l[-1] if once else l[len(l)//2]; v = f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
+            if l: n, vz = l[-1] if once and l[-1][1] > .6*max(q for _, q in l) else max(l, key=lambda q: q[1]) if once else l[len(l)//2]; v = f'https://archive.org/download/{i}/' + urllib.parse.quote(n)
         t = E['names'].get(short(x)) or apple_name(x['name']) or SHARP[r['colour']] + ' ' + (E['noun'].get(phone) or 'motion')
         i = {'id': f"{slug(phone)}-{zlib.crc32(x['key'].encode()):08x}", 't': t, 'b': x['brand'], 'p': phone, 'g': 'Stock', 'u': u, 'zp': x.get('zip') and [x['zip'][0], x['zip'][1], 1 if x['zip'][2] == 8 else 0], 'v': v, 'z': r['z'], 'vz': vz, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 0 if r['gap'] <= max(1.2, 2.6*r['step']) and x['brand'] != 'Sony' else 2 if once else 1, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *(E['mood'].get(short(x)) or E['mood'].get(phone) or 'Abstract').split()), 'd': E['date'].get(phone) or DATE.get(phone) or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
         k = pics.get(i['id'])       # a black picture is worse than a frame read from the video

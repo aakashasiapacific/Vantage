@@ -11,3 +11,7 @@ vampent0026/packages_apps_LiquidWallpaper
 shuknuk/pixel-live-wallpapers
 s8ngyu/Live-X
 shotbyadii/ColorOS-Mods
+AyraHikari/AndroidWallpaperPorts
+WollyDev24/Nova
+osmanonurkoc/OEM_Wallpaper_Images
+Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers
