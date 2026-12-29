@@ -41,7 +41,14 @@ for x in read('archive_makers.json', []):
     if i == 'samsung-galaxy-s23-wallpapers': [add('Samsung', 'Galaxy S23', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
     if i == 'one-plus-6-t-mc-laren-edition-wallpaper-1': [add('OnePlus', 'OnePlus 6T McLaren', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
     if i == 'genshin-impact-oneplus-wallpapers': [add('OnePlus', 'OnePlus 12R Genshin', f['n'], at(f['n']), f['z'], 'https://archive.org/details/' + i) for f in x['files']]
-IOS = lambda n: 'iPhone XS' if n < 1300 else 'iPhone 11 Pro' if n < 1600 else 'iPhone 12 Pro' if 1710 < n < 1800 else 'iPhone 12' if n < 1900 else 'iPhone 13 Pro' if n < 1980 or n > 2040 else 'iPhone 13'
+IOS = lambda n: 'iPhone 6s' if n < 1010 else 'iPhone XS' if n < 1300 else 'iPhone 11 Pro' if n < 1600 else 'iPhone 12 Pro' if 1710 < n < 1800 else 'iPhone 12' if n < 1900 else 'iPhone 13 Pro' if n < 1980 or n > 2040 else 'iPhone 13'
 for n, (i, f, t) in sorted(best.items()): add('Apple', IOS(int(n)), t.replace('_', ' '), f'https://archive.org/download/{i}/' + urllib.parse.quote(f['n']), f['z'], 'https://archive.org/details/' + i)
+# packs.json: one zip of every iPhone's own wallpapers, for the ones the two items above lack, from the largest phone of each year; and the S22's
+big = {}
+for x in read('packs.json', {'files': []})['files']:
+    m = re.match(r'iOS-Wallpapers-master/iPhone/(\d\.\d)"[^/]*/iOS [\d.]+/Live/(\d{4})\.([A-Za-z_]+?)(-argon)?[-.@]', x['name'])
+    if m and m[2] not in best and not 1010 <= int(m[2]) < 1100 and not 1300 < int(m[2]) < 1350 and float(m[1]) >= big.get(m[2], [0])[0]: big[m[2]] = (float(m[1]), x, m[3])
+    if x['repo'] == 'GalaxyS22Series-Wallpapers': add('Samsung', 'Galaxy S22', x['name'], x['url'], x['z'], 'https://archive.org/details/' + x['repo'], x['zip'])
+for n, (_, x, t) in sorted(big.items()): add('Apple', IOS(int(n)), t.replace('_', ' '), x['url'], x['z'], 'https://archive.org/details/' + x['repo'], x['zip'])
 if len(sys.argv) > 3: rows = [r for r in rows if re.search(sys.argv[3], r['key'])]
 json.dump(rows, open(out, 'w'), indent=0, ensure_ascii=False); import collections; print(len(rows), collections.Counter(r['brand'] for r in rows), round(sum(r['z'] or 0 for r in rows)/1e9, 1), 'GB')

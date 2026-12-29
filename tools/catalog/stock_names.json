@@ -178,7 +178,16 @@
   "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/04.mp4": "Snow dune, late morning",
   "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/05.mp4": "Snow dune, noon",
   "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/06.mp4": "Snow dune, afternoon",
-  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/07.mp4": "Snow dune, sunset"
+  "https://raw.githubusercontent.com/PaienNate/miui-24h-wallpaper/main/app/src/main/assets/miui-video24/video/07.mp4": "Snow dune, sunset",
+  "video/FishBlueRed": "Blue and red fighting fish",
+  "video/FishBlueWhite": "Blue and white fighting fish",
+  "video/FishBlueYellow": "Blue and yellow fighting fish",
+  "video/FishOrange": "Orange fighting fish",
+  "video/FishBlueOrange": "Blue and orange fighting fish",
+  "video/FishLightBlue": "Pale blue fighting fish",
+  "video/InkPurple": "Violet ink in water",
+  "video/InkWhite": "White ink in water",
+  "video/InkLightBlue": "Pale blue ink in water"
  },
  "mood": {
   "1S1IqazrTDt9lVguHXyfHoi6rYHk6tCsd": "Nature",
@@ -188,7 +197,13 @@
   "Xperia 1 II": "Ocean Abstract",
   "Xperia 5 II": "Ocean Abstract",
   "Pixel 11 Pro Fold": "Ocean Nature",
-  "MIUI 11": "Nature"
+  "MIUI 11": "Nature",
+  "video/FishBlueRed": "Nature",
+  "video/FishBlueWhite": "Nature",
+  "video/FishBlueYellow": "Nature",
+  "video/FishOrange": "Nature",
+  "video/FishBlueOrange": "Nature",
+  "video/FishLightBlue": "Nature"
  },
  "out": {
   "1KmJgSqvr-PYYcifAZr1IduTLSxVOOmiC": "the same clip again",
@@ -310,6 +325,7 @@
   "Galaxy M54": "2023-04-01",
   "Galaxy M55": "2024-04-08",
   "Zenfone 8": "2021-05-12",
-  "MIUI 11": "2019-09-24"
+  "MIUI 11": "2019-09-24",
+  "iPhone 6s": "2015-09-25"
  }
 }
