@@ -70,7 +70,9 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
     @SuppressWarnings("deprecation") @Override public void onBackPressed() { if (tab == BROWSE && !(pick.none() && open.isEmpty())) { clear(); pages[BROWSE].fill(); } else if (tab != HOME) go(HOME); else super.onBackPressed(); }
     private void clear() { pick.brand = pick.phone = pick.colour = pick.mood = pick.words = ""; pick.fresh = false; open = ""; }
     private void browse(String brand, String mood, boolean fresh) { clear(); pick.brand = brand; pick.mood = mood; pick.fresh = fresh; if (pages[BROWSE] != null) { pages[BROWSE].fill(); pages[BROWSE].setSelection(0); } go(BROWSE); }
-    @Override public boolean dispatchKeyEvent(KeyEvent e) { if (e.getAction() == KeyEvent.ACTION_DOWN && e.getKeyCode() == KeyEvent.KEYCODE_F && e.isCtrlPressed()) { search(); return true; } return super.dispatchKeyEvent(e); }
+    @Override public boolean dispatchKeyEvent(KeyEvent e) { if (e.getAction() == KeyEvent.ACTION_DOWN && e.getKeyCode() == KeyEvent.KEYCODE_F && e.isCtrlPressed()) { search(); return true; }
+        if (tab == BROWSE && box != null && e.getAction() == KeyEvent.ACTION_DOWN && !box.hasFocus() && !e.isCtrlPressed() && !e.isAltPressed() && e.getUnicodeChar() > 32) { box.requestFocus(); box.setSelection(box.length()); }      // on a keyboard, just start typing
+        return super.dispatchKeyEvent(e); }
     private void search() { go(BROWSE); pages[BROWSE].setSelection(0); focus(); }
     private void surprise() { List<Item> l = cat.find(tab == BROWSE ? pick : new Catalog.Pick()); if (l.isEmpty()) return; Collections.shuffle(l, new Random()); show(l.get(0), l); }
     void show(Item i, List<Item> around) { Show.around = around; startActivity(new Intent(this, Show.class).putExtra("id", i.id)); }
@@ -90,6 +92,8 @@ public class Main extends Activity implements Loads.On, SharedPreferences.OnShar
         final int which; boolean old; private final ArrayList<Row> rows = new ArrayList<Row>(); private int cols = 3; private final Rows ad = new Rows();
         PageView(int w) { super(Main.this); which = w; setDivider(null); setSelector(new android.graphics.drawable.ColorDrawable(0)); setVerticalScrollBarEnabled(false); setClipToPadding(false); setItemsCanFocus(true); setOverScrollMode(OVER_SCROLL_IF_CONTENT_SCROLLS); setPadding(0, top, 0, bottom + u.dp(16)); setFastScrollEnabled(false); setScrollingCacheEnabled(false); if (w == BROWSE) addHeaderView(finder(), null, false); setAdapter(ad); setBackgroundColor(u.bg); }
         @Override protected void onSizeChanged(int w, int h, int ow, int oh) { super.onSizeChanged(w, h, ow, oh); int n = Math.max(3, Math.round(w/(float)u.dp(wide ? 156 : 124))); if (n != cols || rows.isEmpty()) { cols = n; post(new Runnable() { @Override public void run() { fill(); } }); } }
+        /** When a list changes, Android moves the focus to one of its rows. The search box keeps it here, so typing on goes on. */
+        @Override protected void layoutChildren() { boolean had = which == BROWSE && box != null && box.hasFocus(); super.layoutChildren(); if (had && !box.hasFocus()) box.requestFocus(); }
         void fill() { old = false; rows.clear(); if (which == HOME) home(rows); else if (which == BROWSE) { if (!box.getText().toString().equals(pick.words)) { box.setText(pick.words); box.setSelection(pick.words.length()); } browse(rows, cols); } else if (which == SAVED) kept(rows, cols); else settings(rows); ad.notifyDataSetChanged(); }
 
         final class Rows extends BaseAdapter {

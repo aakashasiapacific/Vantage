@@ -25,7 +25,7 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
     private static final class Out { final int i; final long t; final boolean last; Out(int i, long t, boolean last) { this.i = i; this.t = t; this.last = last; } }
     final int tex; final float[] m = new float[16]; int w = 9, h = 16; long length; String decoder = "";
     private final SurfaceTexture st; private final Surface sf; private MediaExtractor ex; private MediaCodec dec; private final Host host; private final boolean round, plain; private final ArrayDeque<Out> ready = new ArrayDeque<Out>();
-    private long turn, step = 33333, lastIn; private boolean fed, over, closed; private int waiting; boolean shown, fresh;
+    private long turn, step = 33333, lastIn; private boolean fed, over, closed; private int waiting; boolean shown, fresh, /** its first picture is really in the texture */ has;
 
     /** round: start again at the end without a gap. from: where to begin, in microseconds. soft: use Android's own decoder, after the chip's one gave up. */
     Clip(File f, boolean round, long from, boolean soft, Handler gl, Host host) throws IOException {
@@ -78,7 +78,7 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
     }
     boolean over() { return over && ready.isEmpty(); }
     /** Takes the newest frame into the texture. */
-    void latch() { if (!fresh || closed && dec == null && !fresh) return; fresh = false; try { st.updateTexImage(); st.getTransformMatrix(m); } catch (RuntimeException e) { /* context gone */ } }
+    void latch() { if (!fresh || closed && dec == null && !fresh) return; fresh = false; try { st.updateTexImage(); st.getTransformMatrix(m); has = true; } catch (RuntimeException e) { /* context gone */ } }
     /** Lets the decoder go and keeps the last picture. */
     void rest() { MediaCodec d = dec; dec = null; ready.clear(); if (d != null) { try { d.stop(); } catch (IllegalStateException e) { /* already stopped */ } d.release(); } if (ex != null) { ex.release(); ex = null; } }
     boolean soft() { return plain || decoder.endsWith("(software)"); }

@@ -84,7 +84,7 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     /** Brings in the wanted wallpaper: quickly faded over the old picture, or straight away if there is none. */
     private void next() {
         if (want == null || out == EGL14.EGL_NO_SURFACE && a == null) return; if (dpy == EGL14.EGL_NO_DISPLAY) return; current(); Look l = want; want = null; if (l.file == null) { drop(); look = l; dirty = true; kick(0); return; }
-        try { if (b != null) { b.close(); b = null; } Clip n = new Clip(l.file, l.loop == Item.CLEAN && !l.once, 0, soft, h, this); if (look == null || !l.id.equals(look.id)) told = false; look = l; if (a == null || !a.shown) { if (a != null) a.close(); a = n; aBase = aAt = 0; mix = 0; swapping = false; } else { a.rest(); b = n; bBase = 0; mix = 0; mixAt = 0; swapping = true; } kick(0); }
+        try { if (b != null) { b.close(); b = null; } Clip n = new Clip(l.file, l.loop == Item.CLEAN && !l.once, 0, soft, h, this); if (look == null || !l.id.equals(look.id)) told = false; look = l; if (a == null || !a.has) { if (a != null) a.close(); a = n; aBase = aAt = 0; mix = 0; swapping = false; } else { a.rest(); b = n; bBase = 0; mix = 0; mixAt = 0; swapping = true; } kick(0); }
         catch (Exception e) { look = l; retry(e); }
     }
     private void show(boolean v) {
@@ -133,13 +133,13 @@ final class Player implements Choreographer.FrameCallback, Clip.Host {
     }
     private void draw() {
         if (out == EGL14.EGL_NO_SURFACE) return; dirty = false; GLES30.glBindFramebuffer(GLES30.GL_FRAMEBUFFER, 0); GLES30.glViewport(0, 0, w, hh); if (a != null) a.latch(); if (b != null) b.latch();
-        if (a == null || !a.shown) { GLES30.glClearColor(0, 0, 0, 1); GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT); }
+        if (a == null || !a.has) { GLES30.glClearColor(0, 0, 0, 1); GLES30.glClear(GLES30.GL_COLOR_BUFFER_BIT); }
         else {
-            Clip y = b != null && b.shown ? b : a; GLES30.glUseProgram(prog); GLES30.glActiveTexture(GLES30.GL_TEXTURE0); GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, a.tex); GLES30.glActiveTexture(GLES30.GL_TEXTURE1); GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, y.tex);
+            Clip y = b != null && b.has ? b : a; GLES30.glUseProgram(prog); GLES30.glActiveTexture(GLES30.GL_TEXTURE0); GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, a.tex); GLES30.glActiveTexture(GLES30.GL_TEXTURE1); GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, y.tex);
             GLES30.glUniform1i(u[0], 0); GLES30.glUniform1i(u[1], 1); GLES30.glUniformMatrix4fv(u[2], 1, false, a.m, 0); GLES30.glUniformMatrix4fv(u[3], 1, false, y.m, 0); crop(u[4], a); crop(u[5], y); GLES30.glUniform2f(u[6], w, hh); GLES30.glUniform1f(u[7], y == a ? 0 : mix); GLES30.glUniform1f(u[8], look.dim); GLES30.glUniform1f(GLES30.glGetUniformLocation(prog, "strip"), strip);
             GLES30.glDrawArrays(GLES30.GL_TRIANGLES, 0, 3);
         }
-        if (!told && a != null && a.shown && !swapping && look != null) { told = true; if (trouble != null) trouble.playing(look.id); }
+        if (!told && a != null && a.has && !swapping && look != null) { told = true; if (trouble != null) trouble.playing(look.id); }
         if (!EGL14.eglSwapBuffers(dpy, out)) { int e = EGL14.eglGetError(); Log.w("vantage", "swap " + e); }
         long n = SystemClock.elapsedRealtime(); if (since == 0) { since = n; frames = 0; worst = 0; } else { frames++; worst = Math.max(worst, n-lastDraw); } lastDraw = n; if (n-since > 3000) { info = Math.round(frames*1000f/(n-since)) + " fps, slowest gap " + worst + " ms\n" + (a == null ? "" : a.w + " × " + a.h + ", " + a.decoder); since = 0; }
     }

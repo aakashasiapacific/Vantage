@@ -30,7 +30,13 @@ final class Item {
     boolean scene() { return most > 0; }
     /** Is this an upright screen? Then a 1080p film would be cut to a strip 500 px wide, so the 4K one comes first. */
     static boolean tall = true;
-    boolean fine() { return tall && bigSize > 0; }
+    boolean fine() { return tall && bigSize > 0 && sharp(); }
+    private static Boolean sharp;
+    /** Can this phone play Apple's 4K videos? They are 10-bit HEVC. */
+    static boolean sharp() {
+        if (sharp == null) try { android.media.MediaFormat f = android.media.MediaFormat.createVideoFormat("video/hevc", 3840, 2160); f.setInteger(android.media.MediaFormat.KEY_PROFILE, android.media.MediaCodecInfo.CodecProfileLevel.HEVCProfileMain10); sharp = new android.media.MediaCodecList(android.media.MediaCodecList.REGULAR_CODECS).findDecoderForFormat(f) != null; } catch (RuntimeException e) { sharp = false; }
+        return sharp;
+    }
     long loopSize(boolean fine) { long z = fine && bigSize > 0 ? bigSize : size; return secs <= 0 ? z : (long)(z*Math.min(1, loopSecs(fine)/secs)); }
     /** Where the short loop starts: the best part if the list names one, else past the opening. */
     float loopFrom(float len) { return Math.max(0, Math.min(secs - len - .5f, from > 0 ? from : secs > 120 ? 12 : Math.min(6, secs*.1f))); }
