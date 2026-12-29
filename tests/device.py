@@ -30,6 +30,7 @@ def see(what, exact=False, wait=20):
     return False
 def shot(name, keep=True):
     """Pictures that aren't to be kept never touch the folder that is saved."""
+    keep = keep and (free[0] or name.startswith('interactive'))
     p = f'{OUT}/{name}.png' if keep else f'/tmp/{name}.png'; open(p, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout); return p
 def log(tag='vantage'): return sh('logcat', '-d', '-s', tag + ':V', 'AndroidRuntime:E')
 def crashed(): x = sh('logcat', '-d', '-s', 'AndroidRuntime:E'); return 'FATAL' in x and APP in x
@@ -38,7 +39,10 @@ def pic(p):
 def moving(name, gap=1.0, keep=True, box=(20, 130)):
     a = pic(shot(name, keep)); time.sleep(gap); b = pic(shot(name + '_b', False)); d = abs(a[box[0]:box[1]]-b[box[0]:box[1]]).mean(); lit = a[box[0]:box[1]].mean()
     return d, lit
-def show(i): shell(f'am start -n {APP}/app.vantage.Show --es id "{i}"'); time.sleep(2.5)
+def show(i):
+    """Opens the page of one item and makes sure it is the one that opened."""
+    free[0] = False; shell(f'am start -W -f 0x10008000 -n {APP}/app.vantage.Show --es id "{i["id"]}"'); time.sleep(2); on = see(i['t'], exact=True, wait=10); free[0] = on and i['g'] == 'Open'; return on
+free = [False]     # true only while an openly licensed video is known to be the one on screen; no other picture of the screen is kept
 def coarse(name):
     """A picture of the screen too coarse to show anyone's artwork, enough to judge the layout."""
     from PIL import Image; im = Image.open(shot(name, False)).convert('RGB'); im.resize((im.width//26, im.height//26), Image.BOX).resize((im.width//3, im.height//3), Image.NEAREST).save(f'{OUT}/{name}.png')
