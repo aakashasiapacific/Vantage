@@ -1,24 +1,158 @@
-PASS opens TotalTime: 2839
-PASS home lists brands Wallpapers, Samsung, Sony, Apple, OnePlus, Xiaomi, New, See all, Browse with no internet, Save the 528 previews that aren't in the app, about 36 MB. This line then goes away., Interactive, 25 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and 
+PASS opens TotalTime: 2176
+PASS home lists brands Wallpapers, Samsung, Sony, Apple, Xiaomi, OnePlus, New, See all, Browse with no internet, Save the 555 previews that aren't in the app, about 57 MB. This line then goes away., Interactive, 25 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and 
 PASS browse shows every wallpaper 
-PASS scrolls the full list to its end 108 flings, 641 frames, median 117 ms, 90% 150 ms, 99% 150 ms
+PASS scrolls the full list to its end 96 flings, 605 frames, median 105 ms, 90% 150 ms, 99% 150 ms
 PASS nothing crashed while scrolling 
 memory after scrolling 83 MB
 PASS search finds nebulae typed nebula, box holds ['nebula'], ['118 wallpapers']
 PASS interactive list 
 PASS interactive page 
 PASS stock: downloads "Blue S curve" 3 s
-PASS stock: plays and moves change 6.75, light 172
-PASS stock_once: downloads "Blue and violet galaxy swirl" 4 s
-PASS stock_once: plays and moves change 4.82, light 50
+PASS stock: plays and moves change 4.39, light 174
+PASS stock_once: downloads "Blue and violet galaxy swirl" 3 s
+PASS stock_once: plays and moves change 4.03, light 51
 PASS stock_webm: downloads "Violet glass ribbon" 3 s
-PASS stock_webm: plays and moves change 4.24, light 189
+PASS stock_webm: plays and moves change 1.24, light 189
 PASS apple: downloads "Caribbean at night 2" 6 s
-PASS apple: plays and moves change 24.73, light 95
-PASS apple_2: downloads "Nile Delta" 6 s
-PASS apple_2: plays and moves change 40.44, light 153
-PASS webb: downloads "Red heart of NGC 602" 9 s
-PASS webb: plays and moves change 18.02, light 106
-PASS eso: downloads "Golden star" 11 s
-PASS eso: plays and moves change 0.81, light 165
-PASS noirlab: downloads "Moonrise over Tucson" 7 s
+PASS apple: plays and moves change 24.14, light 95
+PASS apple_2: downloads "Nile Delta" 5 s
+PASS apple_2: plays and moves change 39.93, light 152
+PASS webb: downloads "Red heart of NGC 602" 8 s
+PASS webb: plays and moves change 21.93, light 102
+PASS eso: downloads "Golden star" 9 s
+PASS eso: plays and moves change 11.64, light 164
+PASS noirlab: downloads "Moonrise over Tucson" 6 s
+PASS noirlab: plays and moves change 10.74, light 81
+PASS github: downloads "Glass pyramids on gold" 3 s
+PASS github: plays and moves change 2.31, light 151
+PASS drive: downloads "Archer under the blossoms" 3 s
+PASS drive: plays and moves change 2.41, light 186
+PASS drive_once: downloads "Violet and blue glass blades" 3 s
+PASS drive_once: plays and moves change 0.00, light 189
+PASS iphone_mov: downloads "Red orbs, dark" 3 s
+PASS iphone_mov: plays and moves change 0.00, light 31
+PASS sony: downloads "White bubbles" 3 s
+PASS sony: plays and moves change 0.00, light 201
+PASS in_a_zip: downloads "Blue loops 1" 4 s
+PASS in_a_zip: plays and moves change 22.96, light 111
+SKIP photo_album none in the list
+FAIL sourceforge: downloads "Gold layers" too slow: Tue, Dec 29 / Gmail / Photos / YouTube / Phone / Messages / Chrome / Vantage
+PASS picture read out of the video, drive.usercontent.google.com Sterling folds, dark: 4678 bytes after 2 s
+PASS picture read out of the video, downloads.sourceforge.net Grey planes 1: 2678 bytes after 4 s
+PASS picture read out of the video, raw.githubusercontent.com Teal and rose crystal: 27650 bytes after 2 s
+FAIL picture read out of the video, drive.usercontent.google.com zip Black gem: 0 bytes after 46 s
+PASS picture read out of the video, videos.files.wordpress.com Orange powder: 73286 bytes after 2 s
+PASS picture read out of the video, archive.org Black bubbles: 9528 bytes after 4 s
+PASS stream: downloads "Frozen river" 8 s
+PASS stream: plays and moves change 103.12, light 112
+PASS scene: downloads "Earth sets behind the Moon" 20 s
+PASS scene: plays and moves change 14.27, light 46
+PASS hour_long_film: downloads "The Sun, golden" 7 s
+PASS hour_long_film: plays and moves change 18.87, light 74
+total 258660
+-rw------- 1 u0_a216 u0_a216 17091490 2026-12-29 18:41 apple-a050-c004-1027v8.mp4
+-rw------- 1 u0_a216 u0_a216 17091285 2026-12-29 18:41 apple-a105-c002.mp4
+-rw------- 1 u0_a216 u0_a216 20429084 2026-12-29 18:52 dareful-frozen-river-landscape.mp4
+-rw------- 1 u0_a216 u0_a216 26941175 2026-12-29 18:42 esawebb-potm2612a.mp4
+-rw------- 1 u0_a216 u0_a216 40439028 2026-12-29 18:43 eso-eso2616c.mp4
+-rw------- 1 u0_a216 u0_a216  6049200 2026-12-29 18:44 galaxy-m30s-3310cad2.mp4
+-rw------- 1 u0_a216 u0_a216  1535763 2026-12-29 18:40 galaxy-s26-fe-galaxy-s26-violet-glass-ribbon.webm
+-rw------- 1 u0_a216 u0_a216 27301261 2026-12-29 18:46 galaxy-z-flip6-a9afde9b.mp4
+-rw------- 1 u0_a216 u0_a216  5356979 2026-12-29 18:45 iphone-12-2a33a7a6.mp4
+-rw------- 1 u0_a216 u0_a216 23311928 2026-12-29 18:52 nasa-art002m1200962241-goodnight-earth-mp4.mp4
+-rw------- 1 u0_a216 u0_a216 24818830 2026-12-29 18:53 nasa-sdo-10-year-sun-4k-20mbps-2012.mp4
+-rw------- 1 u0_a216 u0_a216 20839459 2026-12-29 18:44 noirlab-tucson-moonrise-tl-cc.mp4
+-rw------- 1 u0_a216 u0_a216  3573631 2026-12-29 18:40 oneplus-16-3.mp4
+-rw------- 1 u0_a216 u0_a216  1722712 2026-12-29 18:45 oneplus-9-b0d4f5bd.mp4
+-rw------- 1 u0_a216 u0_a216  5684755 2026-12-29 18:45 rog-phone-5-3ded2b77.mp4
+-rw------- 1 u0_a216 u0_a216  5600180 2026-12-29 18:40 samsung-galaxy-s25-edge-2.mp4
+-rw------- 1 u0_a216 u0_a216   642243 2026-12-29 18:45 xperia-xz2-premium-a0e4382b.mp4
+-rw------- 1 u0_a216 u0_a216 16309741 2026-12-29 18:46 zenfone-9-0d90a3f4.mp4
+
+PASS apple-a050-c004-1027v8.mp4 decodes cleanly h264,1920,1080,20.020200,601
+PASS apple-a105-c002.mp4 decodes cleanly h264,1920,1080,20.020200,601
+PASS dareful-frozen-river-landscape.mp4 decodes cleanly h264,3840,2160,9.009400,541
+PASS esawebb-potm2612a.mp4 decodes cleanly h264,3840,2160,7.080300,178
+PASS eso-eso2616c.mp4 decodes cleanly h264,3840,2160,6.000000,150
+PASS galaxy-m30s-3310cad2.mp4 decodes cleanly h264,1080,2340,5.000000,300
+PASS galaxy-s26-fe-galaxy-s26-violet-glass-ribbon.webm decodes cleanly vp9,1440,3120,N/A,N/A
+PASS galaxy-z-flip6-a9afde9b.mp4 decodes cleanly hevc,1080,2640,3.583333,430
+PASS iphone-12-2a33a7a6.mp4 decodes cleanly hevc,1356,2934,1.516667,91
+PASS nasa-art002m1200962241-goodnight-earth-mp4.mp4 decodes cleanly h264,2160,3840,19.000000,570
+PASS nasa-sdo-10-year-sun-4k-20mbps-2012.mp4 decodes cleanly h264,3840,2160,9.999900,240
+PASS noirlab-tucson-moonrise-tl-cc.mp4 decodes cleanly h264,3840,2160,6.906900,207
+PASS oneplus-16-3.mp4 decodes cleanly h264,1272,2772,3.000000,180
+PASS oneplus-9-b0d4f5bd.mp4 decodes cleanly h264,1080,2400,2.666667,160
+PASS rog-phone-5-3ded2b77.mp4 decodes cleanly h264,1088,2352,5.033333,151
+PASS samsung-galaxy-s25-edge-2.mp4 decodes cleanly h264,1440,3120,11.666667,700
+PASS xperia-xz2-premium-a0e4382b.mp4 decodes cleanly h264,1080,1920,2.500000,75
+PASS zenfone-9-0d90a3f4.mp4 decodes cleanly h264,2400,2400,3.633333,218
+PASS loops without a black or frozen moment darkest 22.9, still 0 of 13
+PASS carries on after the connection breaks 38 MB, cut at 40 MB, then 47 MB
+PASS carries on after the app was closed 47 MB, then 96 MB
+PASS the resumed file is whole 114582602 of 114582602
+system picker: Navigate up | Preview | Settings… | Vantage | Set wallpaper
+PASS Android runs it as the wallpaper 
+PASS moves on the home screen change 17.17, light 125
+PASS its decoder is let go when hidden 0 left
+PASS comes back and moves change 7.79
+PASS moves on the lock screen change 29.14, light 120
+PASS plays once on unlock, then stays still change 48.213, light 125, later 0.000, decoders 0, unlocked after 1 looks
+in front: mCurrentFocus=Window{e77d2dc u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{233139954 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+saved: Saved / Search / Surprise me / Settings / Favourites / On this phone / New one every day / Your home screen moves to the next favourite each morning. It uses the ones you've downloaded: 2 so far. / Golden star, Space Stars, On your phone, favourite / Red heart of NGC 602, Space Nebulae, On your phone, favourite, in use / Home / Home / Browse / Browse / Saved / Saved
+PASS changes to the next favourite on a new day ['<string name="home">esawebb-potm2612a'] then ['<string name="home">eso-eso2616c']
+PASS opens at monitor size 
+PASS nothing crashed 
+170 W vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 18:45:40.759  4393  7170 W vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 18:45:41.801  4393  7170 W vantage : playing stopped, try 3
+12-29 18:45:41.801  4393  7170 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 18:45:43.335  4393  7170 W vantage : playing stopped, try 4
+12-29 18:45:43.335  4393  7170 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 18:45:43.335  4393  7170 W vantage : 
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.media.MediaCodec.native_queueInputBuffer(Native Method)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.media.MediaCodec.queueInputBuffer(MediaCodec.java:3171)
+12-29 18:45:43.335  4393  7170 W vantage : 	at app.vantage.Clip.onInputBufferAvailable(Clip.java:60)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.media.MediaCodec$EventHandler.handleCallback(MediaCodec.java:1946)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.media.MediaCodec$EventHandler.handleMessage(MediaCodec.java:1874)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.os.Looper.loopOnce(Looper.java:248)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 18:45:43.335  4393  7170 W vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 18:45:45.371  4393  7170 E vantage : play
+12-29 18:45:45.371  4393  7170 E vantage : java.lang.IllegalStateException: Invalid to call at Released state; only valid in Executing states
+12-29 18:45:45.371  4393  7170 E vantage : 
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.media.MediaCodec.getBuffer(Native Method)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.media.MediaCodec.getInputBuffer(MediaCodec.java:4812)
+12-29 18:45:45.371  4393  7170 E vantage : 	at app.vantage.Clip.onInputBufferAvailable(Clip.java:57)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.media.MediaCodec$EventHandler.handleCallback(MediaCodec.java:1946)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.media.MediaCodec$EventHandler.handleMessage(MediaCodec.java:1874)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.os.Looper.loopOnce(Looper.java:248)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 18:45:45.371  4393  7170 E vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 19:02:07.226  8846 10135 W vantage : load esawebb-weic2624a
+12-29 19:02:07.226  8846 10135 W vantage : java.net.SocketException: Software caused connection abort
+12-29 19:02:07.226  8846 10135 W vantage : 	at java.net.SocketInputStream.socketRead0(Native Method)
+12-29 19:02:07.226  8846 10135 W vantage : 	at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+12-29 19:02:07.226  8846 10135 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:173)
+12-29 19:02:07.226  8846 10135 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:994)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:958)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readUntilDataAvailable(ConscryptEngineSocket.java:873)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.read(ConscryptEngineSocket.java:846)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.okhttp.okio.Okio$2.read(Okio.java:138)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:213)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.okhttp.okio.RealBufferedSource.read(RealBufferedSource.java:51)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.okhttp.internal.http.Http1xStream$FixedLengthSource.read(Http1xStream.java:395)
+12-29 19:02:07.226  8846 10135 W vantage : 	at com.android.okhttp.okio.RealBufferedSource$1.read(RealBufferedSource.java:372)
+12-29 19:02:07.226  8846 10135 W vantage : 	at app.vantage.Loads.fetch(Loads.java:67)
+12-29 19:02:07.226  8846 10135 W vantage : 	at app.vantage.Loads.work(Loads.java:45)
+12-29 19:02:07.226  8846 10135 W vantage : 	at app.vantage.Loads.access$000(Loads.java:22)
+12-29 19:02:07.226  8846 10135 W vantage : 	at app.vantage.Loads$1.run(Loads.java:35)
+12-29 19:02:08.728  8846 10135 W vantage : load esawebb-weic2624a
+12-29 19:02:11.729  8846 10135 W vantage : load esawebb-weic2624a
+
+
+FAILED: sourceforge: downloads "Gold layers"; picture read out of the video, drive.usercontent.google.com zip
