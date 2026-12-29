@@ -1,0 +1,12 @@
+name: collect
+on: { push: { paths: ['tools/catalog/collect.py', 'tools/catalog/net.py', '.github/workflows/collect.yml'] } }
+permissions: { contents: read }
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -u tools/catalog/collect.py
+      - uses: actions/upload-artifact@v4
+        with: { name: lists, path: out/, retention-days: 3 }
