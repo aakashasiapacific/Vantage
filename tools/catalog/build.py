@@ -54,7 +54,7 @@ def stock():
         elif not t or re.search(r'live wallpaper \d', x['title']): t = SHARP[r['colour']] + ' ' + (NOUN.get(k) or 'motion')
         p = x['page'].rstrip('/').split('/')[-1]; n = re.search(r'(\d+)(-live)?\.\w+$', f); ident = slug(re.sub(r'-(stock|and|live|wallpapers)\b', '', p) + '-' + (n[1].lstrip('0') if f.startswith('bc-live') or not re.search(r'[a-z]{4,}.*[a-z]{4,}', re.sub(r'\d', '', f.replace(slug(p[:9]), ''))) and n else re.sub(r'(-live)?\.\w+$', '', f)))
         kind = 0 if r['gap'] <= max(1.2, 2.6*r['step']) else 2 if r['s'] < 7.5 else 1; words = (t + ' ' + x['desc'])
-        i = {'id': ident[:70], 't': t, 'b': brand, 'p': phone, 'g': 'Stock', 'u': x['url'], 'v': x['pv'] or re.sub(r'\.\w+$', '.webp', x['url']), 'z': r['z'], 'vz': r.get('vz') or None, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': kind, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *([m for m, q in WORDS if re.search(q, words, re.I)] or ['Abstract'])), 'd': DATE.get(phone) or x['date'] or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
+        i = {'id': ident[:70], 't': t, 'b': brand, 'p': phone, 'g': 'Stock', 'u': x['url'], 'v': x['pv'] or re.sub(r'\.\w+$', '.webp', x['url']), 'z': r['z'], 'vz': r.get('vz') or 60000, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': kind, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *([m for m, q in WORDS if re.search(q, words, re.I)] or ['Abstract'])), 'd': DATE.get(phone) or x['date'] or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
         twin = next((j for j, q, s in prints if abs(s - r['s']) < .3 and near(q, r['fp']) <= 5 and hue(j['c'], r['tones']) < 9), None)
         if twin: drop['the same clip listed under a second phone'].append(x['url']); continue
         prints.append((i, r['fp'], r['s'])); files[f] = i; made.append(i)
@@ -71,6 +71,7 @@ DATE = {'Galaxy S25 Edge': '2025-05-13', 'Galaxy S25 Ultra': '2025-01-22', 'Gala
 # ---- Apple TV
 PLACE = {'New York Night': 'New York from space', 'Caribbean Day': 'Caribbean by day', 'Africa Night': 'Africa at night', 'Korea and Japan Night': 'Korea and Japan at night'}
 WHEN = {'day': 'by day', 'night': 'at night', 'sunset': 'at sunset', 'sunrise': 'at sunrise'}
+SMALL = read('small-apple.json', {})     # the same pictures from Apple's picture server, small
 def apple():
     seen = read('checked-apple.json', {}); rows = read('apple.json', []); made = []
     for x in rows:
@@ -78,7 +79,7 @@ def apple():
         if not g and not b: drop['Apple TV: ' + (why[0] if why else 'no video')].append(x['id']); continue
         u, r = (g or b)[0]; t = PLACE.get(x['title'], x['title']).split(',')[0]; sc = x.get('scene'); w = x.get('timeOfDay')
         m = {'nature': ['Nature'], 'city': ['City'], 'space': ['Space'], 'sea': ['Ocean', 'Nature'], 'beach': ['Ocean', 'Nature']}.get(sc, ['Nature'])
-        i = {'id': 'apple-' + slug(x.get('shotID') or x['id'][:8]), 't': t, 'b': 'Apple TV', 'p': {'nature': 'Landscapes', 'city': 'Cities', 'space': 'From space', 'sea': 'Underwater', 'beach': 'Landscapes'}.get(sc, 'Landscapes'), 'g': 'Apple TV', 'u': u, 'v': x.get('previewImage'), 'z': r['z'], 'vz': next((q.get('vz') for _, q in g if q.get('vz')), None), 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *m), 'd': '2019-09-24' if 'tvos13' in x['lists'] else '2024-09-16', 'x': r['codec'], '_w': w}
+        i = {'id': 'apple-' + slug(x.get('shotID') or x['id'][:8]), 't': t, 'b': 'Apple TV', 'p': {'nature': 'Landscapes', 'city': 'Cities', 'space': 'From space', 'sea': 'Underwater', 'beach': 'Landscapes'}.get(sc, 'Landscapes'), 'g': 'Apple TV', 'u': u, 'v': (SMALL.get(x.get('previewImage')) or [x.get('previewImage')])[0], 'z': r['z'], 'vz': (SMALL.get(x.get('previewImage')) or [0, next((q.get('vz') for _, q in g if q.get('vz')), None)])[1], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *m), 'd': '2019-09-24' if 'tvos13' in x['lists'] else '2024-09-16', 'x': r['codec'], '_w': w}
         if g and b: i['u4'] = b[0][0]; i['z4'] = b[0][1]['z']
         twin = next((j for j, q, s in prints if j['g'] == 'Apple TV' and abs(s - r['s']) < 2 and near(q, r['fp']) <= 6), None)
         if twin: drop['Apple TV: the same video twice'].append(x['id']); continue
@@ -103,7 +104,7 @@ def opened():
         if why: drop[NAMES[x['src']] + ': ' + why].append(x['key']); continue
         twin = next((k for k in items if k['g'] == 'Open' and k['id'] in FP and near(FP[k['id']], r['fp']) <= 5), None)
         if twin: drop['Open videos: too much like another one'].append(x['key'] + ' = ' + twin['id']); continue
-        FP[x['key']] = r['fp']; i = {'id': x['key'], 't': x['title'], 'b': 'Space' if x['sub'] in SKY else 'Nature', 'p': x['sub'], 'g': 'Open', 'u': x['url'], 'z': r['z'], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *x['mood'].split()), 'd': x['date'], 'by': credit(x['credit']), 'lic': x['lic'], 'pg': x['page'], 'x': r['codec'], 'a': x.get('at'), 'o': x.get('place'), 'n': r.get('n')}
+        FP[x['key']] = r['fp']; i = {'id': x['key'], 't': x['title'], 'b': 'Space' if x['sub'] in SKY else 'Night sky' if x['sub'] in ('Observatories', 'Desert sky') else 'Nature', 'p': x['sub'], 'g': 'Open', 'u': x['url'], 'z': r['z'], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *x['mood'].split()), 'd': x['date'], 'by': credit(x['credit']), 'lic': x['lic'], 'pg': x['page'], 'x': r['codec'], 'a': x.get('at'), 'o': x.get('place'), 'n': r.get('n')}
         SRC[NAMES[x['src']]] += 1; items.append(i)
     return len(P)
 FP = {}; SRC = collections.Counter(); SKY = {'Nebulae', 'Galaxies', 'Star clusters', 'Deep fields', 'Planets', 'Stars', 'Comets', 'Black holes', 'Sun', 'Moon', 'Earth from space'}

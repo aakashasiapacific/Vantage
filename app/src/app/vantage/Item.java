@@ -20,7 +20,7 @@ final class Item {
     boolean stream() { return url.contains(".m3u8"); }
     boolean stock() { return "Stock".equals(group); }
     /** Stock first, then Apple TV, then the open videos. */
-    int rank() { return stock() ? 0 : "Apple TV".equals(group) ? 1 : "Space".equals(brand) ? 2 : 3; }
+    int rank() { return stock() ? 0 : "Apple TV".equals(group) ? 1 : "Space".equals(brand) ? 2 : "Night sky".equals(brand) ? 3 : 4; }
     boolean wide() { return w > h; }
     /** Is it long and heavy enough to be worth cutting down before it is downloaded? */
     boolean heavy() { return scene() || size > 30000000L && secs > 12 && loopSecs(false) < secs*.8f; }

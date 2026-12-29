@@ -5,7 +5,7 @@ A = [x for x in json.load(open(os.path.join(sys.argv[1], 'apple.json'))) if x.ge
 def forms(u):
     p = u.split('/itunes-assets/')[-1]
     for host in ('is1-ssl.mzstatic.com', 'is2-ssl.mzstatic.com'):
-        for tail in ('/600x0w.webp', '/600x0w.jpg', '/600x387bb.jpg', '/600x387bb.webp'): yield f'https://{host}/image/thumb/{p}{tail}'
+        for tail in ('/900x0w.webp', '/900x0w.jpg'): yield f'https://{host}/image/thumb/{p}{tail}'
 good = None
 for u in forms(A[0]['previewImage']):
     s, h, b, f = fetch(u); print(s, h.get('content-type'), len(b or b''), u, flush=True)
