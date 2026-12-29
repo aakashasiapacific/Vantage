@@ -58,7 +58,7 @@ def drive(i, src, path='', depth=0):
 def forge(u, src):
     m = re.match(r'https?://sourceforge\.net/projects/([\w-]+)(?:/files/?(.*))?', u); path = urllib.parse.unquote((m[2] or '').split('?')[0]).strip('/'); path = re.sub(r'/download$', '', path); k = m[1] + '/' + path
     if k in seen: return
-    seen.add(k); s, h, b, v = fetch(f'https://sourceforge.net/projects/{m[1]}/rss?path=/{urllib.parse.quote(path)}&limit=1000', timeout=90); t = b.decode('utf-8', 'replace'); n = 0
+    seen.add(k); s, h, b, v = fetch(f'https://sourceforge.net/projects/{m[1]}/rss?path=/{urllib.parse.quote(path)}&limit=100', timeout=90); t = b.decode('utf-8', 'replace'); n = 0
     for it in re.findall(r'<item>(.*?)</item>', t, re.S):
         f = re.search(r'<title><!\[CDATA\[(.*?)\]\]>', it); z = re.search(r'filesize="(\d+)"', it)
         if not f or not re.search(r'\.(mp4|webm|mov|mkv|zip)$', f[1], re.I): continue
