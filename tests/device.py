@@ -1,0 +1,53 @@
+"""Drives the real app on a running Android device or emulator: browse, search, download, play, set, resume. Prints one line per check.
+Only pictures that hold nothing but openly licensed videos are saved."""
+import os, re, subprocess, sys, time, xml.etree.ElementTree as ET
+APP = os.environ.get('APP_ID', 'app.vantage'); OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True); bad = []
+def sh(*a, t=60): return subprocess.run(['adb', *a], capture_output=True, text=True, timeout=t).stdout
+def shell(c, t=60): return sh('shell', c, t=t)
+def ok(name, good, more=''): print(('PASS ' if good else 'FAIL ') + name, more, flush=True); bad.append(name) if not good else None
+def tree():
+    for n in range(5):
+        shell('uiautomator dump /sdcard/u.xml'); x = sh('exec-out', 'cat', '/sdcard/u.xml')
+        try: return ET.fromstring(x[x.index('<?xml'):])
+        except (ValueError, ET.ParseError): time.sleep(1)
+    return ET.fromstring('<a/>')
+def nodes(): return [(e.get('text') or '', e.get('content-desc') or '', [int(z) for z in re.findall(r'\d+', e.get('bounds') or '0,0,0,0')], e.get('class')) for e in tree().iter('node')]
+def find(what, exact=True):
+    for t, d, b, c in nodes():
+        if (what in (t, d) if exact else what.lower() in (t + '|' + d).lower()) and b[2] > b[0] and b[3] > b[1]: return b
+def tap(what, exact=True, wait=12):
+    t0 = time.time()
+    while time.time()-t0 < wait:
+        b = find(what, exact)
+        if b: shell(f'input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}'); time.sleep(1.2); return True
+        time.sleep(.7)
+    return False
+def see(what, exact=False, wait=20):
+    t0 = time.time()
+    while time.time()-t0 < wait:
+        if find(what, exact): return True
+        time.sleep(1)
+    return False
+def shot(name):
+    p = f'{OUT}/{name}.png'; open(p, 'wb').write(subprocess.run(['adb', 'exec-out', 'screencap', '-p'], capture_output=True, timeout=60).stdout); return p
+def log(tag='vantage'): return sh('logcat', '-d', '-s', tag + ':V', 'AndroidRuntime:E')
+def crashed(): x = sh('logcat', '-d', '-s', 'AndroidRuntime:E'); return 'FATAL' in x and APP in x
+def pic(p):
+    from PIL import Image; import numpy as np; return np.asarray(Image.open(p).convert('RGB').resize((108, 234)), dtype=float)
+def moving(name, gap=1.0, keep=True, box=(20, 130)):
+    a = pic(shot(name)); time.sleep(gap); q = shot(name + '_b'); b = pic(q); os.remove(q); d = abs(a[box[0]:box[1]]-b[box[0]:box[1]]).mean(); lit = a[box[0]:box[1]].mean()
+    if not keep: os.remove(f'{OUT}/{name}.png')
+    return d, lit
+def show(i): shell(f'am start -n {APP}/app.vantage.Show --es id "{i}"'); time.sleep(2.5)
+def get(i, words, limit=240):
+    """Downloads one from its real source and waits for it."""
+    show(i)
+    if not tap(words, exact=False): return False, 'no button: ' + ' / '.join(t for t, d, b, c in nodes() if t)[:200]
+    t0 = time.time()
+    while time.time()-t0 < limit:
+        if find('Set wallpaper'): return True, f'{time.time()-t0:.0f} s'
+        n = [t for t, d, b, c in nodes() if t]; 
+        if any('Try again' in t for t in n): return False, ' / '.join(n)[:240]
+        time.sleep(2)
+    return False, 'too slow: ' + ' / '.join(n)[:200]
+def files(): return shell(f'ls -l /data/data/{APP}/files/videos 2>/dev/null')
