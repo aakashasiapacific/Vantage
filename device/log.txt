@@ -15,38 +15,113 @@
 -rw-r--r--  1 root root    6275 2025-08-06 22:12 media_codecs_performance.xml
 -rw-r--r--  1 root root    7629 2025-08-06 22:12 media_codecs_performance_c2.xml
 
-===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
-picture [] 27 s
-12-29 22:16:25.122   624  4736 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
-12-29 22:16:27.098   624  2532 E FrameDecoder: extractInternal error -110
-12-29 22:16:27.103   624  2532 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 22:16:29.586  4659  4771 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:16:29.593  4659  4771 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:16:29.601  4659  4771 D CCodecBufferChannel: [c2.android.hevc.decoder#33] work failed to complete: 14
-12-29 22:16:29.602  4659  4770 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 22:16:29.608  4659  4682 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: c2.android.hevc.decoder: java.lang.IllegalStateException: Invalid to call at Released state; only valid in executing state
+===== galaxy-m35-113bc57c Teal and rose crystal 1080 2340 60 hevc 15341329
+no comparison cannot identify image file '/tmp/tmpl8shyrmo/a.webp'
+picture ['24762'] 6 s
+12-29 22:22:20.436  4497  4546 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:22:20.458  4497  4546 D CCodecConfig: config failed => CORRUPTED
+12-29 22:22:20.458  4497  4546 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
 tapped True
-5 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/4.6 MB of 27 MB
-10 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/4.6 MB of 27 MB
-15 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-on screen: change 0.00, light 195
-12-29 22:16:25.122   624  4734 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#304] work failed to complete: 14
-12-29 22:16:29.608  4659  4682 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: c2.android.hevc.decoder: java.lang.IllegalStateException: Invalid to call at Released state; only valid in executing state
-12-29 22:16:53.802  1829  1829 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
-12-29 22:16:53.815   669  1924 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1829) has died: cch+5 CEM 
-12-29 22:16:56.461   669   746 I ActivityManager: Killing 3570:com.google.android.settings.intelligence/u0a136 (adj 250): change com.google.android.settings.intelligence
-12-29 22:17:21.195  4659  5049 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#373] work failed to complete: 14
-12-29 22:17:21.236  4659  4680 W vantage : playing stopped, try 1
-12-29 22:17:21.236  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:17:21.419  4659  5055 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
-12-29 22:17:21.422  4659  4680 W vantage : playing stopped, try 2
-12-29 22:17:21.422  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:17:22.452  4659  5062 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#26] work failed to complete: 14
-12-29 22:17:22.455  4659  4680 W vantage : playing stopped, try 3
-12-29 22:17:22.455  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:17:24.059  4659  5083 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
-12-29 22:17:24.060  4659  4680 W vantage : playing stopped, try 4
-12-29 22:17:24.060  4659  4680 W vantage : android.media.MediaCodec$CodecException: Error 0xe
-12-29 22:17:26.109  4659  5095 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
-12-29 22:17:26.113  4659  4680 E vantage : play
-12-29 22:17:26.113  4659  4680 E vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+5 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+10 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+15 s 4497 Teal and rose crystal/Samsung · Galaxy M35/1080 × 2340  ·  5.0 s  ·  15 MB/Set wallpaper
+on screen: change 0.00, light 137
+
+===== galaxy-a41-3e1e3970 Candy shapes 1080 2400 30 h264 33989972
+no comparison cannot identify image file '/tmp/tmpbsi0ew83/a.webp'
+picture ['20698'] 5 s
+12-29 22:22:58.178  4497  4941 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:22:58.198  4497  4941 D CCodecConfig: config failed => CORRUPTED
+12-29 22:22:58.199  4497  4941 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+10 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+15 s 4497 Candy shapes/Samsung · Galaxy A41/1080 × 2400  ·  5.0 s  ·  34 MB/Set wallpaper
+on screen: change 55.30, light 184
+12-29 22:23:00.249  1846  1846 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-29 22:23:00.264   671  1398 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1846) has died: cch+5 CEM 
+12-29 22:23:01.046   671   743 I ActivityManager: Killing 3558:com.google.android.settings.intelligence/u0a136 (adj 250): change com.google.android.settings.intelligence
+===== galaxy-s22-61df85bc Green powder 1080 2340 60 h264 25017086
+no comparison cannot identify image file '/tmp/tmpvfw9ufyk/a.webp'
+picture ['37054'] 6 s
+12-29 22:23:45.918  4497  5422 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:23:45.939  4497  5422 D CCodecConfig: config failed => CORRUPTED
+12-29 22:23:45.940  4497  5422 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+10 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+15 s 4497 Green powder/Samsung · Galaxy S22/1080 × 2340  ·  10 s  ·  25 MB/Set wallpaper
+on screen: change 4.69, light 203
+12-29 22:23:53.965   671   717 I ActivityManager: Killing 1708:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
+===== xperia-xz3-6d05fda6 Black bubbles 1440 2880 30 h264 4094239
+no comparison cannot identify image file '/tmp/tmpdgsrc00c/a.webp'
+picture ['9188'] 11 s
+12-29 22:24:40.895  4497  5751 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:24:40.900  4497  5751 D CCodecConfig: config failed => CORRUPTED
+12-29 22:24:40.900  4497  5751 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+10 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+15 s 4497 Black bubbles/Sony · Xperia XZ3/1440 × 2880  ·  3.0 s  ·  4.1 MB/Set wallpaper
+on screen: change 0.00, light 9
+
+===== zenfone-9-081d456a Pink loops 2400 2400 60 h264 22260178
+picture ['21114'] 4 s
+12-29 22:25:11.801  4497  5931 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:25:11.808  4497  5931 D CCodecConfig: config failed => CORRUPTED
+12-29 22:25:11.809  4497  5931 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+10 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+15 s 4497 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+on screen: change 0.00, light 18
+
+===== pixel-10-pro-fold-2c0b71d2 Sterling folds, dark 2650 2208 60 h264 23025999
+no comparison cannot identify image file '/tmp/tmpvgnidum8/a.webp'
+picture ['4398'] 14 s
+12-29 22:25:56.948  4497  6121 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:25:56.952  4497  6121 D CCodecConfig: config failed => CORRUPTED
+12-29 22:25:56.953  4497  6121 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+10 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+15 s 4497 Sterling folds, dark/Google · Pixel 10 Pro Fold/2650 × 2208  ·  2.1 s  ·  23 MB/Set wallpaper
+on screen: change 0.00, light 103
+12-29 22:26:14.432     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-29 22:26:14.436     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-29 22:26:14.438     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-29 22:26:14.468     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 6238
+12-29 22:26:14.231   221   221 I lowmemorykiller: lmkd data connection established
+12-29 22:26:14.274   221   221 I lowmemorykiller: Wakeup counter is reset from 0 to 0
+12-29 22:26:14.274   221   221 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-29 22:26:14.274   221   221 I lowmemorykiller: Properties reinitilized
+12-29 22:26:14.274  6238  6238 I lowmemorykiller: lmkd updated properties successfully
+12-29 22:26:14.278   221   221 I lowmemorykiller: lmkd data connection dropped
+12-29 22:26:14.278   221   221 I lowmemorykiller: closing lmkd data connection
+12-29 22:26:14.524     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6238) exited with status 0 oneshot service took 0.082000 seconds in background
+12-29 22:26:14.527     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6238) process group...
+12-29 22:26:14.348   671   717 I ActivityManager: Killing 5749:android.process.acore/u0a96 (adj 905): Sync transaction while frozen
+===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
+no comparison cannot identify image file '/tmp/tmp8i9xph5u/a.webp'
+picture ['3346'] 14 s
+12-29 22:26:40.020  4497  6370 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:26:40.024  4497  6370 D CCodecConfig: config failed => CORRUPTED
+12-29 22:26:40.025  4497  6370 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
+10 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+15 s 4497 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+on screen: change 4.83, light 170
+
+===== galaxy-a53-8f82b9b5 Ribbon of coloured sand 1080 2400 30 h264 33044823
+no comparison cannot identify image file '/tmp/tmpdrqsn4jg/a.webp'
+picture ['61490'] 5 s
+12-29 22:27:31.524  4497  6574 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:27:31.535  4497  6574 D CCodecConfig: config failed => CORRUPTED
+12-29 22:27:31.535  4497  6574 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+tapped True
+5 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
+10 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
+15 s 4497 Ribbon of coloured sand/Samsung · Galaxy A53/1080 × 2400  ·  5.0 s  ·  33 MB/Set wallpaper
+on screen: change 0.00, light 196
+
