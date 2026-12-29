@@ -50,6 +50,7 @@ public class Wall extends WallpaperService {
         @Override public void onSurfaceDestroyed(SurfaceHolder s) { if (r != null) r.noSurface(); super.onSurfaceDestroyed(s); }
         @Override public void onOffsetsChanged(float x, float y, float sx, float sy, int px, int py) { if (r != null) r.page(sx > 0 && sx < 1 && p.getBoolean(Store.SLIDE, true) ? x*2 - 1 : 0); }
         @Override public void onSharedPreferenceChanged(SharedPreferences q, String k) { if (r == null || k == null) return; if (Store.HOME.equals(k) || Store.LOCK.equals(k) || PREVIEW.equals(k) || k.endsWith("_" + now)) choose(); else if (Store.STRIP.equals(k)) { SurfaceHolder s = getSurfaceHolder(); int h = s.getSurfaceFrame().height(); r.strip(monitor() && p.getBoolean(k, true) ? Math.round(h*57/1080f) : 0); } }
+        @Override public void playing(String id) {}
         @Override public void broken(String id, String why) { p.edit().putString(Store.ERROR, id + ": " + why).apply(); }
         @Override public WallpaperColors onComputeColors() { if (Build.VERSION.SDK_INT < 27) return null; Item i = Catalog.get(Wall.this).item(Wall.this, now); if (i == null) return null; return new WallpaperColors(Color.valueOf(i.tones[1]), Color.valueOf(i.tones[0]), Color.valueOf(i.tones[2])); }
         @Override public void onDestroy() { p.unregisterOnSharedPreferenceChangeListener(this); try { unregisterReceiver(rx); } catch (IllegalArgumentException e) { /* was not registered */ } Player x = r; r = null; if (x != null) x.quit(); super.onDestroy(); }

@@ -4,7 +4,7 @@ from device import *
 cat = json.load(open(sys.argv[2])); items = cat['items']; shell('settings put global window_animation_scale 1')
 def pick(f): return next((i for i in items if f(i)), None)
 stock = pick(lambda i: i['g'] == 'Stock' and i['x'] == 'h264' and i['l'] != 2 and i['z'] < 12e6 and i['w'] < i['h']) or pick(lambda i: i['g'] == 'Stock')
-once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); webb = pick(lambda i: 'esawebb' in i['id']); eso = pick(lambda i: i['id'].startswith('eso')); noir = pick(lambda i: i['id'].startswith('noirlab')); stream = pick(lambda i: '.m3u8' in i['u']); scene = pick(lambda i: i.get('n') and '.m3u8' not in i['u'])
+once = pick(lambda i: i['g'] == 'Stock' and i['l'] == 2 and i['z'] < 9e6 and i['id'] != stock['id']); webm = pick(lambda i: i['x'] == 'vp9' and i['z'] < 40e6); apple = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i); soft = pick(lambda i: i['b'] == 'Apple TV' and 'u4' in i and i is not apple); webb = pick(lambda i: 'esawebb' in i['id']); eso = pick(lambda i: i['id'].startswith('eso')); noir = pick(lambda i: i['id'].startswith('noirlab')); stream = pick(lambda i: '.m3u8' in i['u']); scene = pick(lambda i: i.get('n') and '.m3u8' not in i['u'])
 def main(*x): free[0] = False; return shell(f'am start -W -n {APP}/app.vantage.Main ' + ' '.join(x))
 def frames(): x = shell(f'dumpsys gfxinfo {APP}'); g = lambda k: (re.search(k + r':\s*([\d.]+)', x) or [0, '?'])[1]; return f"{g('Total frames rendered')} frames, median {g('50th percentile')} ms, 90% {g('90th percentile')} ms, 99% {g('99th percentile')} ms"
 def codecs(): x = shell('dumpsys media.resource_manager'); return len(re.findall(r'Id: |Name: ', x)) and len(re.findall(APP.replace('.', r'\.'), x))
@@ -12,7 +12,7 @@ def prefs(): return shell(f'cat /data/data/{APP}/shared_prefs/vantage.xml')
 
 # ---- opening and browsing
 shell('logcat -c'); t = main(); ok('opens', see('Wallpapers'), re.sub(r'\s+', ' ', ' '.join(re.findall(r'TotalTime: \d+', t)))); time.sleep(6); coarse('home'); n = [x for x, d, b, c in nodes() if x]; ok('home lists brands', 'Samsung' in n and 'Interactive' in n, ', '.join(n)[:300])
-tap('Browse'); ok('browse shows every wallpaper', see(f'{len(items)} wallpapers')); shell(f'dumpsys gfxinfo {APP} reset'); t0 = time.time(); last = ''; same = 0; k = 0
+tap('Browse'); b = see(f'{len(items)} wallpapers'); ok('browse shows every wallpaper', b, '' if b else ' / '.join(x or d for x, d, _, _ in nodes() if x or d)[:300]); shell(f'dumpsys gfxinfo {APP} reset'); t0 = time.time(); last = ''; same = 0; k = 0
 while time.time()-t0 < 240 and same < 3:
     shell('input swipe 540 1900 540 300 90'); k += 1
     if k % 12 == 0: time.sleep(1); x = '|'.join(d for t, d, b, c in nodes() if d)[:400]; same = same + 1 if x == last else 0; last = x
@@ -28,9 +28,16 @@ def play(name, i, words, keep):
     g, why = get(i, words); ok(f'{name}: downloads "{i["t"]}"', g, why)
     if not g: shot('fail_' + i['id'][:20], keep); return False
     time.sleep(2.5); m, lit = moving('play_' + name, 1.5, keep); ok(f'{name}: plays and moves', m > .02 and lit > .5 or i['l'] == 2 and lit > .5, f'change {m:.2f}, light {lit:.0f}'); return True
-play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
+play('stock', stock, 'Download', False); play('stock_once', once, 'Download', False); play('stock_webm', webm, 'Download', False); play('apple', apple, 'second loop', False); play('apple_1080', soft, 'Softer 1080p', False); got = play('webb', webb, 'second loop', True); play('eso', eso, 'second loop' if eso and eso['z'] > 30e6 else 'Download', True); play('noirlab', noir, 'second loop' if noir and noir['z'] > 30e6 else 'Download', True)
 play('stream', stream, 'second loop', True); play('scene', scene, 'second loop', True)
 print(files())
+# the cut files, checked by another decoder
+import subprocess, os
+for n in re.findall(r'(\S+\.(?:mp4|webm))', files()):
+    i = next((i for i in items if n.startswith(i['id'] + '.')), None)
+    if not i: continue
+    open('/tmp/v.bin', 'wb').write(subprocess.run(['adb', 'exec-out', f'cat $(find /data/data/{APP} -name {n})'], capture_output=True).stdout)
+    p = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=codec_name,width,height,nb_frames,duration', '-of', 'csv=p=0', '/tmp/v.bin'], capture_output=True, text=True).stdout.strip(); e = subprocess.run(['ffmpeg', '-v', 'error', '-i', '/tmp/v.bin', '-f', 'null', '-'], capture_output=True, text=True).stderr.strip().split('\n'); e = [x for x in e if x]; ok(f'{n[:50]} decodes cleanly', not e, p + (f'; {len(e)} complaints: ' + e[0][:140] if e else ''))
 if got:
     show(webb); tap('Options'); time.sleep(1); shot('options'); tap('Set wallpaper'); time.sleep(1); shot('where'); shell('input keyevent 4')
     # over several loops: never black, never frozen
@@ -58,9 +65,9 @@ if got:
     shell('am start -a android.settings.SETTINGS'); time.sleep(12); ok('its decoder is let go when hidden', codecs() == 0, f'{codecs()} left'); shell('input keyevent 3'); time.sleep(3); m, lit = moving('on_home_again', 1.5, False, (60, 170)); ok('comes back and moves', m > .01 and lit > .5, f'change {m:.2f}')
     shell('locksettings set-disabled false; input keyevent 223'); time.sleep(3); shell('input keyevent 224'); time.sleep(3); m, lit = moving('on_lock', 1.5, True, (60, 170)); ok('moves on the lock screen', m > .01, f'change {m:.2f}, light {lit:.0f}'); shell('wm dismiss-keyguard'); time.sleep(2)
     show(webb); tap('Options'); tap('Once on unlock'); time.sleep(1); shell('input keyevent 3'); time.sleep(1); shell('input keyevent 223'); time.sleep(2); shell('input keyevent 224; wm dismiss-keyguard'); time.sleep(2.2); a, _ = moving('once_a', .6, False, (60, 170)); time.sleep(int(min(25, webb['s'])) + 3); b, _ = moving('once_b', 1, False, (60, 170)); ok('plays once on unlock, then stays still', a > .005 and b < .005, f'change {a:.3f}, later {b:.3f}, decoders {codecs()}')
-    # a new favourite each day
-    other = stock['id']; shell(f'am force-stop {APP}'); x = prefs(); day = int(time.time()//86400) - 1
-    if x: x = re.sub(r'\s*<(string name="favs".*?</string>|long name="day"[^>]*/>|boolean name="daily"[^>]*/>)', '', x, flags=re.S).replace('</map>', f'<string name="favs">{webb["id"]}\n{other}</string><long name="day" value="{day-1}" /><boolean name="daily" value="true" /></map>'); open('/tmp/v.xml', 'w').write(x); sh('push', '/tmp/v.xml', '/data/local/tmp/v.xml'); shell(f'cat /data/local/tmp/v.xml > /data/data/{APP}/shared_prefs/vantage.xml'); shell('input keyevent 223'); time.sleep(3); shell('input keyevent 224; wm dismiss-keyguard; input keyevent 3'); time.sleep(6); y = prefs(); ok('changes to the next favourite on a new day', f'<string name="home">{other}</string>' in y, ' '.join(re.findall(r'<string name="home">[^<]*', y)))
+    # a new favourite each day, chosen by hand and then with the clock moved on a day
+    for i in (webb, eso): show(i); tap('Add to favourites')
+    main('-f 0x10008000'); time.sleep(2); tap('Saved'); time.sleep(1.5); print('saved:', ' / '.join(x or d for x, d, _, _ in nodes() if x or d)[:500]); tap('New one every day'); time.sleep(1); shell('input keyevent 3; settings put global auto_time 0'); was = re.findall(r'<string name="home">[^<]*', prefs()); d = int(shell('date +%s').strip()); shell(f'date @{d + 86400*2}; input keyevent 223'); time.sleep(3); shell('input keyevent 224; wm dismiss-keyguard; input keyevent 3'); time.sleep(8); now = re.findall(r'<string name="home">[^<]*', prefs()); ok('changes to the next favourite on a new day', bool(now) and now != was, f'{was} then {now}'); shell(f'date @{d + 10}; settings put global auto_time 1')
 
 # ---- light theme and a monitor
 main('-f 0x10008000'); time.sleep(2); shell('cmd uimode night no'); main('-f 0x10008000'); time.sleep(4); coarse('home_light'); shell('cmd uimode night yes')

@@ -64,14 +64,14 @@ final class Loads {
             if (s == 206 && !mark.equals(was)) { part.delete(); tag.delete(); throw new IOException("the file changed at the source"); } if (s == 200) have = 0; if (d.getUsableSpace() < (all < 0 ? 0 : all - have) + (50L<<20)) throw new Gone("Not enough space on the phone."); FileOutputStream t = new FileOutputStream(tag); try { t.write(mark.getBytes("UTF-8")); } finally { Net.shut(t); }
             if (all > 0) l.total = all; l.done = have; InputStream in = h.getInputStream(); FileOutputStream o = new FileOutputStream(part, have > 0); long last = 0;
             try { byte[] b = new byte[1<<16]; int n; while (!l.stop && (n = in.read(b)) > 0) { o.write(b, 0, n); l.done += n; long now = android.os.SystemClock.elapsedRealtime(); if (now - last > 200) { last = now; tell(l); } } } finally { Net.shut(o); }
-            if (l.stop) return; if (all > 0 && part.length() != all) throw new IOException("cut short"); drop(d, l.item.id); if (!part.renameTo(new File(d, l.item.id + ext(l.url)))) throw new IOException("couldn't save"); tag.delete();
+            if (l.stop) return; if (all > 0 && part.length() != all) throw new IOException("cut short"); drop(d, l.item.id); if (!part.renameTo(new File(d, l.item.id + ext(l.url)))) throw new IOException("couldn't save"); tag.delete(); Store.of(c).edit().remove("cut_" + l.item.id).apply();
         } finally { h.disconnect(); }
     }
     private static void drop(File d, String id) { new File(d, id + ".mp4").delete(); new File(d, id + ".webm").delete(); }
     static long total(String range) { try { return range == null ? -1 : Long.parseLong(range.substring(range.indexOf('/') + 1).trim()); } catch (NumberFormatException e) { return -1; } }
     private static void cut(Context c, final Load l) throws IOException {
         File d = Store.dir(c), t = new File(d, l.item.id + ".cut"); t.delete(); final long[] last = {0}; final float len = l.item.loopSecs(l.url.equals(l.item.big));
-        try { String e = Cut.run(l.url, t, l.item.loopFrom(len), len, new Cut.On() { @Override public boolean at(float part, long bytes) { l.done = bytes; if (part > .03f) l.total = (long)(bytes/part); long now = android.os.SystemClock.elapsedRealtime(); if (now - last[0] > 200) { last[0] = now; tell(l); } return !l.stop; } }); if (l.stop) return; drop(d, l.item.id); if (!t.renameTo(new File(d, l.item.id + e))) throw new IOException("couldn't save"); } finally { t.delete(); }
+        try { String e = Cut.run(l.url, t, l.item.loopFrom(len), len, l.item.scene() ? l.item.from + l.item.most : 0, new Cut.On() { @Override public boolean at(float part, long bytes) { l.done = bytes; if (part > .03f) l.total = (long)(bytes/part); long now = android.os.SystemClock.elapsedRealtime(); if (now - last[0] > 200) { last[0] = now; tell(l); } return !l.stop; } }); if (l.stop) return; drop(d, l.item.id); if (!t.renameTo(new File(d, l.item.id + e))) throw new IOException("couldn't save"); Store.of(c).edit().putString("cut_" + l.item.id, Math.round(len) + (l.url.equals(l.item.big) ? "+" : "")).apply(); } finally { t.delete(); }
     }
     /** Notes what a clip from a page turned out to be. */
     private static void finish(Context c, Load l) {

@@ -24,12 +24,12 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
     interface Host { void frame(Clip c); void broken(Clip c, Throwable t); }
     private static final class Out { final int i; final long t; final boolean last; Out(int i, long t, boolean last) { this.i = i; this.t = t; this.last = last; } }
     final int tex; final float[] m = new float[16]; int w = 9, h = 16; long length; String decoder = "";
-    private final SurfaceTexture st; private final Surface sf; private MediaExtractor ex; private MediaCodec dec; private final Host host; private final boolean round; private final ArrayDeque<Out> ready = new ArrayDeque<Out>();
+    private final SurfaceTexture st; private final Surface sf; private MediaExtractor ex; private MediaCodec dec; private final Host host; private final boolean round, plain; private final ArrayDeque<Out> ready = new ArrayDeque<Out>();
     private long turn, step = 33333, lastIn; private boolean fed, over, closed; private int waiting; boolean shown, fresh;
 
-    /** round: start again at the end without a gap. from: where to begin, in microseconds. */
-    Clip(File f, boolean round, long from, Handler gl, Host host) throws IOException {
-        this.host = host; this.round = round; int[] t = new int[1]; GLES30.glGenTextures(1, t, 0); tex = t[0]; GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, tex);
+    /** round: start again at the end without a gap. from: where to begin, in microseconds. soft: use Android's own decoder, after the chip's one gave up. */
+    Clip(File f, boolean round, long from, boolean soft, Handler gl, Host host) throws IOException {
+        this.host = host; plain = soft; this.round = round; int[] t = new int[1]; GLES30.glGenTextures(1, t, 0); tex = t[0]; GLES30.glBindTexture(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, tex);
         for (int k : new int[]{GLES30.GL_TEXTURE_MIN_FILTER, GLES30.GL_TEXTURE_MAG_FILTER}) GLES30.glTexParameteri(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, k, GLES30.GL_LINEAR); for (int k : new int[]{GLES30.GL_TEXTURE_WRAP_S, GLES30.GL_TEXTURE_WRAP_T}) GLES30.glTexParameteri(GLES11Ext.GL_TEXTURE_EXTERNAL_OES, k, GLES30.GL_CLAMP_TO_EDGE);
         st = new SurfaceTexture(tex); st.setOnFrameAvailableListener(this, gl); sf = new Surface(st); android.opengl.Matrix.setIdentityM(m, 0);
         try {
@@ -45,7 +45,7 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
         String mime = f.getString(MediaFormat.KEY_MIME), soft = null; Integer fr = f.containsKey(MediaFormat.KEY_FRAME_RATE) ? Integer.valueOf(f.getInteger(MediaFormat.KEY_FRAME_RATE)) : null; if (fr != null) f.setString(MediaFormat.KEY_FRAME_RATE, null);
         for (MediaCodecInfo i : new MediaCodecList(MediaCodecList.REGULAR_CODECS).getCodecInfos()) {
             if (i.isEncoder()) continue; boolean ok = false; for (String t : i.getSupportedTypes()) ok |= t.equalsIgnoreCase(mime); if (!ok) continue; try { if (!i.getCapabilitiesForType(mime).isFormatSupported(f)) continue; } catch (IllegalArgumentException e) { continue; }
-            boolean hw = Build.VERSION.SDK_INT >= 29 ? i.isHardwareAccelerated() : !i.getName().startsWith("OMX.google.") && !i.getName().startsWith("c2.android."); if (hw) { decoder = i.getName(); break; } if (soft == null) soft = i.getName();
+            boolean hw = Build.VERSION.SDK_INT >= 29 ? i.isHardwareAccelerated() : !i.getName().startsWith("OMX.google.") && !i.getName().startsWith("c2.android."); if (hw && plain) continue; if (hw) { decoder = i.getName(); break; } if (soft == null) soft = i.getName();
         }
         if (fr != null) f.setInteger(MediaFormat.KEY_FRAME_RATE, fr); if (decoder.isEmpty() && soft != null) decoder = soft + " (software)"; if (decoder.isEmpty()) return MediaCodec.createDecoderByType(mime); return MediaCodec.createByCodecName(decoder.replace(" (software)", ""));
     }
@@ -81,6 +81,7 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
     void latch() { if (!fresh || closed && dec == null && !fresh) return; fresh = false; try { st.updateTexImage(); st.getTransformMatrix(m); } catch (RuntimeException e) { /* context gone */ } }
     /** Lets the decoder go and keeps the last picture. */
     void rest() { MediaCodec d = dec; dec = null; ready.clear(); if (d != null) { try { d.stop(); } catch (IllegalStateException e) { /* already stopped */ } d.release(); } if (ex != null) { ex.release(); ex = null; } }
+    boolean soft() { return plain || decoder.endsWith("(software)"); }
     boolean resting() { return dec == null; }
     void close() { if (closed) return; closed = true; rest(); sf.release(); st.release(); GLES30.glDeleteTextures(1, new int[]{tex}, 0); }
 }

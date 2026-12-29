@@ -6,7 +6,7 @@ jobs:
   android16:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    env: { APP_ID: app.vantage, LIST: tests/first.json }
+    env: { APP_ID: app.vantage, LIST: catalog/catalog.json }
     steps:
       - uses: actions/checkout@v5
       - name: Build
@@ -21,7 +21,7 @@ jobs:
           timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'; tail -3 emulator.log
       - name: Drive the app
         run: |
-          export PATH=$ANDROID_HOME/platform-tools:$PATH; pip -q install numpy pillow; adb root; sleep 3; adb wait-for-device; adb install -r build/app.apk; adb shell pm grant app.vantage android.permission.POST_NOTIFICATIONS || true
+          export PATH=$ANDROID_HOME/platform-tools:$PATH; pip -q install numpy pillow; sudo apt-get -qq update; sudo apt-get -qq install -y ffmpeg >/dev/null; adb root; sleep 3; adb wait-for-device; adb install -r build/app.apk; adb shell pm grant app.vantage android.permission.POST_NOTIFICATIONS || true
           cd tests; python3 -u run.py ../device ../${LIST:-catalog/catalog.json} 2>&1 | tee ../device-log.txt
       - if: always()
         run: mkdir -p device; cp device-log.txt device/log.txt || true; tools/catalog/keep.sh "Tried on Android 16" device
