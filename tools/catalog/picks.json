@@ -8123,7 +8123,7 @@
 "page": "https://science.nasa.gov/svs/a-decade-of-sun/",
 "scene": true,
 "at": 530.0,
-"place": 0.82
+"place": 0.7
 },
 {
 "key": "nasa-sdo-10-year-sun-4k-20mbps-2014",
@@ -8161,7 +8161,7 @@
 "page": "https://science.nasa.gov/svs/a-decade-of-sun/",
 "scene": true,
 "at": 3460.0,
-"place": 0.18
+"place": 0.3
 },
 {
 "key": "nasa-filamentlaunch2012-slow-304a-stand-uhd2160-p30",
@@ -8259,25 +8259,6 @@
 "place": 0.5
 },
 {
-"key": "nasa-perilune-2160p30",
-"src": "nasa",
-"title": "Over the far side of the Moon",
-"sub": "Moon",
-"mood": "Space",
-"url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004791/perilune_2160p30.mp4",
-"w": 3840,
-"h": 2160,
-"s": 60.0,
-"z": 53309947,
-"date": "2020-02-24",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://science.nasa.gov/svs/apollo-13-moon-view-using-lro-data/",
-"scene": true,
-"at": 29.0,
-"place": 0.5
-},
-{
 "key": "nasa-telescopic-plain-202211-2160p30",
 "src": "nasa",
 "title": "Total lunar eclipse",
@@ -8333,25 +8314,6 @@
 "scene": true,
 "at": 0.5,
 "place": 0.8
-},
-{
-"key": "nasa-12740-blue-kilonova-animation-4k",
-"src": "nasa",
-"title": "Kilonova",
-"sub": "Stars",
-"mood": "Space",
-"url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012700/a012740/12740_Blue_Kilonova_Animation_4k.mp4",
-"w": 3840,
-"h": 2160,
-"s": 26.67,
-"z": 107176583,
-"date": "2017-10-16",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://science.nasa.gov/svs/doomed-neutron-stars-create-blast-of-light-and-gravitational-waves/",
-"scene": true,
-"at": 14.0,
-"place": 0.39
 },
 {
 "key": "nasa-solo-ns-2160p60",
@@ -8445,8 +8407,8 @@
 "lic": "Public domain",
 "page": "https://science.nasa.gov/svs/gliese-12-b-an-intriguing-world-sized-between-earth-and-venus/",
 "scene": true,
-"at": 13.0,
-"place": 0.5
+"at": 14.0,
+"place": 0.88
 },
 {
 "key": "nasa-gl-12b-cloudy-4k",
