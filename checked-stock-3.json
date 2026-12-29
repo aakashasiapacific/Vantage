@@ -7892,6 +7892,751 @@
 "pix": "yuv420p",
 "hdr": false
 },
+"https://raw.githubusercontent.com/AaTempSpoof/Alive-Wallpaper/main/app/assets/flyme-video/mz_video_wallpaper_v1_1080.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 9136082,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+9132740
+],
+[
+"moov",
+9132780,
+3302
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 0.32,
+"step": 0.376,
+"move": 19.14,
+"dead": false,
+"far": 19.7,
+"ends": [
+92.9,
+92.9
+],
+"cambi": 21.96,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "237EE9,0653B4,003377",
+"fp": [
+"00000000800000200042000080010120",
+"00010000800010200042000080010061",
+"00200000800000200002000000010120"
+],
+"tones": "196ED3,054AA1,003171",
+"luma": 0.264,
+"colour": "blue",
+"mix": {
+"blue": 0.593
+},
+"first": "16650,48,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a50s.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 14293010,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3942
+],
+[
+"uuid",
+3966,
+46540
+],
+[
+"free",
+50506,
+10974
+],
+[
+"mdat",
+61480,
+14231530
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 0.93,
+"step": 3.213,
+"move": 52.28,
+"dead": false,
+"far": 32.3,
+"ends": [
+98.5,
+98.6
+],
+"cambi": 4.89,
+"stuck": [
+957,
+30,
+93,
+6670
+],
+"end": "614240,817343,C26630",
+"fp": [
+"029bce4e6e623a3aecc3c6c0843c081f",
+"009bcb666e3e3e1e7bf1e1fb1f1e061f",
+"029bce4e6e623a3aecc3c6c0843c081f"
+],
+"tones": "624347,726347,B8613D",
+"luma": 0.39,
+"colour": "orange",
+"mix": {
+"red": 0.1,
+"orange": 0.137,
+"gold": 0.096,
+"green": 0.033,
+"teal": 0.019,
+"blue": 0.098
+},
+"first": "336792,61496,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_a51_silver.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6880256,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3930
+],
+[
+"uuid",
+3954,
+21662
+],
+[
+"free",
+25616,
+35864
+],
+[
+"mdat",
+61480,
+6818776
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 5.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 1.79,
+"step": 5.16,
+"move": 71.68,
+"dead": false,
+"far": 38.4,
+"ends": [
+166.1,
+166.2
+],
+"cambi": 1.03,
+"stuck": [
+1,
+74,
+91,
+1
+],
+"end": "D5A47D,E8B5AF,B75D7E",
+"fp": [
+"1979ac8e3cba3b715d3d3c1e0e010301",
+"60c28387474458f0a46c7e3c1c18e0c8",
+"1979ac8e3eba3b715d3c3c1e0e010301"
+],
+"tones": "E5AE84,E6C2B9,BF849B",
+"luma": 0.71,
+"colour": "orange",
+"mix": {
+"red": 0.08,
+"orange": 0.12,
+"purple": 0.023,
+"pink": 0.02
+},
+"first": "217624,61496,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_m31s.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 10521025,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+10518776
+],
+[
+"moov",
+10518816,
+2209
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 4.07,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 122,
+"gap": 0.91,
+"step": 6.555,
+"move": 106.23,
+"dead": false,
+"far": 16.1,
+"ends": [
+105.6,
+105.6
+],
+"cambi": 4.21,
+"stuck": [
+389,
+26,
+57,
+5194
+],
+"end": "652B76,925968,995D63",
+"fp": [
+"6860fc6c6669e9d0b122c6c2c2448080",
+"6860fc6c6669e9d0b122c6c2c2448080",
+"6860fc6c6669e9d0b123c6c2c2448080"
+],
+"tones": "652B76,925967,995D63",
+"luma": 0.379,
+"colour": "purple",
+"mix": {
+"red": 0.03,
+"orange": 0.109,
+"gold": 0.044,
+"green": 0.012,
+"purple": 0.189,
+"pink": 0.055
+},
+"first": "42203,48,K__"
+},
+"https://raw.githubusercontent.com/FasterMars16/Jewel/master/app/src/main/res/raw/video_s20fe_black.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 9983995,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+11936
+],
+[
+"uuid",
+11960,
+5885
+],
+[
+"free",
+17845,
+4305
+],
+[
+"mdat",
+22150,
+9961845
+]
+],
+"w": 1440,
+"h": 3200,
+"s": 20.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 1200,
+"gap": 1.08,
+"step": 0.664,
+"move": 13.76,
+"dead": false,
+"far": 27.3,
+"ends": [
+154.0,
+154.1
+],
+"cambi": 0.03,
+"stuck": [
+1198,
+0,
+67,
+7138
+],
+"end": "DCD7E2,6C5486,8E6598",
+"fp": [
+"000004000000030fcfc76b39182d0c06",
+"000004000000010fc7e74b791a3d1c86",
+"000004000000030fcfc76b39182d0c06"
+],
+"tones": "D1DCE5,417890,5F9EA2",
+"luma": 0.607,
+"colour": "blue",
+"mix": {
+"teal": 0.073,
+"blue": 0.123
+},
+"first": "279185,22166,K__"
+},
+"https://raw.githubusercontent.com/WollyDev24/Nova/main/wall/ColorOS/ColorOS17.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3650928,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1420
+],
+[
+"uuid",
+1444,
+4844
+],
+[
+"free",
+6288,
+5346
+],
+[
+"mdat",
+11634,
+3639294
+]
+],
+"w": 1080,
+"h": 1080,
+"s": 4.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 120,
+"gap": 94.04,
+"step": 5.479,
+"move": 47.4,
+"dead": false,
+"far": 94.0,
+"ends": [
+21.1,
+113.5
+],
+"cambi": 4.21,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "3F2F79,A85C78,A7628D",
+"fp": [
+"00000000040387273e2c00180c060301",
+"1f1f1f1f1f1f9fd1e171ccb0f8f0c080",
+"1f1f1f1f1f1f9fd1e171ccf0f8f0c080"
+],
+"tones": "3F3079,A75C78,A7638C",
+"luma": 0.397,
+"colour": "red",
+"mix": {
+"red": 0.11,
+"orange": 0.023,
+"blue": 0.09,
+"purple": 0.091,
+"pink": 0.039
+},
+"first": "38157,11650,K__"
+},
+"https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1010.pinkx-375w-812h.m4v": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1162281,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"mdat",
+32,
+1158133
+],
+[
+"moov",
+1158165,
+4116
+]
+],
+"w": 904,
+"h": 1976,
+"s": 4.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 240,
+"gap": 56.57,
+"step": 1.005,
+"move": 32.72,
+"dead": false,
+"far": 47.2,
+"ends": [
+149.8,
+153.0
+],
+"cambi": 1.7,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "B46282,BAA1A4,64AEB4",
+"fp": [
+"c8c3e361e1f3f3f3f3f1f1e0c0c0c0c1",
+"7c7c7c7c78fcfcd8d8f8f0f0e0e0e0e0",
+"7c7c7c7c787858d9dbd9fcdcf6f9f8fc"
+],
+"tones": "BA3C7F,CC9BA8,D6B5B5",
+"luma": 0.613,
+"colour": "pink",
+"mix": {
+"red": 0.097,
+"orange": 0.02,
+"blue": 0.062,
+"pink": 0.172
+},
+"first": "27195,48,K__"
+},
+"https://raw.githubusercontent.com/s8ngyu/Live-X/master/Live%20X/Library/Wallpaper/Motion/iPhone/1040.PinkInkx-375w-812h.m4v": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5414779,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"mdat",
+32,
+5410706
+],
+[
+"moov",
+5410738,
+4041
+]
+],
+"w": 904,
+"h": 1976,
+"s": 4.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 240,
+"gap": 40.39,
+"step": 2.002,
+"move": 68.47,
+"dead": false,
+"far": 40.1,
+"ends": [
+111.2,
+127.0
+],
+"cambi": 0.01,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "847F81,AC8C56,947B51",
+"fp": [
+"4f5f4f2f3e9e7cb0f0e2c68e286cdcee",
+"dbffbfdfee9e2523e2d0908081121e36",
+"eb77df9e361c256353d19084cc419b96"
+],
+"tones": "8E7671,B48B51,8F7558",
+"luma": 0.513,
+"colour": "orange",
+"mix": {
+"red": 0.017,
+"orange": 0.173,
+"gold": 0.085,
+"blue": 0.041,
+"pink": 0.027
+},
+"first": "50474,48,K__"
+},
+"https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/pine_dark.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 20303998,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1294
+],
+[
+"uuid",
+1318,
+5877
+],
+[
+"free",
+7195,
+4313
+],
+[
+"mdat",
+11508,
+20292490
+]
+],
+"w": 2650,
+"h": 2208,
+"s": 1.62,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 97,
+"gap": 8.74,
+"step": 1.805,
+"move": 48.39,
+"dead": false,
+"far": 8.9,
+"ends": [
+49.7,
+53.6
+],
+"cambi": 8.34,
+"stuck": [
+11,
+58,
+29,
+11
+],
+"end": "253027,2B3832,404B40",
+"fp": [
+"8f0f0e0e0e1c1d1f1f1f3b397375e5c9",
+"c5c7c6968e8c0d1f1f1f1f3c3c6a69e1",
+"c7878686040c0d8f0f0f3e3b356962c2"
+],
+"tones": "111D17,17231D,454E40",
+"luma": 0.171,
+"colour": "black",
+"mix": {},
+"first": "201780,11524,K__"
+},
+"https://raw.githubusercontent.com/sameerasw/LivePaper/main/app/src/main/res/raw/pine_light.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 22334762,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1278
+],
+[
+"uuid",
+1302,
+4492
+],
+[
+"free",
+5794,
+5698
+],
+[
+"mdat",
+11492,
+22323270
+]
+],
+"w": 2650,
+"h": 2208,
+"s": 1.62,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 97,
+"gap": 16.75,
+"step": 3.432,
+"move": 90.89,
+"dead": false,
+"far": 17.0,
+"ends": [
+96.7,
+104.3
+],
+"cambi": 4.55,
+"stuck": [
+49,
+62,
+31,
+96
+],
+"end": "50584C,5E675E,878D78",
+"fp": [
+"8f8f060e161c1d1f1f1f3f3b7b7bf5e9",
+"c58fc6968e9c1d1f1f1f1f3d3e7e6fe3",
+"c78f8686060c0d8f0f0f3e3f3f6fedc6"
+],
+"tones": "28342F,343E39,909479",
+"luma": 0.33,
+"colour": "grey",
+"mix": {
+"green": 0.021
+},
+"first": "188220,11508,K__"
+},
+"https://raw.githubusercontent.com/vampent0026/packages_apps_LiquidWallpaper/main/LiquidWallpaper.apk#assets/cid67/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 206,
+"z": 4163516,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1746
+],
+[
+"uuid",
+1770,
+14693
+],
+[
+"mdat",
+16463,
+4147053
+]
+],
+"w": 1440,
+"h": 2880,
+"s": 2.97,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 89,
+"gap": 8.41,
+"step": 5.103,
+"move": 71.06,
+"dead": false,
+"far": 9.3,
+"ends": [
+1.6,
+7.5
+],
+"cambi": 2.22,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "030202,100B0B,080505",
+"fp": [
+"00000000000830307820300400000000",
+"0000000a3a38352ab2b02c70c8d0c000",
+"030315111417dda7c696379a603188ad"
+],
+"tones": "010000,0D0908,0B0708",
+"luma": 0.027,
+"colour": "black",
+"mix": {},
+"first": "37471,16479,K__"
+},
 "https://videos.files.wordpress.com/5OkjEmne/oneplus-ce-5g-video-wallpapers-3.mp4": {
 "seen": "2026-12-29",
 "status": 200,
