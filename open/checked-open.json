@@ -9584,35 +9584,6 @@ null,
 "vz": 23940,
 "n": 20
 },
-"nasa-gl-12b-atmosphere-4k-pair": {
-"mark": [
-"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_atmosphere_4K.mp4",
-14.0,
-0.88
-],
-"seen": "2026-12-29",
-"status": 200,
-"z": 68286843,
-"parts": "bytes",
-"w": 3840,
-"h": 2160,
-"s": 28.36,
-"fps": 29.97,
-"codec": "h264",
-"pix": "yuv420p",
-"hdr": false,
-"move": 5.16,
-"tones": "181615,171415,111111",
-"luma": 0.081,
-"colour": "black",
-"mix": {},
-"fp": [
-"002280c01cfcdf19d9ebe63c96ab9faf",
-"f47a6effdd7b5f6f753fd3bcabca4cb6"
-],
-"vz": 6754,
-"n": 0.7
-},
 "nasa-gl-12b-atmosphere-4k-world": {
 "mark": [
 "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_atmosphere_4K.mp4",
