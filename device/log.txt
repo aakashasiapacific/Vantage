@@ -1,156 +1,52 @@
-===== galaxy-s24-f639a6ea Black gem 1440 3120 120 hevc 162631431
-picture [] 25 s
-12-29 22:06:13.927   618  4539 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
-12-29 22:06:15.901   618   618 E FrameDecoder: extractInternal error -110
-12-29 22:06:15.902   618   618 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 22:06:15.922  4485  4563 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:06:15.927  4485  4563 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:06:15.932  4485  4563 D CCodecBufferChannel: [c2.android.hevc.decoder#798] work failed to complete: 14
-12-29 22:06:15.932  4485  4562 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 22:06:15.935  4485  4507 W vantage : no picture for galaxy-s24-f639a6ea: java.io.IOException: java.lang.IllegalStateException: Pending dequeue output buffer request cancelled
-===== galaxy-s24-84ef8af2 Yellow gem 1440 3120 120 hevc 163329014
-picture [] 26 s
-12-29 22:06:36.116   618   618 E FrameDecoder: failed to queueBuffer (err -38): 
-12-29 22:06:36.116   618   618 E FrameDecoder: extractInternal error -38
-12-29 22:06:36.143   618   618 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 22:06:36.189  4485  4838 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:06:36.233  4485  4838 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:06:36.276  4485  4838 D CCodecBufferChannel: [c2.android.hevc.decoder#70] work failed to complete: 14
-12-29 22:06:36.276  4485  4837 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 22:06:36.311  4485  4508 W vantage : no picture for galaxy-s24-84ef8af2: java.io.IOException: java.lang.IllegalStateException: 
-===== iphone-12-2a33a7a6 Red orbs, dark 1356 2934 60 hevc 5356979
-picture ['7388'] 5 s
+      1       "OMX.google.hevc.decoder" ]
+      1     hal name: "c2.android.hevc.decoder"
+      1     hal name: "c2.goldfish.hevc.decoder"
+      1   Decoder "c2.android.hevc.decoder" supports
+      1   Decoder "c2.goldfish.hevc.decoder" supports
 
-tapped True
-5 s 4485 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
-10 s 4485 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
-15 s 4485 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
-on screen: change 0.00, light 31
-12-29 22:07:10.367  4485  5258 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#207] work failed to complete: 14
-12-29 22:07:10.389  4485  5158 W vantage : playing stopped, try 1
-12-29 22:07:10.389  4485  5158 W vantage : java.lang.IllegalStateException: Invalid to call at Released state; only valid in Executing states
-12-29 22:07:10.579  4485  5287 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#255] work failed to complete: 14
-12-29 22:07:10.583  4485  5158 W vantage : playing stopped, try 2
-12-29 22:07:10.583  4485  5158 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:07:11.613  4485  5292 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#958] work failed to complete: 14
-12-29 22:07:11.618  4485  5158 W vantage : playing stopped, try 3
-12-29 22:07:11.618  4485  5158 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:07:13.147  4485  5296 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#936] work failed to complete: 14
-12-29 22:07:13.151  4485  5158 W vantage : playing stopped, try 4
-12-29 22:07:13.151  4485  5158 W vantage : android.media.MediaCodec$CodecException: Error 0xe
-12-29 22:07:15.181  4485  5317 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#27] work failed to complete: 14
-12-29 22:07:15.184  4485  5158 E vantage : play
-12-29 22:07:15.184  4485  5158 E vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+/apex/com.android.media.swcodec/etc:
+-rw-r--r-- 1 system system 23445 1970-01-01 00:00 media_codecs.xml
+-rw-r--r-- 1 system system   223 1970-01-01 00:00 mediaswcodec.32rc
+-rw-r--r-- 1 system system   290 1970-01-01 00:00 mediaswcodec.rc
+-rw-r--r--  1 root root    4552 2025-08-06 22:12 media_codecs.xml
+-rw-r--r--  1 root root    4831 2025-08-06 22:12 media_codecs_google_audio.xml
+-rw-r--r--  1 root root     973 2025-08-06 22:12 media_codecs_google_telephony.xml
+-rw-r--r--  1 root root   14358 2025-08-06 22:12 media_codecs_google_video.xml
+-rw-r--r--  1 root root    6275 2025-08-06 22:12 media_codecs_performance.xml
+-rw-r--r--  1 root root    7629 2025-08-06 22:12 media_codecs_performance_c2.xml
+
 ===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
-picture [] 25 s
-12-29 22:07:38.160   618  5468 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
-12-29 22:07:40.159   618  4175 E FrameDecoder: extractInternal error -110
-12-29 22:07:40.160   618  4175 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 22:07:46.002  4485  5513 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:07:46.006  4485  5513 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:07:46.011  4485  5513 D CCodecBufferChannel: [c2.android.hevc.decoder#849] work failed to complete: 14
-12-29 22:07:46.011  4485  5512 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 22:07:46.012  4485  4510 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: java.lang.IllegalStateException: Pending dequeue output buffer request cancelled
+picture [] 27 s
+12-29 22:16:25.122   624  4736 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
+12-29 22:16:27.098   624  2532 E FrameDecoder: extractInternal error -110
+12-29 22:16:27.103   624  2532 E StagefrightMetadataRetriever: all codecs failed to extract frame.
+12-29 22:16:29.586  4659  4771 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:16:29.593  4659  4771 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 22:16:29.601  4659  4771 D CCodecBufferChannel: [c2.android.hevc.decoder#33] work failed to complete: 14
+12-29 22:16:29.602  4659  4770 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
+12-29 22:16:29.608  4659  4682 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: c2.android.hevc.decoder: java.lang.IllegalStateException: Invalid to call at Released state; only valid in executing state
 tapped True
-5 s 4485 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Download  ·  27 MB
-10 s 4485 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-15 s 4485 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+5 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/4.6 MB of 27 MB
+10 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/4.6 MB of 27 MB
+15 s 4659 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
 on screen: change 0.00, light 195
-12-29 22:07:38.160   618  5466 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#261] work failed to complete: 14
-12-29 22:07:46.012  4485  4510 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: java.lang.IllegalStateException: Pending dequeue output buffer request cancelled
-12-29 22:08:24.526  4485  5599 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#598] work failed to complete: 14
-12-29 22:08:24.573  4485  5402 W vantage : playing stopped, try 1
-12-29 22:08:24.573  4485  5402 W vantage : android.media.MediaCodec$CodecException: Error 0xe
-12-29 22:08:24.762  4485  5603 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#172] work failed to complete: 14
-12-29 22:08:24.766  4485  5402 W vantage : playing stopped, try 2
-12-29 22:08:24.766  4485  5402 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:08:25.795  4485  5607 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#461] work failed to complete: 14
-12-29 22:08:25.798  4485  5402 W vantage : playing stopped, try 3
-12-29 22:08:25.798  4485  5402 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:08:27.330  4485  5614 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#462] work failed to complete: 14
-12-29 22:08:27.334  4485  5402 W vantage : playing stopped, try 4
-12-29 22:08:27.334  4485  5402 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:08:29.364  4485  5619 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#172] work failed to complete: 14
-12-29 22:08:29.367  4485  5402 E vantage : play
-12-29 22:08:29.367  4485  5402 E vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-===== galaxy-z-flip6-ee0fa44b Grey layers 1080 2640 120 hevc 37160667
-picture [] 26 s
-12-29 22:08:42.675   618  5769 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
-12-29 22:08:44.674   618   643 E FrameDecoder: extractInternal error -110
-12-29 22:08:44.675   618   643 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 22:08:57.140  4485  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:08:57.144  4485  5799 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:08:57.149  4485  5799 D CCodecBufferChannel: [c2.android.hevc.decoder#80] work failed to complete: 14
-12-29 22:08:57.149  4485  5798 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 22:08:57.150  4485  4507 W vantage : no picture for galaxy-z-flip6-ee0fa44b: java.io.IOException: java.lang.IllegalStateException: Pending dequeue output buffer request cancelled
-tapped True
-5 s 4485 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
-10 s 4485 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
-15 s 4485 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
-on screen: change 0.00, light 170
-12-29 22:09:18.966  4485  5733 W vantage : playing stopped, try 3
-12-29 22:09:18.966  4485  5733 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:09:20.497  4485  5870 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#656] work failed to complete: 14
-12-29 22:09:20.501  4485  5733 W vantage : playing stopped, try 4
-12-29 22:09:20.501  4485  5733 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
-12-29 22:09:22.530  4485  5874 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#444] work failed to complete: 14
-12-29 22:09:22.534  4485  5733 E vantage : play
-12-29 22:09:22.534  4485  5733 E vantage : android.media.MediaCodec$CodecException: Error 0xe
-12-29 22:09:23.854     0     0 I init    : processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
-12-29 22:09:23.858     0     0 I init    : processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
-12-29 22:09:23.860     0     0 I init    : starting service 'exec 24 (/system/bin/lmkd --reinit)'...
-12-29 22:09:23.886     0     0 I init    : ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 5902
-12-29 22:09:23.734   221   221 I lowmemorykiller: lmkd data connection established
-12-29 22:09:23.778   221   221 I lowmemorykiller: Wakeup counter is reset from 11 to 0
-12-29 22:09:23.778   221   221 I lowmemorykiller: Using psi monitors for memory pressure detection
-12-29 22:09:23.778   221   221 I lowmemorykiller: Properties reinitilized
-12-29 22:09:23.778  5902  5902 I lowmemorykiller: lmkd updated properties successfully
-12-29 22:09:23.778   221   221 I lowmemorykiller: lmkd data connection dropped
-12-29 22:09:23.778   221   221 I lowmemorykiller: closing lmkd data connection
-12-29 22:09:23.943     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5902) exited with status 0 oneshot service took 0.079000 seconds in background
-12-29 22:09:23.946     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 5902) process group...
-12-29 22:09:23.841   665   709 I ActivityManager: Killing 1736:android.process.acore/u0a95 (adj 905): Sync transaction while frozen
-===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
-picture ['3488'] 8 s
-12-29 22:09:41.172   618  6013 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:09:41.192   618  6013 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-tapped True
-5 s 4485 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
-10 s 4485 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
-15 s 4485 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/43 MB of 66 MB
-on screen: change 0.00, light 173
-
-===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
-picture [] 26 s
-12-29 22:10:32.976  4485  6258 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:10:32.987  4485  6258 D CCodecConfig: config failed => CORRUPTED
-12-29 22:10:32.987  4485  6258 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 22:10:33.649  4485  6258 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#159] work failed to complete: 14
-12-29 22:10:33.650  4485  6257 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-tapped False
-5 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
-10 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
-15 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
-on screen: change 0.00, light 80
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #03 pc 000000000005e7f7  /system/lib64/libmedia_jni.so (android_media_MediaExtractor_readSampleData(_JNIEnv*, _jobject*, _jobject*, int)+103) (BuildId: 44b1637f193694d8339bfd9f983aa1ba)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #04 pc 0000000000851114  /system/framework/x86_64/boot-framework.oat (art_jni_trampoline+148) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #05 pc 00000000002097ed  /apex/com.android.art/lib64/libart.so (nterp_helper+3837) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #06 pc 000000000000b742  /data/app/~~Pid2jhtru8A5LZ-NZeecHQ==/app.vantage-V-6ycxcPvmTTK32vqVu8dA==/oat/x86_64/base.vdex (app.vantage.Clip.onInputBufferAvailable+50)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #07 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #08 pc 000000000044b11e  /system/framework/framework.jar (offset 0x9b0000) (android.media.MediaCodec$EventHandler.handleCallback+962)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #09 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #10 pc 000000000044b334  /system/framework/framework.jar (offset 0x9b0000) (android.media.MediaCodec$EventHandler.handleMessage+292)
-12-29 22:10:35.440  6262  6262 F DEBUG   :       #11 pc 00000000004e45f8  /system/framework/x86_64/boot-framework.oat (android.os.Handler.dispatchMessage+152) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #12 pc 000000000051abe5  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loopOnce+1109) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #13 pc 000000000051a6db  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loop+235) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #14 pc 000000000050e6c7  /system/framework/x86_64/boot-framework.oat (android.os.HandlerThread.run+439) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #15 pc 0000000000211e94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #16 pc 00000000004621c5  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #17 pc 00000000008f42ec  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1388) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #18 pc 00000000008f3d78  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 108a321dc93c20580e74b855c407e975)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #19 pc 000000000007ac5f  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+63) (BuildId: fcb82240218d1473de1e3d2137c0be35)
-12-29 22:10:35.441  6262  6262 F DEBUG   :       #20 pc 000000000006d94d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: fcb82240218d1473de1e3d2137c0be35)
-12-29 22:10:35.459   294   294 E tombstoned: Tombstone written to: tombstone_00
-12-29 22:10:35.500   665  1262 I ActivityManager: Process app.vantage (pid 4485) has died: fg  TOP 
-12-29 22:10:35.502   665  1206 I WindowManager: WIN DEATH: Window{3ce6512 u0 app.vantage/app.vantage.Show EXITING}
-12-29 22:10:35.506   665   783 I BootReceiver: Copying /data/tombstones/tombstone_00 to DropBox (SYSTEM_TOMBSTONE)
+12-29 22:16:25.122   624  4734 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#304] work failed to complete: 14
+12-29 22:16:29.608  4659  4682 W vantage : no picture for galaxy-z-flip6-a9afde9b: java.io.IOException: c2.android.hevc.decoder: java.lang.IllegalStateException: Invalid to call at Released state; only valid in executing state
+12-29 22:16:53.802  1829  1829 W TimedProcessReaper: onTrimMemory=40. Killing process to refresh configuration
+12-29 22:16:53.815   669  1924 I ActivityManager: Process com.google.android.googlequicksearchbox:search (pid 1829) has died: cch+5 CEM 
+12-29 22:16:56.461   669   746 I ActivityManager: Killing 3570:com.google.android.settings.intelligence/u0a136 (adj 250): change com.google.android.settings.intelligence
+12-29 22:17:21.195  4659  5049 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#373] work failed to complete: 14
+12-29 22:17:21.236  4659  4680 W vantage : playing stopped, try 1
+12-29 22:17:21.236  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 22:17:21.419  4659  5055 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
+12-29 22:17:21.422  4659  4680 W vantage : playing stopped, try 2
+12-29 22:17:21.422  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 22:17:22.452  4659  5062 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#26] work failed to complete: 14
+12-29 22:17:22.455  4659  4680 W vantage : playing stopped, try 3
+12-29 22:17:22.455  4659  4680 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 22:17:24.059  4659  5083 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
+12-29 22:17:24.060  4659  4680 W vantage : playing stopped, try 4
+12-29 22:17:24.060  4659  4680 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 22:17:26.109  4659  5095 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#922] work failed to complete: 14
+12-29 22:17:26.113  4659  4680 E vantage : play
+12-29 22:17:26.113  4659  4680 E vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
