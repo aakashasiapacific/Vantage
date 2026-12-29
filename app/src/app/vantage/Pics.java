@@ -33,7 +33,7 @@ final class Pics {
     private void work() {
         while (true) {
             final Job j; synchronized (jobs) { while (jobs.isEmpty()) try { jobs.wait(); } catch (InterruptedException e) { return; } j = jobs.pollFirst(); }
-            Object w = j.who.get(); if (w == null || w instanceof Tile && ((Tile)w).item != j.i) continue; Bitmap b = mem.get(j.i.id); if (b == null) try { b = load(j.i); } catch (IOException e) { b = null; } catch (OutOfMemoryError e) { mem.evictAll(); } if (b == null) { synchronized (jobs) { missing.add(j.i.id); } continue; }
+            Object w = j.who.get(); if (w == null || w instanceof Tile && ((Tile)w).item != j.i) continue; Bitmap b = mem.get(j.i.id); if (b == null) try { b = load(j.i); } catch (IOException e) { b = null; android.util.Log.w("vantage", "no picture for " + j.i.id + ": " + e); } catch (OutOfMemoryError e) { mem.evictAll(); } if (b == null) { synchronized (jobs) { missing.add(j.i.id); } continue; }
             mem.put(j.i.id, b); final Bitmap r = b; ui.post(new Runnable() { @Override public void run() { j.g.pic(j.i.id, r); } });
         }
     }
@@ -56,9 +56,13 @@ final class Pics {
     @SuppressWarnings("deprecation") private static void keep(File f, Bitmap b) { File t = new File(f.getPath() + Thread.currentThread().getId() + ".tmp"); FileOutputStream o = null; boolean ok = false; try { o = new FileOutputStream(t); ok = b.compress(Build.VERSION.SDK_INT >= 30 ? Bitmap.CompressFormat.WEBP_LOSSY : Bitmap.CompressFormat.WEBP, 82, o); } catch (IOException e) { /* kept only in memory */ } finally { Net.shut(o); } if (!ok || !t.renameTo(f)) t.delete(); }
     /** One frame of a video at its source: its index and that frame are all that is downloaded. */
     private static Bitmap far(Item i) throws IOException {
-        Cut.Range r = i.packed ? null : new Cut.Range(i.url, i.zipAt, i.zipLen, 1<<16); android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(i.packed ? new Cut.Head(i.url, i.zipAt, i.size) : r); Bitmap b = m.getFrameAtTime(i.packed ? 0 : (long)(i.secs*5e5), android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); if (r != null && r.bad != null) throw r.bad; return b == null ? null : small(b, i.place); } catch (RuntimeException e) { throw r != null && r.bad != null ? r.bad : new IOException("no frame"); } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } if (r != null) r.close(); }
+        long t = i.packed ? 0 : (long)(i.secs*5e5); Cut.Range r = i.packed ? null : new Cut.Range(i.url, i.zipAt, i.zipLen, 1<<16); android.media.MediaDataSource d = i.packed ? new Cut.Head(i.url, i.zipAt, i.size) : r;
+        Bitmap b = quick(d, null, t); if (r != null && r.bad != null) throw r.bad; if (b == null) { b = Still.of(d, null, t); if (r != null && r.bad != null) throw r.bad; } return b == null ? null : small(b, i.place);
     }
-    private static Bitmap frame(File f) { android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { m.setDataSource(f.getPath()); Bitmap b = m.getFrameAtTime(500000, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); return b == null ? null : small(b, .5f); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } } }
+    private static Bitmap frame(File f) { Bitmap b = quick(null, f.getPath(), 500000); if (b == null) try { b = Still.of(null, f.getPath(), 500000); } catch (IOException e) { /* no picture then */ } return b == null ? null : small(b, .5f); }
+    private static Bitmap quick(android.media.MediaDataSource d, String path, long t) {
+        android.media.MediaMetadataRetriever m = new android.media.MediaMetadataRetriever(); try { if (d != null) m.setDataSource(d); else m.setDataSource(path); return m.getFrameAtTime(t, android.media.MediaMetadataRetriever.OPTION_CLOSEST_SYNC); } catch (RuntimeException e) { return null; } finally { try { m.release(); } catch (Exception e) { /* nothing left to do */ } }
+    }
 
     // ---- keeping every preview for browsing with no internet
     List<Item> left(List<Item> all) { ArrayList<Item> l = new ArrayList<Item>(); for (Item i : all) if (i.pictured() && !packed.contains(i.id) && !kept(i.id).exists()) l.add(i); return l; }

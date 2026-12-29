@@ -9,8 +9,9 @@ for k in sys.argv[3].split(','):
         z = re.findall(r'(\d+) \S*' + re.escape(k) + r'\.webp', shell(f"find /data/data/{APP} -name '{k}.webp' -exec stat -c '%s %n' {{}} +")); 
         if z: break
         time.sleep(3)
-    print('picture', z, f'{time.time()-t0:.0f} s', flush=True); print('\n'.join(log(r' vantage |Retriever|FrameDecoder|StagefrightM|CCodec.*(rror|fail)|MediaCodec.*(rror|fail)')[-8:]), flush=True)
+    print('picture', z, f'{time.time()-t0:.0f} s', flush=True); print('\n'.join(log(r' vantage |StagefrightM|FrameDecoder.*(rror|fail)|CCodec.*(rror|fail)|MediaCodec.*(rror|fail)')[-8:]), flush=True)
     if i['z'] > 70e6: continue
     print('tapped', tap('Download', exact=False)); 
-    for n in range(5): time.sleep(5); print(n*5+5, 's', shell(f'pidof {APP}').strip() or 'NOT RUNNING', '/'.join(t for t, d, b, c in nodes() if t)[:120], flush=True)
+    for n in range(3): time.sleep(5); print(n*5+5, 's', shell(f'pidof {APP}').strip() or 'NOT RUNNING', '/'.join(t for t, d, b, c in nodes() if t)[:120], flush=True)
+    tap('Play again', exact=False, wait=1); print('on screen: change %.2f, light %.0f' % moving('one', .4, False)); shell(f"rm -f /data/data/{APP}/files/pics/{k}.webp")
     print('\n'.join(log(r'am_kill|lowmemorykiller|lmkd|has died|Killing|DEBUG|FATAL|libc.*Fatal|tombstone|AndroidRuntime: (FATAL|\\s+at)|goldfish.*(rror|fail)| vantage .*(topped|Exception|play)|am_proc_died|am_finish|WIN DEATH|force-stop|Force stopping')[-22:]), flush=True)

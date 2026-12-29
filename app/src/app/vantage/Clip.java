@@ -45,7 +45,7 @@ final class Clip extends MediaCodec.Callback implements SurfaceTexture.OnFrameAv
         String mime = f.getString(MediaFormat.KEY_MIME), soft = null; Integer fr = f.containsKey(MediaFormat.KEY_FRAME_RATE) ? Integer.valueOf(f.getInteger(MediaFormat.KEY_FRAME_RATE)) : null; if (fr != null) f.setString(MediaFormat.KEY_FRAME_RATE, null);
         for (MediaCodecInfo i : new MediaCodecList(MediaCodecList.REGULAR_CODECS).getCodecInfos()) {
             if (i.isEncoder()) continue; boolean ok = false; for (String t : i.getSupportedTypes()) ok |= t.equalsIgnoreCase(mime); if (!ok) continue; try { if (!i.getCapabilitiesForType(mime).isFormatSupported(f)) continue; } catch (IllegalArgumentException e) { continue; }
-            boolean hw = Build.VERSION.SDK_INT >= 29 ? i.isHardwareAccelerated() : !i.getName().startsWith("OMX.google.") && !i.getName().startsWith("c2.android."); if (hw && plain) continue; if (hw) { decoder = i.getName(); break; } if (soft == null) soft = i.getName();
+            boolean hw = Build.VERSION.SDK_INT >= 29 ? i.isHardwareAccelerated() : !i.getName().startsWith("OMX.google.") && !i.getName().startsWith("c2.android."); if (plain && !Still.own(i.getName())) continue; if (hw) { decoder = i.getName(); break; } if (soft == null) soft = i.getName();
         }
         if (fr != null) f.setInteger(MediaFormat.KEY_FRAME_RATE, fr); if (decoder.isEmpty() && soft != null) decoder = soft + " (software)"; if (decoder.isEmpty()) return MediaCodec.createDecoderByType(mime); return MediaCodec.createByCodecName(decoder.replace(" (software)", ""));
     }
