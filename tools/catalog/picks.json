@@ -8392,25 +8392,6 @@
 "place": 0.5
 },
 {
-"key": "nasa-gl-12b-atmosphere-4k-pair",
-"src": "nasa",
-"title": "Red dwarf and its planet",
-"sub": "Planets",
-"mood": "Space",
-"url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_atmosphere_4K.mp4",
-"w": 3840,
-"h": 2160,
-"s": 28.36,
-"z": 68286843,
-"date": "2024-05-23",
-"credit": "NASA",
-"lic": "Public domain",
-"page": "https://science.nasa.gov/svs/gliese-12-b-an-intriguing-world-sized-between-earth-and-venus/",
-"scene": true,
-"at": 14.0,
-"place": 0.88
-},
-{
 "key": "nasa-gl-12b-cloudy-4k",
 "src": "nasa",
 "title": "A world under cloud",
