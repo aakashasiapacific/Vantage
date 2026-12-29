@@ -99,6 +99,7 @@ def more_stock():
         i = {'id': f"{slug(phone)}-{zlib.crc32(x['key'].encode()):08x}", 't': t, 'b': x['brand'], 'p': phone, 'g': 'Stock', 'u': u, 'zp': x.get('zip') and [x['zip'][0], x['zip'][1], 1 if x['zip'][2] == 8 else 0], 'v': v, 'z': r['z'], 'vz': vz, 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 0 if r['gap'] <= max(1.2, 2.6*r['step']) and x['brand'] != 'Sony' else 2 if once else 1, 'c': r['tones'], 'k': r['colour'], 'm': moods(r, *(E['mood'].get(short(x)) or E['mood'].get(phone) or 'Abstract').split()), 'd': E['date'].get(phone) or DATE.get(phone) or '2020-01-01', 'pg': x['page'], 'x': r['codec']}
         k = pics.get(i['id'])       # a black picture is worse than a frame read from the video
         if k and k['v'] == v != 'frame' and k.get('pic', 99) < 14 and k.get('frame', 0) > k['pic'] + 4: i['v'] = 'frame'; i['vz'] = k['kz'] + box.get('moov', 0) + 131072
+        elif k and i['v'] == 'frame' and k.get('kz'): i['vz'] = k['kz'] + box.get('moov', 0) + 131072
         prints.append((i, r['fp'], r['s'])); made.append(i)
     c = collections.Counter((i['p'], i['t']) for i in items + made); n = collections.Counter()
     for i in sorted(made, key=lambda i: i['id']):
