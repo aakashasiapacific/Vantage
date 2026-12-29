@@ -84,6 +84,32 @@ def commons():
                 rows[x['title']] = {'title': x['title'][5:], 'url': v['url'], 'w': v.get('width'), 'h': v.get('height'), 's': v.get('duration'), 'z': v.get('size'), 'mime': v.get('mime'), 'lic': g('LicenseShortName'), 'by': g('Artist')[:120], 'credit': g('Credit')[:200], 'desc': g('ImageDescription')[:300], 'cats': g('Categories')[:600], 'date': g('DateTimeOriginal')[:20], 'pv': v.get('thumburl'), 'page': v.get('descriptionurl'), 'q': w, 'd': [[k.get('src'), k.get('width'), k.get('height'), k.get('bandwidth'), k.get('type')] for k in v.get('derivatives') or [] if (k.get('height') or 0) >= 1080]}
         save('commons', list(rows.values()))
 
+CATS = 'Time-lapse videos|Drone videos|Aerial videos|Videos of waterfalls|Videos of polar aurora|Videos of clouds|Videos of beaches|Videos of ocean waves|Videos of oceans|Underwater videos|Videos of fish|Videos of jellyfish|Videos of cnidarians|Videos of whales|Videos of snow|Videos of rain|Videos of fog|Videos of thunderstorms|Videos of lightning|Videos of fire|Videos of volcanoes|Videos of volcanic eruptions|Videos of rivers|Videos of lakes|Videos of mountains|Videos of forests|Videos of trees|Videos of flowers|Videos of deserts|Videos of glaciers|Videos of icebergs|Videos of sunsets|Videos of sunrises|Videos of the night|Videos of cityscapes|Videos of cities|Videos of skylines|Videos of fireworks|Videos of the Moon|Videos of the night sky|Videos of lunar eclipses|Videos of solar eclipses|Videos of nature|Videos of landscapes|Videos of weather|Slow motion videos|Videos of water|Videos of geysers|Videos of hot springs|Videos of coral reefs|Videos of aquaria|Videos of bridges at night|CIRA files uploaded by OptimusPrimeBot|NESDIS files uploaded by OptimusPrimeBot|Videos by Giles Laurent|4K videos|8K videos'
+def commons_cats():
+    """The same kind of videos on Wikimedia Commons, found by walking its categories, which works when its search is too busy."""
+    A = 'https://commons.wikimedia.org/w/api.php?format=json&action=query&generator=categorymembers&gcmtype=file|subcat&gcmlimit=60&prop=videoinfo&viprop=url|size|mime|extmetadata|derivatives&viextmetadatafilter=LicenseShortName|Artist|Credit|ImageDescription|Categories|DateTimeOriginal&gcmtitle='
+    skip = re.compile(r'NASA|ESA |ESO|people|politic|protest|sport|music|concert|by year|\bin (19|20)\d\d|\bof (19|20)\d\d|animation|anatomy|microscop|laborator|surgery|war|military|train|rail|bus|car|traffic|aircraft|airport|flight|rocket|launch|dance|theat|festival|church|mosque|temple|museum|cooking|food|insect|spider|bird|dog|cat\b|horse|cattle|monkey|human|explosion|demolition|construction|factory|machine|interview|labels? ', re.I)
+    q, seen, rows, n, t0 = [('Category:' + c, 0) for c in CATS.split('|')], set(), {}, 0, time.time()
+    while q and time.time() - t0 < 5400:
+        c, depth = q.pop(0)
+        if c in seen: continue
+        seen.add(c); more = ''; n += 1
+        for page in range(60 if 'OptimusPrimeBot' in c else 12):
+            s, h, b, u = fetch(A + urllib.parse.quote(c) + more, tries=2); d = json.loads(b) if s == 200 and b[:1] == b'{' else {}
+            if s == 429 or 'error' in d: print('  wait', s, (d.get('error') or {}).get('code'), c, flush=True); time.sleep(20); continue
+            for x in ((d.get('query') or {}).get('pages') or {}).values():
+                if x.get('ns') == 14:
+                    if depth < 3 and x['title'] not in seen and not skip.search(x['title']): q.append((x['title'], depth + 1))
+                    continue
+                v = (x.get('videoinfo') or [{}])[0]; w, hh, secs = v.get('width') or 0, v.get('height') or 0, v.get('duration') or 0; m = v.get('extmetadata') or {}; g = lambda k: re.sub('<[^>]+>', '', html.unescape((m.get(k) or {}).get('value') or '')).strip()
+                if x['title'] in rows or not v.get('url') or 'video' not in str(v.get('mime')) and 'ogg' not in str(v.get('mime')) or secs < 5 or not (w >= 3200 or w >= 1080 and hh >= w*1.6): continue
+                rows[x['title']] = {'title': x['title'][5:], 'url': v['url'].split('?')[0], 'w': w, 'h': hh, 's': secs, 'z': v.get('size'), 'lic': g('LicenseShortName'), 'by': g('Artist')[:120], 'desc': g('ImageDescription')[:300], 'cats': g('Categories')[:400], 'date': g('DateTimeOriginal')[:20], 'page': v.get('descriptionurl'), 'c': c[9:], 'low': next((k['src'].split('?')[0] for k in sorted(v.get('derivatives') or [], key=lambda k: k.get('height') or 0) if '.vp9.webm' in str(k.get('src')) and (k.get('height') or 0) >= 240), None)}
+            k = (d.get('continue') or {}).get('gcmcontinue')
+            if not k: break
+            more = '&gcmcontinue=' + urllib.parse.quote(k)
+        if n % 25 == 0: save('commons_cats', list(rows.values())); print(n, 'categories,', len(q), 'waiting', c, flush=True)
+    save('commons_cats', list(rows.values()))
+
 def archive():
     """Internet Archive: collections of phones' own live wallpapers, each file with a direct address."""
     rows = {}
@@ -104,7 +130,7 @@ def nasa():
             i = x['data'][0]; rows.setdefault(i['nasa_id'], {'id': i['nasa_id'], 'title': i.get('title'), 'date': i.get('date_created', '')[:10], 'center': i.get('center'), 'desc': (i.get('description') or '')[:300], 'files': x['href'], 'pv': next((l['href'] for l in x.get('links') or [] if l['href'].endswith('.jpg')), None), 'q': q})
     save('nasa', list(rows.values()))
 
-JOBS = {'archive': archive, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
+JOBS = {'archive': archive, 'commons_cats': commons_cats, 'binarycores': binarycores, 'apple': apple, 'phwalls': phwalls, 'eso': lambda: djangoplicity('eso', 'https://www.eso.org/public'), 'esawebb': lambda: djangoplicity('esawebb', 'https://esawebb.org'), 'noirlab': lambda: djangoplicity('noirlab', 'https://noirlab.edu/public'), 'commons': commons, 'nasa': nasa}
 with cf.ThreadPoolExecutor(8) as ex:
     fs = {ex.submit(JOBS[k]): k for k in (sys.argv[1:] or JOBS)}
     for f in cf.as_completed(fs):

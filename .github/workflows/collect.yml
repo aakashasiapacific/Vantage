@@ -4,8 +4,8 @@ permissions: { contents: write }
 jobs:
   collect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
-    strategy: { fail-fast: false, matrix: { source: [archive, commons] } }
+    timeout-minutes: 110
+    strategy: { fail-fast: false, matrix: { source: [commons_cats] } }
     steps:
       - uses: actions/checkout@v5
       - run: python3 -u tools/catalog/collect.py ${{ matrix.source }}

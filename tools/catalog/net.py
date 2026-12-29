@@ -2,7 +2,7 @@
 import json, os, ssl, time, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 AGENT = 'VantageCatalog/1.0 (open source wallpaper list; checks links only)'
-PAUSE = {'binarycores.com': 1.5, 'sylvan.apple.com': .3, 'commons.wikimedia.org': .5, 'upload.wikimedia.org': 1.0}
+PAUSE = {'binarycores.com': 1.5, 'sylvan.apple.com': .3, 'commons.wikimedia.org': .3, 'upload.wikimedia.org': 1.0}
 _last = {}
 _plain = ssl.create_default_context()
 _apple = ssl.create_default_context(); _apple.load_verify_locations(os.path.join(HERE, 'apple_root_ca.pem'))   # Apple's own root, for Apple's video server only
