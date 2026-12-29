@@ -9,6 +9,7 @@ def pack(repo, path, u, z):
     s, h, b, v = fetch(u, headers={'Range': 'bytes=0-3'}, timeout=60); z = int(h.get('content-range', '0/0').rpartition('/')[2] or 0) if s == 206 else z
     try: l = zips.videos(u, z) if s == 206 else None
     except Exception as e: l = None; note[u] = f'{type(e).__name__} {e}'[:120]
+    l = [x for x in l if '/._' not in '/' + x[0]] if l else l
     if l is None: note.setdefault(u, f'not readable, {s}'); return
     for n, off, packed, full, m in l: rows.append({'repo': repo, 'path': path, 'name': n, 'url': u, 'z': full, 'zip': [off, packed, m]})
     if l: print('     ', path[-90:], z >> 20, 'MB,', len(l), 'videos', [n[-40:] for n, *_ in l][:4], flush=True)
@@ -41,4 +42,4 @@ for repo in [l.strip() for l in open(args[0]) if '/' in l]:
             elif PACK.search(n): pack(repo, f'release {t}/{n}', u, 0)
     json.dump({'files': rows, 'bad': note}, open(args[1], 'w'), indent=0, ensure_ascii=False)
     if time.time() - t0 > 2400: print('time is up'); break
-from collections import Counter; print(len(rows), 'videos'); [print(' ', n, k) for k, n in sorted(Counter((r['repo'].split('/')[1], r['path'][-110:]) for r in rows).items(), key=str)]
+from collections import Counter; print(len(rows), 'videos'); [print(' ', n, k) for k, n in sorted(Counter((r['repo'].split('/')[-1], r['path'][-110:]) for r in rows).items(), key=str)]
