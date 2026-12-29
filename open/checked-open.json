@@ -9244,6 +9244,222 @@ null,
 ],
 "vz": 19366
 },
+"nasa-12740-ns-merger-4k-update-h264": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012700/a012740/12740_NS_Merger_4k_Update_H264.mp4",
+2.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 267269915,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 42.31,
+"fps": 59.94,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 22.82,
+"tones": "010408,040D17,03080D",
+"luma": 0.031,
+"colour": "black",
+"mix": {},
+"fp": [
+"10a45e2f1f5f0f0f0f07010200000000",
+"d8abdfbf7f3f1f1f0f00000000000000"
+],
+"vz": 5014,
+"n": 20
+},
+"nasa-12740-ns-merger-4k-update-h264-boom": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a012700/a012740/12740_NS_Merger_4k_Update_H264.mp4",
+18.0,
+0.57
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 267269915,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 42.31,
+"fps": 59.94,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 57.9,
+"tones": "626C89,A0C8EB,5D749A",
+"luma": 0.544,
+"colour": "blue",
+"mix": {
+"blue": 0.207
+},
+"fp": [
+"e6ecccd8d0803018446088c000000000",
+"ffdfdcbd9cfcfcfcfcfcfdf72f2f2302"
+],
+"vz": 21924,
+"n": 1.2
+},
+"nasa-13058-pulsar-particle-simulation-2160-blue": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013000/a013058/13058_Pulsar_Particle_Simulation_2160.mp4",
+58.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 548704368,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 173.64,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 12.52,
+"tones": "1C2257,7077BF,1F2559",
+"luma": 0.27,
+"colour": "blue",
+"mix": {
+"blue": 0.253
+},
+"fp": [
+"a4c080c4d0f0f0f0f0f0f8f8f5e9ae51",
+"9cd82061e2f060f0f0f8f0eaf1d7ed42"
+],
+"vz": 33666,
+"n": 12.2
+},
+"nasa-13058-pulsar-particle-simulation-2160-lines": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013000/a013058/13058_Pulsar_Particle_Simulation_2160.mp4",
+28.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 548704368,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 173.64,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 12.43,
+"tones": "1A0F07,423126,1A1008",
+"luma": 0.117,
+"colour": "orange",
+"mix": {
+"orange": 0.051
+},
+"fp": [
+"b4b4f4d6dcf8f0f0f8f0f0c09048f0d0",
+"b4a86af8d5f4f0f0f0f0d060e0a16c5c"
+],
+"vz": 16122,
+"n": 11.7
+},
+"nasa-14892-swind-texture-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014800/a014892/14892_SWind_Texture_4K.mp4",
+1.0,
+0.23
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 25904112,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 20.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 14.52,
+"tones": "E59145,E28441,E38742",
+"luma": 0.615,
+"colour": "orange",
+"mix": {
+"red": 0.016,
+"orange": 0.581,
+"gold": 0.033
+},
+"fp": [
+"8080e0e0e0e0c0c080206060e0a0a060",
+"a0a06060f0f0d050d03060e060e0e020"
+],
+"vz": 13440,
+"n": 18.7
+},
+"nasa-14906-100millionyearoldstar-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014906/14906_100MillionYearOldStar_4k.mp4",
+2.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 187004257,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 30.13,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 28.76,
+"tones": "6C4E1C,E5C14A,5C4418",
+"luma": 0.449,
+"colour": "gold",
+"mix": {
+"orange": 0.177,
+"gold": 0.211
+},
+"fp": [
+"e0f0f0f8cc8898ac6e7c787af0f0f0f0",
+"e0f0f0e0f8e824a630f0f0f4f0f0f0e0"
+],
+"vz": 7870,
+"n": 20
+},
+"nasa-14950-galaxies-flythrough-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014900/a014950/14950_Galaxies_FlyThrough_4k.mp4",
+6.0,
+0.36
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 148685673,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 39.97,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 4.99,
+"tones": "090913,0B0A12,0C0C15",
+"luma": 0.047,
+"colour": "black",
+"mix": {},
+"fp": [
+"a133ba565247ec66662b958ac274bccd",
+"1fd3e44433abccc6cd2ba53a0a04c5c1"
+],
+"vz": 8832,
+"n": 20
+},
 "nasa-a2-flyby-1min-2160p30": {
 "mark": [
 "https://images-assets.nasa.gov/video/a2_flyby_1min_2160p30/a2_flyby_1min_2160p30~orig.mp4",
@@ -9302,6 +9518,165 @@ null,
 "vz": 6370,
 "n": 20
 },
+"nasa-bh-binary-td-sim-4k-final": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014700/a014719/BH_Binary_TD_Sim_4k_Final.mp4",
+8.0,
+0.43
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-changinglookagn-animatedsequence-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014100/a014148/ChangingLookAGN_AnimatedSequence_4k.mp4",
+2.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 262569203,
+"parts": "bytes",
+"w": 3840,
+"h": 2880,
+"s": 60.06,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 5.85,
+"tones": "112D37,817A69,1E323A",
+"luma": 0.271,
+"colour": "blue",
+"mix": {
+"orange": 0.041,
+"gold": 0.014,
+"teal": 0.02,
+"blue": 0.085
+},
+"fp": [
+"a0e3fafa9d89d8d8f8da8d8c82313b27",
+"a0c3f9fa9b88c9f8b8dbed8e8e3f3f2f"
+],
+"vz": 13394,
+"n": 20
+},
+"nasa-earthrise-2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004100/a004129/earthrise_2160p30.mp4",
+72.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 96022969,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 173.5,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 2.66,
+"tones": "000000,101112,8E8981",
+"luma": 0.205,
+"colour": "black",
+"mix": {},
+"fp": [
+"000000000000000000605245041568c1",
+"000000000000000000605045051d2881"
+],
+"vz": 7884,
+"n": 20
+},
+"nasa-filamentlaunch2012-slow-304a-stand-uhd2160-p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004900/a004909/FilamentLaunch2012-Slow_304A_stand-UHD2160_p30.mp4",
+24.0,
+0.23
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 500517068,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 60.03,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 1.74,
+"tones": "320900,852807,3D0D01",
+"luma": 0.147,
+"colour": "orange",
+"mix": {
+"red": 0.122,
+"orange": 0.172
+},
+"fp": [
+"46577f7efefbfbf7f2f0fdf9ff7f7f5a",
+"46577f7ffefbfbf7f3f0fdfdff7f7f5a"
+],
+"vz": 15492,
+"n": 20
+},
+"nasa-gl-12b-atmosphere-4k-pair": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_atmosphere_4K.mp4",
+13.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-gl-12b-atmosphere-4k-world": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_atmosphere_4K.mp4",
+0.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-gl-12b-cloudy-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014500/a014581/Gl_12b_cloudy_4K.mp4",
+0.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 71324885,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 28.36,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 18.51,
+"tones": "1F1B15,A67A53,B98E67",
+"luma": 0.407,
+"colour": "orange",
+"mix": {
+"orange": 0.229
+},
+"fp": [
+"28080484e0cc3d3d4e6696d6d3cbfcbe",
+"44a4f0d2183207458f0f6de4408c3064"
+],
+"vz": 4094,
+"n": 20
+},
 "nasa-gsfc-20191212-m4771-site-flyovers": {
 "mark": [
 "https://images-assets.nasa.gov/video/GSFC_20191212_M4771_site_flyovers/GSFC_20191212_M4771_site_flyovers~orig.mp4",
@@ -9330,6 +9705,38 @@ null,
 ],
 "vz": 31290,
 "n": 20
+},
+"nasa-ia-acc-4k-60fps-h264": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020344/IA_Acc_4k_60fps_h264.mp4",
+0.5,
+0.8
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 14498436,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 16.6,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 28.99,
+"tones": "342B27,A85946,5F2D21",
+"luma": 0.283,
+"colour": "red",
+"mix": {
+"red": 0.166,
+"orange": 0.06
+},
+"fp": [
+"dffce48a133c73a7e6a772962a555b79",
+"0040c0f0c006060602c0e06080000000"
+],
+"vz": 4320,
+"n": 12.2
 },
 "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-109": {
 "mark": [
@@ -10253,7 +10660,7 @@ null,
 "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-409": {
 "mark": [
 "https://images-assets.nasa.gov/video/jsc2022m000172_Earth_in_4K_Expedition_65_Edition/jsc2022m000172_Earth_in_4K_Expedition_65_Edition~orig.mp4",
-404.6,
+406.0,
 0.91
 ],
 "seen": "2026-12-29",
@@ -10267,17 +10674,17 @@ null,
 "codec": "h264",
 "pix": "yuv420p",
 "hdr": false,
-"move": 16.21,
-"tones": "51504E,181914,020202",
-"luma": 0.141,
+"move": 11.46,
+"tones": "575856,1F2018,030303",
+"luma": 0.16,
 "colour": "black",
 "mix": {},
 "fp": [
-"0000044455dfff804229820000000000",
-"a696e6a0000838800000000040080080"
+"4c926402030098000000000000000000",
+"89808200009038600000000000000000"
 ],
-"vz": 7804,
-"n": -0.3
+"vz": 9138,
+"n": 20
 },
 "nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-424": {
 "mark": [
@@ -10587,6 +10994,277 @@ null,
 "0060f8fcfefffffffffffefe7c786000"
 ],
 "vz": 20878,
+"n": 20
+},
+"nasa-moontour-notitle-2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004600/a004619/moontour_notitle_2160p30.mp4",
+132.0,
+0.43
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 666305240,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 279.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 39.92,
+"tones": "3B393A,333333,5C5B5B",
+"luma": 0.264,
+"colour": "grey",
+"mix": {},
+"fp": [
+"95618e074eb8760e1cf8d802831994ec",
+"004040b34c8c733e0f1366e8a8b130e4"
+],
+"vz": 27654,
+"n": 0.7
+},
+"nasa-perilune-2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004791/perilune_2160p30.mp4",
+24.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 53309947,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 60.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 0.91,
+"tones": "000000,000000,000000",
+"luma": 0.0,
+"colour": "black",
+"mix": {},
+"fp": [
+"00000000000000000000000000000000",
+"0000000000828103920a0b80628f80c0"
+],
+"vz": 484,
+"n": 3.7
+},
+"nasa-phases-2026-plain-2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005500/a005587/phases_2026_plain_2160p30.mp4",
+4.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 315145101,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 292.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 25.66,
+"tones": "333230,7F7D77,7E7B76",
+"luma": 0.393,
+"colour": "grey",
+"mix": {},
+"fp": [
+"60c180c4c4c0113170a8b0b0f070f070",
+"00b83f3f2f0f19190e0f07070301e000"
+],
+"vz": 20808,
+"n": 20
+},
+"nasa-sdo-10-year-sun-4k-20mbps-2012": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013600/a013641/SDO_10_Year_Sun_4k_20mbps.mp4",
+530.0,
+0.82
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-sdo-10-year-sun-4k-20mbps-2014": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013600/a013641/SDO_10_Year_Sun_4k_20mbps.mp4",
+1440.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-sdo-10-year-sun-4k-20mbps-2019": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013600/a013641/SDO_10_Year_Sun_4k_20mbps.mp4",
+3460.0,
+0.18
+],
+"seen": "2026-12-29",
+"status": 404,
+"z": 0,
+"parts": ""
+},
+"nasa-solo-ns-2160p60": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020200/a020267/Solo_NS_2160p60.mp4",
+1.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 55792912,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 17.13,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 7.07,
+"tones": "0A0D49,020C39,0D104E",
+"luma": 0.074,
+"colour": "blue",
+"mix": {
+"blue": 0.234
+},
+"fp": [
+"7230f8873609f0329333220bcbf0e4e4",
+"70b0f0872d423e66260c4c13c6f8f464"
+],
+"vz": 6076,
+"n": 15.7
+},
+"nasa-telescopic-plain-202211-2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005033/telescopic_plain_202211_2160p30.mp4",
+22.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 59662281,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 93.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 9.24,
+"tones": "59564F,8D8980,7B7870",
+"luma": 0.451,
+"colour": "grey",
+"mix": {},
+"fp": [
+"10f8fcbcf99395f8f97d7dccc3ccf030",
+"10f8fcfcfbf3fdf9f9fdfdfcfbfcf030"
+],
+"vz": 15514,
+"n": 20
+},
+"nasa-tess-tidal-disruption-animation-no-inset-4k": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013200/a013237/TESS_Tidal_Disruption_Animation_No_Inset_4k.mp4",
+6.0,
+0.72
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 77440585,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 22.32,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 1.28,
+"tones": "271504,261404,251203",
+"luma": 0.093,
+"colour": "orange",
+"mix": {
+"orange": 0.131
+},
+"fp": [
+"1546d47c3809c94d155b1a5942329bb5",
+"3446d6ac38090d8d155b1a5942369bb5"
+],
+"vz": 7632,
+"n": 16.2
+},
+"nasa-uds-candels-fly-3840x2160p30": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a031000/a031035/uds_candels_fly-3840x2160p30.mp4",
+22.0,
+0.5
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 208130434,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 68.33,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 3.37,
+"tones": "010101,020101,020101",
+"luma": 0.007,
+"colour": "black",
+"mix": {},
+"fp": [
+"2029295132206459e84944b5a2c14844",
+"462849153138aea42a4d52941b915642"
+],
+"vz": 6010,
+"n": 20
+},
+"nasa-wdstar-4k-60fps-h264": {
+"mark": [
+"https://assets.science.nasa.gov/content/dam/science/cds/svs/a020000/a020300/a020344/WDStar_4k_60fps_h264.mp4",
+3.0,
+0.74
+],
+"seen": "2026-12-29",
+"status": 200,
+"z": 39128425,
+"parts": "bytes",
+"w": 3840,
+"h": 2160,
+"s": 34.03,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"move": 0.84,
+"tones": "151E23,4E5F67,030406",
+"luma": 0.163,
+"colour": "black",
+"mix": {
+"blue": 0.038
+},
+"fp": [
+"98f8f8f8f8f8f8f8f8f8f8f8d0a08010",
+"d0f0f8f8f8f8f0f8f8f8f8f060a08212"
+],
+"vz": 2846,
 "n": 20
 },
 "noirlab-2-1-meter-timelapse-5-31-22-001-cc": {
