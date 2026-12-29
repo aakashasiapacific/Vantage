@@ -1,11 +1,14 @@
 name: posts about stock live wallpapers
-on: { workflow_dispatch: {} }
+on: { workflow_dispatch: { inputs: { posts: { default: '' } } } }
 permissions: { contents: write }
 jobs:
   look:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
-      - run: mkdir -p out && python3 -u tools/catalog/posts.py out/posts.json
-      - run: tools/catalog/keep.sh "Posts about live wallpapers" out/posts.json
+      - run: mkdir -p out && git fetch -q origin lists && git show FETCH_HEAD:posts.json > out/posts.json
+      - if: inputs.posts != ''
+        run: python3 -u tools/catalog/posts.py out/posts.json && tools/catalog/keep.sh "Posts about live wallpapers" out/posts.json
+      - run: python3 -u tools/catalog/folders.py out/posts.json out/folders.json
+      - run: tools/catalog/keep.sh "Videos in public folders" out/folders.json
