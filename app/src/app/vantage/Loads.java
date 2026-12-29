@@ -30,7 +30,7 @@ final class Loads {
     static int count() { int n = 0; synchronized (live) { for (Load l : live.values()) if (l.state <= RUN) n++; } return n; }
     /** Is part of this one already here from an earlier try? */
     static long begun(Context c, String id) { return new File(Store.dir(c), id + ".part").length(); }
-    static void start(Context c, Item i, String url, boolean cut) { Load l = new Load(); l.item = i; l.url = url; l.cut = cut; l.total = cut ? i.loopSize(url.equals(i.big)) : url.equals(i.big) ? i.bigSize : i.size; start(c, l); }
+    static void start(Context c, Item i, String url, boolean cut) { cut |= i.stream(); Load l = new Load(); l.item = i; l.url = url; l.cut = cut; l.total = cut ? i.loopSize(url.equals(i.big)) : url.equals(i.big) ? i.bigSize : i.size; start(c, l); }
     static void start(final Context any, Load l) {
         final Context c = any.getApplicationContext(); synchronized (live) { Load x = live.get(l.item.id); if (x != null && x.state <= RUN) return; l.done = l.cut ? 0 : begun(c, l.item.id); live.put(l.item.id, l); if (worker == null || !worker.isAlive()) { worker = new Thread("vantage-load") { @Override public void run() { work(c); } }; worker.start(); } live.notifyAll(); }
         tell(l); try { Intent s = new Intent(c, LoadService.class); if (Build.VERSION.SDK_INT >= 26) c.startForegroundService(s); else c.startService(s); } catch (RuntimeException e) { /* not in front: carries on without the notice */ }

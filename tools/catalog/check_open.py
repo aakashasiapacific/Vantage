@@ -3,7 +3,7 @@ Writes OUT/checked-open.json and OUT/p/<id>.webp, the picture shown while browsi
 import concurrent.futures as cf, io, json, os, re, subprocess, sys, time, urllib.parse
 import numpy as np
 from PIL import Image
-from net import HERE, fetch
+from net import HERE, best, fetch
 from check import FF, probe, tls, tones, looks, fingerprint
 out = sys.argv[1]; os.makedirs(out + '/p', exist_ok=True); P = json.load(open(os.path.join(HERE, 'picks.json'))); W, H = 324, 702; STORE = out + '/checked-open.json'; seen = json.load(open(STORE)) if os.path.exists(STORE) else {}
 def grab(u, t, n=1, fps=1):
@@ -17,9 +17,9 @@ def one(x):
     r = {'mark': mark, 'seen': time.strftime('%Y-%m-%d')}; s, h, b, u = fetch(x['url'], 'HEAD'); r['status'] = s; r['z'] = int(h.get('content-length') or 0); r['parts'] = h.get('accept-ranges', ''); seen[k] = r
     if s != 200: return
     try:
-        r.update(probe(x['url']))
+        src, rate = best(x['url']); r.update(probe(src)); r['z'] = int(rate/8*r.get('s', 0)) if rate else r['z']
         if 'bad' in r: return
-        secs = r['s']; at = x.get('at'); at = max(0, min(secs - 8.5, at if at is not None else 12 if secs > 120 else min(6, secs*.1))); fs = grab(x['url'], at, 5, 1)
+        secs = r['s']; at = x.get('at'); at = max(0, min(secs - 8.5, at if at is not None else 12 if secs > 120 else min(6, secs*.1))); fs = grab(src, at, 5, 1)
         if len(fs) < 2: r['bad'] = 'frames would not decode'; return
         a = [tall(i, x.get('place', .5)) for i in fs]; a[1].save(f, quality=74, method=6); m = [np.asarray(i.resize((81, 176), Image.BOX), np.float32) for i in a]; r['move'] = round(float(np.mean([np.abs(p-q).mean() for p, q in zip(m, m[1:])])), 2); r['tones'] = tones(m[1]); r['luma'], r['colour'], r['mix'] = looks(m[1]); r['fp'] = [fingerprint(m[0]), fingerprint(m[-1])]; r['vz'] = os.path.getsize(f)
     except subprocess.TimeoutExpired: r['bad'] = 'too slow to open'

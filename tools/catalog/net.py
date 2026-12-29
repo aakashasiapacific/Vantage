@@ -27,4 +27,11 @@ def fetch(url, method='GET', headers=None, limit=None, tries=3, timeout=40):
             time.sleep(3*(n+1))
 
 def text(url): s, h, b, u = fetch(url); return b.decode('utf-8', 'replace') if s == 200 else ''
+def best(url):
+    """The sharpest version behind a streaming playlist, or the address itself for a plain file. Returns (address, bits per second or 0)."""
+    if '.m3u8' not in url: return url, 0
+    t = text(url).splitlines(); r = []
+    for a, b in zip(t, t[1:]):
+        if a.startswith('#EXT-X-STREAM-INF') and 'RESOLUTION=' in a: w, h = a.split('RESOLUTION=')[1].split(',')[0].split('x'); r.append((int(w)*int(h), int(a.split('AVERAGE-BANDWIDTH=')[-1].split(',')[0]), urllib.parse.urljoin(url, b)))
+    return (max(r)[2], max(r)[1]) if r else (url, 0)
 def js(url): t = text(url); return json.loads(t) if t else None

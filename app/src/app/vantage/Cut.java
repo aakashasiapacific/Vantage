@@ -35,20 +35,33 @@ final class Cut {
         }
         @Override public void close() { map.clear(); }
     }
-    /** Copies len seconds from the key frame nearest to from. Returns the file ending to use. */
-    static String run(String url, File out, float from, float len, On on) throws IOException {
-        Range r = new Range(url); MediaExtractor ex = new MediaExtractor(); MediaMuxer mx = null; boolean going = false;
+    /** Takes len seconds out of a stream: finds its sharpest version, downloads only the pieces it needs, and joins them. */
+    static String pieces(String url, File out, float from, final float len, final On on) throws IOException {
+        String[] l = new String(Net.get(url, 1<<20), "UTF-8").split("\\r?\\n"); String best = null; long most = -1, rate = 0; java.util.regex.Pattern size = java.util.regex.Pattern.compile("RESOLUTION=(\\d+)x(\\d+)"), speed = java.util.regex.Pattern.compile("[:,]BANDWIDTH=(\\d+)");
+        for (int i = 0; i + 1 < l.length; i++) { java.util.regex.Matcher m = size.matcher(l[i]), b = speed.matcher(l[i]); if (l[i].startsWith("#EXT-X-STREAM-INF") && m.find()) { long n = Long.parseLong(m.group(1))*Long.parseLong(m.group(2)); if (n > most) { most = n; best = new java.net.URL(new java.net.URL(url), l[i+1].trim()).toString(); rate = b.find() ? Long.parseLong(b.group(1)) : 0; } } }
+        if (best == null) throw new IOException("no stream"); l = new String(Net.get(best, 4<<20), "UTF-8").split("\\r?\\n"); java.util.ArrayList<String> want = new java.util.ArrayList<String>(); float t = 0, got = 0;
+        for (int i = 0; i < l.length; i++) if (l[i].startsWith("#EXTINF:")) { float s = Float.parseFloat(l[i].substring(8).split(",")[0]); int n = i + 1; while (n < l.length && l[n].startsWith("#")) n++; if (n >= l.length) break; if (t + s > from + .1f && got < len) { want.add(new java.net.URL(new java.net.URL(best), l[n].trim()).toString()); got += s; } t += s; }
+        if (want.isEmpty()) throw new IOException("no pieces"); File tmp = new File(out.getPath() + ".ts"); final long[] sum = {0}; final long all = Math.max(1, (long)(rate/8f*got)); java.io.FileOutputStream o = new java.io.FileOutputStream(tmp);
         try {
-            ex.setDataSource(r); MediaFormat f = Clip.track(ex); if (f == null) throw new IOException("no video"); String mime = f.getString(MediaFormat.KEY_MIME); boolean web = mime.endsWith("vp8") || mime.endsWith("vp9") || mime.endsWith("vp9".toUpperCase(java.util.Locale.ROOT)) || mime.contains("x-vnd.on2");
-            ex.seekTo((long)(from*1e6), MediaExtractor.SEEK_TO_CLOSEST_SYNC); long t0 = ex.getSampleTime(); if (t0 < 0) { ex.seekTo(0, MediaExtractor.SEEK_TO_CLOSEST_SYNC); t0 = Math.max(0, ex.getSampleTime()); }
+            try { byte[] b = new byte[1<<16]; for (String u : want) { for (int k = 0; ; k++) { long at = sum[0]; HttpURLConnection h = null; try { h = Net.open(u, 0, -1); if (h.getResponseCode() != 200) throw new IOException("HTTP " + h.getResponseCode()); long size0 = h.getContentLengthLong(), n0 = 0; InputStream in = h.getInputStream(); int n; while ((n = in.read(b)) > 0) { o.write(b, 0, n); n0 += n; sum[0] += n; if (!on.at(Math.min(.97f, sum[0]/(float)all), sum[0])) return ".mp4"; } if (size0 > 0 && n0 != size0) throw new IOException("cut short"); break; } catch (IOException e) { if (k >= 4) throw e; o.flush(); o.getChannel().truncate(at); o.getChannel().position(at); sum[0] = at; try { Thread.sleep(800L << k); } catch (InterruptedException x) { throw e; } } finally { if (h != null) h.disconnect(); } } } } finally { Net.shut(o); }
+            return run(null, tmp, out, 0, len, new On() { @Override public boolean at(float part, long bytes) { return on.at(1, sum[0]); } });
+        } finally { tmp.delete(); }
+    }
+    /** Copies len seconds from the key frame nearest to from. Returns the file ending to use. */
+    static String run(String url, File out, float from, float len, On on) throws IOException { return url.contains(".m3u8") ? pieces(url, out, from, len, on) : run(new Range(url), null, out, from, len, on); }
+    private static String run(Range r, File file, File out, float from, float len, On on) throws IOException {
+        MediaExtractor ex = new MediaExtractor(); MediaMuxer mx = null; boolean going = false;
+        try {
+            if (r != null) ex.setDataSource(r); else ex.setDataSource(file.getPath()); MediaFormat f = Clip.track(ex); if (f == null) throw new IOException("no video"); String mime = f.getString(MediaFormat.KEY_MIME); boolean web = mime.endsWith("vp8") || mime.endsWith("vp9") || mime.endsWith("vp9".toUpperCase(java.util.Locale.ROOT)) || mime.contains("x-vnd.on2");
+            if (from > 0) ex.seekTo((long)(from*1e6), MediaExtractor.SEEK_TO_CLOSEST_SYNC); long t0 = ex.getSampleTime(); if (t0 < 0) { ex.seekTo(0, MediaExtractor.SEEK_TO_CLOSEST_SYNC); t0 = Math.max(0, ex.getSampleTime()); }
             mx = new MediaMuxer(out.getPath(), web ? MediaMuxer.OutputFormat.MUXER_OUTPUT_WEBM : MediaMuxer.OutputFormat.MUXER_OUTPUT_MPEG_4); int tr = mx.addTrack(f); if (!web && f.containsKey(MediaFormat.KEY_ROTATION)) mx.setOrientationHint(f.getInteger(MediaFormat.KEY_ROTATION)); mx.start(); going = true;
             int max = f.containsKey(MediaFormat.KEY_MAX_INPUT_SIZE) ? Math.max(1<<20, f.getInteger(MediaFormat.KEY_MAX_INPUT_SIZE)) : 8<<20; ByteBuffer b = ByteBuffer.allocateDirect(max); MediaCodec.BufferInfo i = new MediaCodec.BufferInfo(); long end = t0 + (long)(len*1e6); int late = 0, n = 0;
             while (true) {
-                i.size = ex.readSampleData(b, 0); if (r.bad != null) throw r.bad; if (i.size < 0) break; long t = ex.getSampleTime(); if (t >= end) { if (++late > 4 || (ex.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_SYNC) != 0) break; ex.advance(); continue; }
-                if (t >= t0) { i.offset = 0; i.presentationTimeUs = t - t0; i.flags = (ex.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_SYNC) != 0 ? MediaCodec.BUFFER_FLAG_KEY_FRAME : 0; mx.writeSampleData(tr, b, i); n++; if (!on.at((t-t0)/(len*1e6f), r.bytes)) return ".mp4"; } ex.advance();
+                i.size = ex.readSampleData(b, 0); if (r != null && r.bad != null) throw r.bad; if (i.size < 0) break; long t = ex.getSampleTime(); if (t >= end) { if (++late > 4 || (ex.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_SYNC) != 0) break; ex.advance(); continue; }
+                if (t >= t0) { i.offset = 0; i.presentationTimeUs = t - t0; i.flags = (ex.getSampleFlags() & MediaExtractor.SAMPLE_FLAG_SYNC) != 0 ? MediaCodec.BUFFER_FLAG_KEY_FRAME : 0; mx.writeSampleData(tr, b, i); n++; if (!on.at((t-t0)/(len*1e6f), r == null ? 0 : r.bytes)) return ".mp4"; } ex.advance();
             }
             if (n < 10) throw new IOException("too little video"); return web ? ".webm" : ".mp4";
         } catch (IllegalStateException e) { throw new IOException(e); } catch (IllegalArgumentException e) { throw new IOException(e); }
-        finally { ex.release(); if (mx != null) { try { if (going) mx.stop(); } catch (IllegalStateException e) { /* nothing was written */ } mx.release(); } r.close(); }
+        finally { ex.release(); if (mx != null) { try { if (going) mx.stop(); } catch (IllegalStateException e) { /* nothing was written */ } mx.release(); } if (r != null) r.close(); }
     }
 }

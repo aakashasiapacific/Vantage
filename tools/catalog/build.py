@@ -98,7 +98,6 @@ def opened():
         twin = next((k for k in items if k['g'] not in ('Stock', 'Apple TV') and k['id'] in FP and near(FP[k['id']], r['fp']) <= 5), None)
         if twin: drop['Open videos: too much like another one'].append(x['key'] + ' = ' + twin['id']); continue
         FP[x['key']] = r['fp']; i = {'id': x['key'], 't': x['title'], 'b': NAMES[x['src']], 'p': x['sub'], 'g': x['sub'], 'u': x['url'], 'z': r['z'], 'w': r['w'], 'h': r['h'], 's': r['s'], 'f': round(r['fps']), 'l': 1, 'c': r['tones'], 'k': r['colour'], 'm': moods({**r, 'move': None}, *x['mood'].split()), 'd': x['date'], 'by': credit(x['credit']), 'lic': x['lic'], 'pg': x['page'], 'x': r['codec'], 'a': x.get('at'), 'o': x.get('place')}
-        if '.m3u8' in x['url']: i['z'] = x['z']; i['s'] = x['s']
         items.append(i)
     return len(P)
 FP = {}

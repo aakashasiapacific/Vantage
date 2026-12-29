@@ -2,22 +2,22 @@
 import io, json, os, re, subprocess, sys
 from PIL import Image, ImageDraw
 from check import FF, probe, tls
-from net import fetch
+from net import best, fetch
 L, name, out = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3]; os.makedirs(out, exist_ok=True); R = []; info = {}
 def frame(u, t):
     p = subprocess.run([FF, '-v', 'error', *tls(u), '-ss', f'{t:.2f}', '-i', u, '-frames:v', '1', '-vf', 'scale=-2:130:flags=area', '-f', 'image2pipe', '-c:v', 'png', '-'], capture_output=True, timeout=100); return Image.open(io.BytesIO(p.stdout)).convert('RGB') if p.stdout else None
 for x in L:
     try:
-        s, h, b, u = fetch(x['url'], 'HEAD'); i = probe(x['url']); print(x['id'], s, h.get('content-length'), i.get('w'), i.get('h'), i.get('s'), i.get('codec'), i.get('bad', ''), flush=True)
+        s, h, b, u = fetch(x['url'], 'HEAD'); src, rate = best(x['url']); i = probe(src); print(x['id'], s, h.get('content-length'), i.get('w'), i.get('h'), i.get('s'), i.get('codec'), i.get('bad', ''), flush=True)
         if 'bad' in i or i['w'] < 3200 and not (i['h'] > i['w']*1.4 and i['w'] >= 1080): continue
-        z = int(h.get('content-length') or 0); cuts = [0.0]
+        z = int(rate/8*i['s']) if rate else int(h.get('content-length') or 0); cuts = [0.0]
         if i['s'] > 40:
-            low = x['url'].replace('~orig', '~small'); low = low if fetch(low, 'HEAD')[0] == 200 else x['url']
+            low = x['url'].replace('~orig', '~small'); low = low if low != x['url'] and fetch(low, 'HEAD')[0] == 200 else src
             p = subprocess.run([FF, '-v', 'info', *tls(low), '-i', low, '-an', '-vf', "scale=320:-2,select='gt(scene,0.18)',showinfo", '-f', 'null', '-'], capture_output=True, text=True, timeout=1500).stderr; cuts += [float(m) for m in re.findall(r'pts_time:([\d.]+)', p)]
         cuts.append(i['s']); n = 0
         for a, b in zip(cuts, cuts[1:]):
             if b - a < 7.5: continue
-            fs = [frame(x['url'], t) for t in (a + 1, (a+b)/2, b - 1)]; R.append((x, i, z, a, b, [f for f in fs if f])); n += 1
+            fs = [frame(src, t) for t in (a + 1, (a+b)/2, b - 1)]; R.append((x, i, z, a, b, [f for f in fs if f])); n += 1
         print('  ', len(cuts) - 1, 'scenes,', n, 'long enough', flush=True)
     except Exception as e: print('!!', x['id'], type(e).__name__, str(e)[:200], flush=True)
 per = 30

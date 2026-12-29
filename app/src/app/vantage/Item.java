@@ -16,6 +16,8 @@ final class Item {
     static void tones(Item i, String c) { if (c.length() < 20) return; try { for (int n = 0; n < 3; n++) i.tones[n] = 0xFF000000 | Integer.parseInt(c.substring(n*7, n*7+6), 16); } catch (NumberFormatException e) { /* keeps the neutral card */ } }
     boolean own() { return id.startsWith("own-"); }
     boolean site() { return id.startsWith("page-"); }
+    /** A stream in pieces, not one file. */
+    boolean stream() { return url.contains(".m3u8"); }
     boolean stock() { return "Stock".equals(group); }
     boolean wide() { return w > h; }
     /** Is it long and heavy enough to be worth cutting down before it is downloaded? */

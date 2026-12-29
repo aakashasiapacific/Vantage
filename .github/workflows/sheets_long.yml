@@ -5,8 +5,9 @@ jobs:
   look:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { source: [dareful] } }
     steps:
       - uses: actions/checkout@v5
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg
-      - run: python3 -u tools/catalog/sheets_long.py tools/catalog/long_nasa.json nasa sheets
-      - run: tools/catalog/keep.sh "Scenes of long NASA videos" sheets
+      - run: python3 -u tools/catalog/sheets_long.py tools/catalog/long_${{ matrix.source }}.json ${{ matrix.source }} sheets
+      - run: tools/catalog/keep.sh "Scenes, ${{ matrix.source }}" sheets
