@@ -11,7 +11,7 @@ jobs:
       - run: pip install -q numpy pillow imageio-ffmpeg && sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
       - run: |
           mkdir -p lists out && git fetch -q origin lists && git --work-tree=lists checkout FETCH_HEAD -- . && git reset -q
-          python3 tools/catalog/stock_links.py lists /tmp/all.json ${{ inputs.only && format('"{0}"', inputs.only) || '' }} && python3 -c "import json,zlib; a=json.load(open('/tmp/all.json')); json.dump([x for x in a if zlib.crc32(x['key'].encode())%4==${{ matrix.part }}], open('/tmp/part.json','w'))"
+          python3 tools/catalog/stock_links.py lists /tmp/all.json ${{ inputs.only && format('"{0}"', inputs.only) || '' }} && python3 -c "import json,zlib,glob; a=json.load(open('/tmp/all.json')); old={k for p in glob.glob('lists/checked-stock*.json') for k,r in json.load(open(p)).items() if r.get('status') in (200,206) and not r.get('bad','').startswith('sent')}; json.dump([x for x in a if x['key'] not in old and zlib.crc32(x['key'].encode())%4==${{ matrix.part }}], open('/tmp/part.json','w'))"
           cp lists/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json out/ 2>/dev/null || true
       - run: python3 -u tools/catalog/check_stock.py /tmp/part.json out/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json ${{ inputs.minutes }}
       - run: tools/catalog/keep.sh "Stock videos opened, part ${{ matrix.part }}" out/checked-stock${{ inputs.tag }}-${{ matrix.part }}.json
