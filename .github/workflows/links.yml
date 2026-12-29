@@ -7,4 +7,4 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - env: { P: "${{ inputs.pattern }}", U: "${{ inputs.urls }}" }
-        run: if [ "$P" = forge ]; then python3 -u tools/catalog/forge.py $U; else python3 -u tools/catalog/links.py "$P" $U; fi
+        run: if [ "$P" = forge ]; then python3 -u tools/catalog/forge.py /tmp/forge.json $U; else python3 -u tools/catalog/links.py "$P" $U; fi
