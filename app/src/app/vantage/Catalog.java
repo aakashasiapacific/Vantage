@@ -27,7 +27,7 @@ final class Catalog {
     static final int[] SWATCH = {0xFFE5484D, 0xFFF2813A, 0xFFE8B93C, 0xFF4CAF68, 0xFF2FB5AC, 0xFF3D7DF2, 0xFF8B63E6, 0xFFEB7BB3, 0xFF000000, 0xFF8A8A92, 0xFFF4F4F6};
     static final String[] MOODS = {"Dark", "Bright", "Calm", "Lively", "Nature", "Space", "Ocean", "City", "Abstract"};
     /** A page of wallpapers that can't be downloaded from here, or an app with an engine of its own. */
-    static final class Link { String title = "", by = "", note = "", works = "", url = "", label = "", more = "", see = "", date = ""; int count; }
+    static final class Link { String title = "", by = "", note = "", works = "", url = "", label = "", more = "", see = "", date = "", tip = ""; int count; }
 
     final List<Item> all = new ArrayList<Item>(); final Map<String, Item> byId = new HashMap<String, Item>(); final List<Link> sets = new ArrayList<Link>(), engines = new ArrayList<Link>(); String updated = "";
     private static Catalog now;
@@ -45,7 +45,7 @@ final class Catalog {
         for (int i = 0; i < a.length(); i++) { Item x = Item.of(a.getJSONObject(i)); if (!x.id.isEmpty() && x.url.startsWith("https://") && !c.byId.containsKey(x.id)) { c.all.add(x); c.byId.put(x.id, x); } }
         links(o.optJSONArray("sets"), c.sets); links(o.optJSONArray("engines"), c.engines); return c;
     }
-    private static void links(JSONArray a, List<Link> l) { for (int i = 0; a != null && i < a.length(); i++) { JSONObject o = a.optJSONObject(i); Link x = new Link(); x.title = o.optString("t"); x.by = o.optString("b"); x.note = o.optString("n"); x.works = o.optString("w"); x.url = o.optString("u"); x.more = o.optString("u2"); x.label = o.optString("ul", "Open its page"); x.see = o.optString("s"); x.date = o.optString("d"); x.count = o.optInt("c"); if (x.url.startsWith("https://")) l.add(x); } }
+    private static void links(JSONArray a, List<Link> l) { for (int i = 0; a != null && i < a.length(); i++) { JSONObject o = a.optJSONObject(i); Link x = new Link(); x.title = o.optString("t"); x.by = o.optString("b"); x.note = o.optString("n"); x.tip = o.optString("h"); x.works = o.optString("w"); x.url = o.optString("u"); x.more = o.optString("u2"); x.label = o.optString("ul", "Open its page"); x.see = o.optString("s"); x.date = o.optString("d"); x.count = o.optInt("c"); if (x.url.startsWith("https://")) l.add(x); } }
 
     /** Clips the person added or saved from a page. They live beside the list, not in it. */
     void own(Context c) {
