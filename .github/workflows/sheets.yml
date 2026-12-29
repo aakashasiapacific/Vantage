@@ -1,0 +1,13 @@
+name: contact sheets
+on: { push: { paths: ['tools/catalog/sheets.py', 'tools/catalog/open_list.py', '.github/workflows/sheets.yml'] } }
+permissions: { contents: write }
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { source: [eso, noirlab, esawebb] } }
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg && git fetch -q origin lists && git worktree add -q ../lists FETCH_HEAD
+      - run: python3 -u tools/catalog/sheets.py ../lists sheets ${{ matrix.source }}
+      - run: tools/catalog/keep.sh "Contact sheets of open videos, ${{ matrix.source }}" sheets
