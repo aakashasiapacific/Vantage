@@ -1,0 +1,525 @@
+{
+"0.0": {
+"id": "0",
+"title": "002 Northern lights in the night sky over Mývatn in Iceland Video by Giles Laurent",
+"url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/002_Northern_lights_in_the_night_sky_over_M%C3%BDvatn_in_Iceland_Video_by_Giles_Laurent.webm",
+"w": 3840,
+"h": 2160,
+"s": 5.32,
+"z": 99692793,
+"lic": "CC BY-SA 4.0",
+"credit": "Giles Laurent",
+"page": "https://commons.wikimedia.org/wiki/File:002_Northern_lights_in_the_night_sky_over_M%C3%BDvatn_in_Iceland_Video_by_Giles_Laurent.webm",
+"date": "Taken on 27 March 20",
+"fps": 29.97,
+"codec": "vp9",
+"pix": "yuv420p",
+"hdr": false,
+"from": 0.0,
+"to": 5.32
+},
+"files": {
+"0": {
+"w": 3840,
+"h": 2160,
+"s": 5.32,
+"fps": 29.97,
+"codec": "vp9",
+"pix": "yuv420p",
+"hdr": false,
+"n": 1
+},
+"5": {
+"bad": "ad.wikimedia.org/wikipedia/commons/0/03/Aurora_Borealis_and_Perseids_above_Germany_12.08.2024.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"8": {
+"bad": "s://upload.wikimedia.org/wikipedia/commons/2/28/Aurora_Borealis_over_Spruce_Woods%2C_Manitoba.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"10": {
+"bad": "s/d/d2/Aurora_borealis_from_Slovenia_on_2024_October_10-11_-_Polarni_sij_iz_Slovenije_%282%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"13": {
+"bad": "r%27s_day_Aurora_borealis_from_Slovenia_on_2025_January_1_-_Polarni_sij_iz_Slovenije_20250101.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"19": {
+"bad": "t_against_the_backdrop_of_the_Assy-Turgen_Observatory_at_an_altitude_of_2%2C750_m._Kazakhstan.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"31": {
+"bad": "ttps://upload.wikimedia.org/wikipedia/commons/9/94/Imaging_IC_10_over_Kickapoo_Valley_Reserve.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"34": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/8/89/Lunar_eclipse_May_26%2C_2021.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"66": {
+"bad": "oad.wikimedia.org/wikipedia/commons/2/20/2016-10_time-lapse_Chicoutimi_Rivi%C3%A8re_du_Moulin.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"68": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/0/02/2019-04-02_sunrise-belfort.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"70": {
+"bad": "ps://upload.wikimedia.org/wikipedia/commons/c/c0/2021_06_10_Toronto_Eclipse_Sunrise_4k_33333x.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"74": {
+"bad": "rk%2C_Columbus_Circle%2C_Billionaires_Row_and_Hearst_Tower_at_sunrise%2C_New_York_City%2C_USA.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"76": {
+"bad": "s_Vegas_Strip%2C_Nevada%2C_USA_at_sunrise_including_Resort_World%2C_The_Wynn_and_Encore_Hotel.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"78": {
+"bad": "ng%2C_15_Union_Square_West%2C_Bank_of_the_Metropolis%2C_Empire_State_Building%2C_Hudson_Yards.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"92": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/5/5d/February_8_Sunrise_Time-lapse_in_4K.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"96": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/4/48/Leaving_Orebi%C4%87_in_sunrise_072700.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"98": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mt_Washington_Sunrise_-_June_10%2C_2021.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"100": {
+"bad": "pload.wikimedia.org/wikipedia/commons/8/82/Sailing_in_sunrise%2C_Pelje%C5%A1ac_channel_072745.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"102": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/1/14/Second_Glow_%28video%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"104": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sunrise_atLake_Bled.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"112": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/1/1b/2018-04-30_Nuages_au_dessus_de_Belfort.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"114": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/6/65/2018-07-15_Timelapse-nuages-belfort.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"117": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/6/61/Atmospheric_convection_over_New_Braunfels.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"130": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Clouds_above_Japan_-_2019_4_1.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"134": {
+"bad": "/8/88/Earth_from_Orbit-_Rope_Clouds_%28NESDIS_2023-02-02_2023_02_02_RopeClouds_UHD_NO_TEXT%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"136": {
+"bad": "s://upload.wikimedia.org/wikipedia/commons/b/bc/Eclipse_de_Sol_en_Argentina-_Timelapse_4K_UHD.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"148": {
+"bad": "d.wikimedia.org/wikipedia/commons/7/71/Paragliding_through_clouds_in_Blackheath_NSW_Australia.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"156": {
+"bad": "/commons/3/38/Zeitraffer_%E2%80%93_Wolken_%C3%BCber_Hof_%28Saale%29_kommen_und_gehen_20240523.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"158": {
+"bad": "%D0%B5%D0%B3%D0%BA%D0%BE%D1%97_%D1%85%D0%BC%D0%B0%D1%80%D0%B8_%D0%B2_%D0%BD%D0%B5%D0%B1%D1%96.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"161": {
+"bad": "pedia/commons/0/0c/Clouds_Ripple_Over_Lake_Michigan_%28CIRA_2026-04-13_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"167": {
+"bad": "edia/commons/9/99/Gravity_Wave_Clouds_Over_Nebraska_%28CIRA_2025-06-16_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"172": {
+"bad": "commons/c/cf/Ice_and_Clouds_Drift_East_of_Greenland_%28CIRA_2025-03-18_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"178": {
+"bad": "ns/8/8f/Pyrocumulus_Clouds_From_Wildfires_in_Canada_%28CIRA_2025-05-13_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"182": {
+"bad": "s_Clouds_Engulf_low_Elevations_in_Pacific_Northwest_%28CIRA_2024-12-04_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"186": {
+"bad": "ves_in_the_Clouds_off_the_Northern_California_Coast_%28CIRA_2025-07-15_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"189": {
+"bad": "ommons/8/84/%D0%A1%D0%BD%D1%96%D0%B3_%D0%BD%D0%B0_%D1%82%D0%BB%D1%96_%D0%BD%D0%B5%D0%B1%D0%B0.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"191": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cascata_Vitor_01.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"193": {
+"bad": "dia.org/wikipedia/commons/4/4b/Dark_Hollow_upper_falls_Shenandoah_NP_VA_2024-10-11_08-33-31_1.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"195": {
+"bad": ".wikimedia.org/wikipedia/commons/d/d3/Erawan_National_Park_Waterfall_Video_by_Don_Ramey_Logan.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"197": {
+"bad": "oad.wikimedia.org/wikipedia/commons/c/c6/Erawan_Waterfall_Rock_Slide_video_by_Don_Ramey_Logan.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"199": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hukou_Waterfall%2C_Oct_6_2023.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"201": {
+"bad": "oad.wikimedia.org/wikipedia/commons/a/a1/Rhaeadr_Ewynnol%2C_Betws-y-coed_-_waterfall_in_Wales.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"204": {
+"bad": "27%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"206": {
+"bad": "ns/9/95/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%91%D0%B5%D1%80%D0%BD%D0%B8%D0%B9.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"208": {
+"bad": "4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%91%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D1%81%D1%96%D0%BA%D0%B8.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"210": {
+"bad": "/commons/2/25/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%93%D1%80%D0%BE%D1%82%D0%B8.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"212": {
+"bad": "96%D1%87%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%92%D0%B5%D1%80%D1%85%D0%BD%D1%96%D0%B9.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"214": {
+"bad": "4_%D0%9A%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D1%81%D0%B0_%D0%9D%D0%B8%D0%B6%D0%BD%D1%96%D0%B9.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"216": {
+"bad": "ns/b/b9/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%9B%D0%B5%D0%BA%D0%B5%D1%87%D1%96.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"218": {
+"bad": "/commons/2/2b/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%9B%D1%83%D0%B6%D0%BA%D0%B8.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"220": {
+"bad": "/commons/6/68/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%9C%D1%96%D0%BA%D0%B2%D0%B0.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"222": {
+"bad": "%D0%9A%D0%BE%D0%BC%D0%B8%D0%BD%D0%BE%D0%BC_%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D1%96%D0%B9_%282%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"224": {
+"bad": "92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%A0%D1%83%D0%B4%D0%B0%D0%B2%D0%B5%D1%86%D1%8C.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"226": {
+"bad": "BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%A2%D0%B0%CC%81%D1%80%D0%BD%D0%B8%D1%87%D0%B8%D0%BD.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"228": {
+"bad": "ns/4/4b/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%A8%D0%B0%D0%BD%D0%B4%D1%80%D0%B0.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"230": {
+"bad": "9/%D0%92%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%A8%D0%B8%D1%80%D0%BE%D0%BA%D0%B8%D0%B9.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"232": {
+"bad": "81%D0%BF%D0%B0%D0%B4_%D2%90%D0%B5%D0%BB%D0%B5%D1%82%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"234": {
+"bad": "D0%B8_%D0%B1%D1%96%D0%BB%D1%8F_%D1%81._%D0%9A%D1%80%D0%BE%D0%BF%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"236": {
+"bad": "87%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"238": {
+"bad": "BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4_%D0%B2_%D1%81._%D0%AF%D0%B2%D0%BE%D1%80%D1%96%D0%B2_01.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"241": {
+"bad": "oad.wikimedia.org/wikipedia/commons/8/80/Aerial_imagery_of_fjords_and_rivers_in_Arctic_Norway.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"245": {
+"bad": "it-_von_K%C3%A1rm%C3%A1n_Vortices_%28NESDIS_2021-05-13_2021_05_13_vonKarmanVortices_NoText%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"259": {
+"bad": "tps://upload.wikimedia.org/wikipedia/commons/e/eb/Sonoma_Creek_-_Decmber_2022_-_Sarah_Stierch.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"266": {
+"bad": "eautiful_Mid-Latitude_Cyclone_off_New_England_Coast_%28CIRA_2024-10-17_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"274": {
+"bad": "y_Waves_Dazzle_Over_Pennsylvania%2C_Maryland%2C_and_Virginia_%28CIRA_2026-02-12_-_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"276": {
+"bad": "pedia/commons/b/b6/Gravity_Waves_Mesmerize_Over_Pennsylvania_%28CIRA_2025-11-12_-_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"280": {
+"bad": "edia/commons/b/ba/Hurricane_Milton_Strengthens_to_Category_5_%28CIRA_2024-10-07_-_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"283": {
+"bad": "s/0/0c/Lake_Manly_Slowly_Evaporates_in_Death_Valley_%28CIRA_2026-03-24_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"287": {
+"bad": "edia.org/wikipedia/commons/4/40/Oregon_Coast_Odyssey-_FPV_Drone_Captures_Stunning_Ocean_Views.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"295": {
+"bad": "howers_and_Storms_Bring_Flooding_Risk_to_California_%28CIRA_2024-02-19_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"298": {
+"bad": "rstorms_Bring_Wind_and_Rain_to_the_South_Central_US_%28CIRA_2024-06-04_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"300": {
+"bad": "820251013070021-20251021060021_g19_abi_fd_geocolor_CIRA_2025-10-21-prelude_labels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"307": {
+"bad": "ad.wikimedia.org/wikipedia/commons/8/8d/Wind_on_water_at_%E9%AB%98%E7%BE%8E%E6%BF%95%E5%9C%B0.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"314": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/c/c0/K%C3%BChlungsborn_Strand_lub_2025-02-14.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"316": {
+"bad": "/upload.wikimedia.org/wikipedia/commons/f/f1/Naturschutzgebiet_Riedensee_lub_2025-02-14_mov02.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"319": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Diving_in_Piran_Slovenia.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"322": {
+"bad": "//upload.wikimedia.org/wikipedia/commons/4/4d/Jellyfish_at_Monterey_Bay_Aquarium_2_2024-01-11.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"324": {
+"bad": "//upload.wikimedia.org/wikipedia/commons/4/4f/Jellyfish_at_Monterey_Bay_Aquarium_4_2024-01-11.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"326": {
+"bad": "//upload.wikimedia.org/wikipedia/commons/1/12/Jellyfish_at_Monterey_Bay_Aquarium_6_2024-01-11.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"328": {
+"bad": "//upload.wikimedia.org/wikipedia/commons/7/7b/Jellyfish_at_Monterey_Bay_Aquarium_9_2024-01-11.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"330": {
+"bad": "rg/wikipedia/commons/f/fe/032_Humpback_whale_lobtailing_in_slow_motion_Video_by_Giles_Laurent.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"332": {
+"bad": "mpback_whales_%28Megaptera_novaeangliae%29_near_Cape_Solander%2C_New_South_Wales%2C_Australia.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"334": {
+"bad": "mpback_Whale_by_Drone_Clovelly_and_Coogee_beaches%2C_Sydney%2C_Australia%2C_August_21%2C_2020.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"336": {
+"bad": "32/Humpback_whales_off_The_Shallows_and_Bass_Point_Quarry%2C_Shellharbour%2C_NSW%2C_Australia.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"339": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ross_Ice_Shelf%2C_Antarctica_2.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"341": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/2/24/Sharks_Cove_Catalina_by_Don_Ramey_Logan.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"345": {
+"bad": "ia/commons/7/7a/027_Lighting_And_Blowing_Of_A_Candle_%28Slow_Motion%29_Video_By_Giles_Laurent.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"371": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Beryl_spring_20190715_135607_VID.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"399": {
+"bad": "/e4/Asymmetric_Convection_in_Tropical_Storm_Melissa_%28CIRA_2025-10-24_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"401": {
+"bad": "ommons/9/93/Bubbling_Convection_Within_Tropical_Cyclone_Fina_%28CIRA_2025-11-19_-_nolabels%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"403": {
+"bad": "/1e/Bubbling_Convection_Within_Tropical_Storm_Simon_%28CIRA_2026-10-08_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"405": {
+"bad": "4/Convection_Bubbles_Around_Tropical_Depression_Two_%28CIRA_2026-07-20_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"409": {
+"bad": "edible_Sunrise-to-Sunset_View_of_Helene_Slowly_Strengthening_%28CIRA_2024-09-25_-_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"412": {
+"bad": "edia/commons/6/62/Morning_Convection_Within_Flossie_%28CIRA_2025-06-30_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"414": {
+"bad": "/dd/Morning_Light_Shines_Upon_Tropical_Storm_Imelda_%28CIRA_2025-09-29_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"416": {
+"bad": "/0/07/Outflow_Boundary_Marches_Through_Southern_U_S_%28CIRA_2026-04-24_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"419": {
+"bad": "/7e/Sunrise_on_Imelda%E2%80%99s_Bubbling_Convection_%28CIRA_2025-10-01_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"421": {
+"bad": "mons/8/87/Thunderstorms_Bubble_Up_in_the_Central_US_%28CIRA_2026-03-04_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"425": {
+"bad": "mmons/1/15/Tropical_Storm_Isaias_Churns_in_the_Gulf_%28CIRA_2026-10-07_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"430": {
+"bad": "tery_Park%2C_Freedom_Tower%2C_Wall_Street%2C_The_Oculus%2C_West_Side_Highway_and_Hudson_River.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"432": {
+"bad": "e_Garden%2C_Pennsylvania_Station%2C_Midtown_and_Hudson_Yards%2C_New_York_City%2C_USA_at_night.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"434": {
+"bad": "udson_Yards_and_Midtown_Westside_Port_Authority_Bus_Terminal_in_New_York_City%2C_USA_at_night.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"436": {
+"bad": "ons/6/60/Aerial_views_of_Washington_Square_Park%2C_Manhattan%2C_New_York_City%2C_USA_at_night.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"451": {
+"bad": "ommons/f/f0/Cottonwood_Fire_Burns_Brightly_at_Night_%28CIRA_2026-06-24_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"459": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ljubljana_city_by_night_%284k%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"466": {
+"bad": "ia/commons/1/12/Park_Fire_Explodes_During_the_Night_%28CIRA_2024-07-25_-_nolabels_portrait%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"471": {
+"bad": "org/wikipedia/commons/3/3a/Ski_jumping_hill%2C_Innsbruck_seen_by_night_from_the_city_210558_1.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"479": {
+"bad": "mons/5/53/007_Volcano_eruption_of_Litli-Hr%C3%BAtur_in_Iceland_in_2023_Video_by_Giles_Laurent.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"485": {
+"bad": "wydd%2C_Ceredigion_gyda_dron_ym_Mehefin_2024_-_drone_view_of_Ceinewydd%2C_Ceredigion%2C_Wales.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"487": {
+"bad": "oad.wikimedia.org/wikipedia/commons/c/ce/Charlotte%2C_North_Carolina_Night_Drone_Footage_2019.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"489": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Drone_flyover_video_of_Mount_Atago.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"491": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Drone_flyover_video_of_Mount_Maya.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"493": {
+"bad": "org/wikipedia/commons/4/44/Drone_flyover_video_of_the_Haneji_Inland_Sea%2C_Okinawa_Prefecture.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"495": {
+"bad": "oad.wikimedia.org/wikipedia/commons/b/b3/EVERY_ANGLE_OF_DOWNTOWN_CHICAGO_CAPTURED_BY_DRONE%21.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"511": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/7/72/Landwasserviadukt%2C_aerial_video.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"513": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Piz_Ela%2C_aerial_video.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"524": {
+"bad": "media.org/wikipedia/commons/a/a8/Solis_Viaduct%2C_Schinschlucht_and_Solis_dam%2C_aerial_video.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"526": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Stockholm_epic_morning_drone_flight.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"528": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/d/de/Venice_Beach_4K_Drone_in_Los_Angeles_CA.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"533": {
+"bad": "oad.wikimedia.org/wikipedia/commons/2/21/Aerial_views_of_Bells_Beach%2C_Victoria%2C_Australia.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"535": {
+"bad": "https://upload.wikimedia.org/wikipedia/commons/4/42/Aquitaine_coast_072205.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"544": {
+"bad": "ons/4/4e/Earth_from_Orbit-_Every_Day_is_Earth_Day_for_NOAA_Satellites_%28NESDIS_2021-04-22%29.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"548": {
+"bad": "/upload.wikimedia.org/wikipedia/commons/a/aa/Earth_from_Space_-_unannotated_version_ESA503314.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+},
+"716": {
+"bad": "//upload.wikimedia.org/wikipedia/commons/a/a3/Waldbaum_und_Naturger%C3%A4usche_20250321_C1204.webm: Server returned 4XX Client Error, but not one of 40{0,1,3,4}",
+"n": 0
+}
+}
+}
