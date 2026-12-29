@@ -1,29 +1,104 @@
-PASS opens TotalTime: 4696
-PASS home lists brands Wallpapers, Samsung, OPPO, Xiaomi, OnePlus, vivo, New, See all, Browse with no internet, Save the 180 previews that aren't in the app, about 11 MB. This line then goes away., Interactive, 14 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and m
+PASS opens TotalTime: 2755
+PASS home lists brands Wallpapers, Samsung, OPPO, Xiaomi, OnePlus, vivo, New, See all, Browse with no internet, Save the 467 previews that aren't in the app, about 28 MB. This line then goes away., Interactive, 14 wallpapers with an engine of their own, Pixel New Horizons, ColorOS Hawa Mahal, Xiaomi Super Wallpapers and m
 FAIL browse shows every wallpaper 
-PASS scrolls the full list to its end 60 flings, 299 frames, median 150 ms, 90% 200 ms, 99% 300 ms
+PASS scrolls the full list to its end 60 flings, 311 frames, median 150 ms, 90% 200 ms, 99% 250 ms
 PASS nothing crashed while scrolling 
-memory after scrolling 76 MB
-PASS search finds nebulae ['94 wallpapers']
+memory after scrolling 68 MB
+PASS search finds nebulae ['133 wallpapers']
 PASS interactive list 
-FAIL interactive page 
+PASS interactive page 
 PASS stock: downloads "Samsung Galaxy S25 Edge live wallpaper 2" 3 s
-PASS stock: plays and moves change 7.18, light 172
-FAIL stock_once: downloads "Blue and violet galaxy swirl live 3" no button: Samsung Galaxy S25 Edge live wallpaper 2 / Samsung Galaxy S25 Edge / 1440 × 3120  ·  12 s  ·  5.6 MB / Set wallpaper
-FAIL stock_webm: downloads "Violet glass ribbon" no button: Samsung Galaxy S25 Edge live wallpaper 2 / Samsung Galaxy S25 Edge / 1440 × 3120  ·  12 s  ·  5.6 MB / Set wallpaper
-FAIL apple: downloads "Dubai" no button: Samsung Galaxy S25 Edge live wallpaper 2 / Samsung Galaxy S25 Edge / 1440 × 3120  ·  12 s  ·  5.6 MB / Set wallpaper
-FAIL webb: downloads "Red heart of NGC 602" no button: Samsung Galaxy S25 Edge live wallpaper 2 / Samsung Galaxy S25 Edge / 1440 × 3120  ·  12 s  ·  5.6 MB / Set wallpaper
-FAIL eso: downloads "Golden star" no button: Samsung Galaxy S25 Edge live wallpaper 2 / Samsung Galaxy S25 Edge / 1440 × 3120  ·  12 s  ·  5.6 MB / Set wallpaper
-SKIP noirlab none in the list
-SKIP stream none in the list
-total 5476
--rw------- 1 u0_a216 u0_a216 5600180 2026-12-29 15:36 s-bc-live-2178-20261014-2-live-mp4.mp4
+PASS stock: plays and moves change 8.19, light 172
+PASS stock_once: downloads "Blue and violet galaxy swirl live 3" 3 s
+PASS stock_once: plays and moves change 6.05, light 49
+PASS stock_webm: downloads "Violet glass ribbon" 3 s
+PASS stock_webm: plays and moves change 3.75, light 189
+PASS apple: downloads "Dubai" 2 s
+FAIL apple: plays and moves change 0.00, light 80
+PASS webb: downloads "Red heart of NGC 602" 9 s
+PASS webb: plays and moves change 104.33, light 104
+PASS eso: downloads "Golden star" 10 s
+PASS eso: plays and moves change 10.64, light 165
+PASS noirlab: downloads "Moonrise over Tucson" 5 s
+PASS noirlab: plays and moves change 9.13, light 80
+PASS stream: downloads "Lone island" 9 s
+PASS stream: plays and moves change 1.37, light 128
+PASS scene: downloads "Blue Earth over black" 8 s
+PASS scene: plays and moves change 24.69, light 129
+total 142728
+-rw------- 1 u0_a216 u0_a216  5743814 2026-12-29 15:50 apple-9680b8eb.mp4
+-rw------- 1 u0_a216 u0_a216 22656282 2026-12-29 15:53 dareful-chinamans-hat-ocean.mp4
+-rw------- 1 u0_a216 u0_a216 26555811 2026-12-29 15:51 esawebb-potm2612a.mp4
+-rw------- 1 u0_a216 u0_a216 40439028 2026-12-29 15:52 eso-eso2616c.mp4
+-rw------- 1 u0_a216 u0_a216 19134239 2026-12-29 15:54 nasa-jsc2022m000172-earth-in-4k-expedition-65-edition-34.mp4
+-rw------- 1 u0_a216 u0_a216 20839459 2026-12-29 15:52 noirlab-tucson-moonrise-tl-cc.mp4
+-rw------- 1 u0_a216 u0_a216  5600180 2026-12-29 15:49 s-bc-live-2178-20261014-2-live-mp4.mp4
+-rw------- 1 u0_a216 u0_a216  1535763 2026-12-29 15:50 s-galaxy-s26-violet-glass-ribbon-live-webm.webm
+-rw------- 1 u0_a216 u0_a216  3573631 2026-12-29 15:50 s-oneplus-16-3-live-mp4.mp4
 
-FAIL carries on after the connection breaks 0 MB, cut at 0 MB, then 0 MB
-FAIL carries on after the app was closed 0 MB, then 0 MB
-FAIL the resumed file is whole 0 of 114582602
+FAIL loops without a black or frozen moment darkest 0.0, still 1 of 13
+PASS carries on after the connection breaks 30 MB, cut at 31 MB, then 102 MB
+PASS carries on after the app was closed 102 MB, then finished
+PASS the resumed file is whole 114582602 of 114582602
+system picker: Navigate up | Preview | Settings… | Vantage | Set wallpaper
+PASS Android runs it as the wallpaper 
+PASS moves on the home screen change 17.30, light 131
+PASS its decoder is let go when hidden 0 left
+PASS comes back and moves change 14.58
+PASS moves on the lock screen change 26.35, light 113
+PASS plays once on unlock, then stays still change 25.438, later 0.000, decoders 0
+FAIL changes to the next favourite on a new day <string name="home">esawebb-potm2612a
 PASS opens at monitor size 
 PASS nothing crashed 
+--------- beginning of main
+12-29 15:50:53.531  3073  6142 E vantage : play
+12-29 15:50:53.531  3073  6142 E vantage : java.lang.IllegalStateException: Invalid to call at Released state; only valid in Executing states
+12-29 15:50:53.531  3073  6142 E vantage : 
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.media.MediaCodec.getBuffer(Native Method)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.media.MediaCodec.getInputBuffer(MediaCodec.java:4812)
+12-29 15:50:53.531  3073  6142 E vantage : 	at app.vantage.Clip.onInputBufferAvailable(Clip.java:57)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.media.MediaCodec$EventHandler.handleCallback(MediaCodec.java:1946)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.media.MediaCodec$EventHandler.handleMessage(MediaCodec.java:1874)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.os.Looper.loopOnce(Looper.java:248)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 15:50:53.531  3073  6142 E vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 15:50:53.533  3073  6142 E vantage : play
+12-29 15:50:53.533  3073  6142 E vantage : java.lang.IllegalStateException: Invalid to call at Released state; only valid in Executing states
+12-29 15:50:53.533  3073  6142 E vantage : 
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.media.MediaCodec.getBuffer(Native Method)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.media.MediaCodec.getInputBuffer(MediaCodec.java:4812)
+12-29 15:50:53.533  3073  6142 E vantage : 	at app.vantage.Clip.onInputBufferAvailable(Clip.java:57)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.media.MediaCodec$EventHandler.handleCallback(MediaCodec.java:1946)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.media.MediaCodec$EventHandler.handleMessage(MediaCodec.java:1874)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.os.Looper.loopOnce(Looper.java:248)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 15:50:53.533  3073  6142 E vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 15:50:53.543  3073  6142 E vantage : play
+12-29 15:50:53.543  3073  6142 E vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 16:00:28.701  3073  7327 W vantage : load esawebb-weic2624a
+12-29 16:00:28.701  3073  7327 W vantage : java.net.SocketException: Software caused connection abort
+12-29 16:00:28.701  3073  7327 W vantage : 	at java.net.SocketInputStream.socketRead0(Native Method)
+12-29 16:00:28.701  3073  7327 W vantage : 	at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+12-29 16:00:28.701  3073  7327 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:173)
+12-29 16:00:28.701  3073  7327 W vantage : 	at java.net.SocketInputStream.read(SocketInputStream.java:143)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readFromSocket(ConscryptEngineSocket.java:994)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:958)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.readUntilDataAvailable(ConscryptEngineSocket.java:873)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.read(ConscryptEngineSocket.java:846)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.okhttp.okio.Okio$2.read(Okio.java:138)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.okhttp.okio.AsyncTimeout$2.read(AsyncTimeout.java:213)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.okhttp.okio.RealBufferedSource.read(RealBufferedSource.java:51)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.okhttp.internal.http.Http1xStream$FixedLengthSource.read(Http1xStream.java:395)
+12-29 16:00:28.701  3073  7327 W vantage : 	at com.android.okhttp.okio.RealBufferedSource$1.read(RealBufferedSource.java:372)
+12-29 16:00:28.701  3073  7327 W vantage : 	at java.io.InputStream.read(InputStream.java:218)
+12-29 16:00:28.701  3073  7327 W vantage : 	at app.vantage.Loads.fetch(Loads.java:66)
+12-29 16:00:28.701  3073  7327 W vantage : 	at app.vantage.Loads.work(Loads.java:45)
+12-29 16:00:28.701  3073  7327 W vantage : 	at app.vantage.Loads.access$000(Loads.java:22)
+12-29 16:00:28.701  3073  7327 W vantage : 	at app.vantage.Loads$1.run(Loads.java:35)
+12-29 16:00:30.202  3073  7327 W vantage : load esawebb-weic2624a
+12-29 16:00:33.204  3073  7327 W vantage : load esawebb-weic2624a
 
 
-FAILED: browse shows every wallpaper; interactive page; stock_once: downloads "Blue and violet galaxy swirl live 3"; stock_webm: downloads "Violet glass ribbon"; apple: downloads "Dubai"; webb: downloads "Red heart of NGC 602"; eso: downloads "Golden star"; carries on after the connection breaks; carries on after the app was closed; the resumed file is whole
+FAILED: browse shows every wallpaper; apple: plays and moves; loops without a black or frozen moment; changes to the next favourite on a new day
