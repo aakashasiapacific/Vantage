@@ -1,156 +1,213 @@
 ===== galaxy-s24-f639a6ea Black gem 1440 3120 120 hevc 162631431
-picture [] 103 s
-12-29 19:18:23.580   672  1042 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10216 package app.vantage isStopped false
-12-29 19:18:23.607  4616  4616 I app.vantage: AssetManager2(0x76bdfd6121d8) locale list changing from [] to [en-US]
-12-29 19:18:23.814   672   699 V WindowManager: Sent Transition (#12) createdAt=12-29 19:18:23.227 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0
-12-29 19:18:23.814   672   699 V WindowManager:         {WCT{RemoteToken{971157d Task{58151e4 #8 type=standard A=10216:app.vantage}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xb4a9127 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) epz=Point(1080, 2340
-12-29 19:18:23.889   672  2228 D CoreBackPreview: Window{f641217 u0 app.vantage/app.vantage.Show}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f9097a5, mPriority=0, mIsAnimationCallback=false, mOve
-12-29 19:18:24.985   622  1166 E StagefrightMetadataRetriever: Failed to instantiate a MediaExtractor.
-12-29 19:18:25.306   672   699 I ActivityTaskManager: Displayed app.vantage/.Show for user 0: +2s85ms
-12-29 19:18:25.639   672   806 I ImeTracker: app.vantage:1fe581f1: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
-12-29 19:18:25.656  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=app.vantage, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=fals
-12-29 19:18:25.693   672  1920 W PackageConfigPersister: App-specific configuration not found for packageName: app.vantage and userId: 0
-12-29 19:18:25.833  4616  4616 I ImeTracker: app.vantage:1fe581f1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
-12-29 19:18:26.254   672   694 D CoreBackPreview: Window{13f1203 u0 Splash Screen app.vantage EXITING}: Setting back callback null
-12-29 19:18:54.526  3578  3802 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=99 ]
-12-29 19:18:54.545  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.559  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.564  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.566  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.588  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.604  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:54.624  3578  4776 I BugleRcsEngine: Manually entered MSISDN is: redacted-pii:sim_id[null] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:56.293  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:56.297  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:56.311  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-12-29 19:18:56.312  3578  3802 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=99 ]
-12-29 19:18:56.316  3578  4776 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=141 ]
-===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
-picture [] 102 s
-12-29 19:20:11.085   622  5225 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 1
-12-29 19:20:11.085   622  5225 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 2
-12-29 19:20:11.085   622  1166 D FrameDecoder: QueueLinearBlock: index=1 size=26549 ts=1791666 us flags=4
-12-29 19:20:11.085   622  5225 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 3
-12-29 19:20:11.107   622  5223 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#80] work failed to complete: 14
-12-29 19:20:11.107   622  5222 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
-12-29 19:20:11.108   622  5225 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
-12-29 19:20:13.086   622  1166 E FrameDecoder: extractInternalUsingBlockModel timed out waiting for handleOutputBufferAsync() to complete.
-12-29 19:20:13.086   622  1166 E FrameDecoder: extractInternal error -110
-12-29 19:20:13.088   622  1166 E StagefrightMetadataRetriever: all codecs failed to extract frame.
-12-29 19:20:13.088   622  1166 E MetadataRetrieverClient: failed to capture a video frame
-12-29 19:20:13.088  4616  4645 E MediaMetadataRetrieverJNI: getFrameAtTime: videoFrame is a NULL pointer
-12-29 19:20:28.442  3578  5254 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=142 ]
-12-29 19:20:28.462  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.470  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.472  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.474  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.491  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.503  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:28.512  3578  5260 I BugleRcsEngine: Manually entered MSISDN is: redacted-pii:sim_id[null] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:29.591  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:29.594  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:29.601  3578  5259 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=144 ]
-12-29 19:20:29.608  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
-12-29 19:20:29.610  3578  5260 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=145 ]
+picture [] 27 s
+12-29 19:29:29.578  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.583  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.587  3720  4762 I BugleRcsEngine: Manually entered MSISDN is: redacted-pii:sim_id[null] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.767  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.769  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.775  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+12-29 19:29:29.777  3720  3905 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=68 ]
+12-29 19:29:29.782  3720  4762 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=138 ]
+===== galaxy-s24-84ef8af2 Yellow gem 1440 3120 120 hevc 163329014
+picture [] 26 s
+12-29 19:30:01.651  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:01.665  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:01.675  3720  4897 I BugleRcsEngine: Manually entered MSISDN is: redacted-pii:sim_id[null] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:02.037  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:02.039  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:02.046  3720  3938 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=77 ]
+12-29 19:30:02.052  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+12-29 19:30:02.053  3720  4897 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=139 ]
+===== zenfone-9-081d456a Pink loops 2400 2400 60 h264 22260178
+picture ['23482'] 5 s
+12-29 19:30:16.498   618  5261 D FrameDecoder:   int32_t height = 2400
+12-29 19:30:16.498   618  5261 D FrameDecoder:   int32_t max-height = 2400
+12-29 19:30:16.498   618  5261 D FrameDecoder:   int32_t max-width = 2400
+12-29 19:30:16.498   618  5261 D FrameDecoder:   string mime = "video/raw"
+12-29 19:30:16.498   618  5261 D FrameDecoder:   int32_t android._dataspace = 260
+12-29 19:30:16.498   618  5261 D FrameDecoder:   int32_t color-format = 2135033992
+12-29 19:30:16.498   618  5261 D FrameDecoder: }
+12-29 19:30:16.523   618  5261 D FrameDecoder: updating stride = 2432
 tapped True
-5 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-10 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-15 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-20 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-25 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-30 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-35 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-40 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-45 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-50 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-55 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-60 s 4616 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
-12-29 19:22:25.900  5656  5656 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:22:25.903  5656  5656 I AndroidRuntime: Using default boot image
-12-29 19:22:25.903  5656  5656 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:22:25.977  5656  5656 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:22:26.998  5656  5656 D AndroidRuntime: Shutting down VM
-12-29 19:22:32.899  5674  5674 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:22:32.901  5674  5674 I AndroidRuntime: Using default boot image
-12-29 19:22:32.901  5674  5674 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:22:32.976  5674  5674 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:22:34.005  5674  5674 D AndroidRuntime: Shutting down VM
-12-29 19:22:39.908  5725  5725 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:22:39.910  5725  5725 I AndroidRuntime: Using default boot image
-12-29 19:22:39.910  5725  5725 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:22:39.982  5725  5725 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:22:41.003  5725  5725 D AndroidRuntime: Shutting down VM
-12-29 19:22:46.906  5744  5744 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:22:46.909  5744  5744 I AndroidRuntime: Using default boot image
-12-29 19:22:46.909  5744  5744 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:22:46.982  5744  5744 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:22:48.002  5744  5744 D AndroidRuntime: Shutting down VM
-12-29 19:22:53.918  5762  5762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:22:53.921  5762  5762 I AndroidRuntime: Using default boot image
-12-29 19:22:53.921  5762  5762 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:22:54.000  5762  5762 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:22:55.022  5762  5762 D AndroidRuntime: Shutting down VM
-12-29 19:23:00.926  5780  5780 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:23:00.929  5780  5780 I AndroidRuntime: Using default boot image
-12-29 19:23:00.929  5780  5780 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:23:01.002  5780  5780 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:23:02.021  5780  5780 D AndroidRuntime: Shutting down VM
-12-29 19:23:07.924  5820  5820 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:23:07.927  5820  5820 I AndroidRuntime: Using default boot image
-12-29 19:23:07.927  5820  5820 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:23:07.997  5820  5820 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:23:09.020  5820  5820 D AndroidRuntime: Shutting down VM
-12-29 19:23:14.921  5838  5838 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-29 19:23:14.924  5838  5838 I AndroidRuntime: Using default boot image
-12-29 19:23:14.924  5838  5838 I AndroidRuntime: Leaving lock profiling enabled
-12-29 19:23:14.997  5838  5838 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-29 19:23:16.023  5838  5838 D AndroidRuntime: Shutting down VM
+5 s 4531 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+10 s 4531 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+15 s 4531 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+20 s 4531 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+25 s 4531 Pink loops/ASUS · Zenfone 9/2400 × 2400  ·  4.0 s  ·  22 MB/Set wallpaper
+12-29 19:30:47.870   668  2052 I ActivityManager: Process android.process.acore (pid 1679) has died: cch+5 CEM 
+===== zenfone-9-0d90a3f4 Blue loops 1 2400 2400 60 h264 16309741
+picture ['1032'] 5 s
+12-29 19:30:59.203   618  5468 D FrameDecoder:   int32_t height = 2400
+12-29 19:30:59.203   618  5468 D FrameDecoder:   int32_t max-height = 2400
+12-29 19:30:59.203   618  5468 D FrameDecoder:   int32_t max-width = 2400
+12-29 19:30:59.203   618  5468 D FrameDecoder:   string mime = "video/raw"
+12-29 19:30:59.203   618  5468 D FrameDecoder:   int32_t android._dataspace = 260
+12-29 19:30:59.203   618  5468 D FrameDecoder:   int32_t color-format = 2135033992
+12-29 19:30:59.203   618  5468 D FrameDecoder: }
+12-29 19:30:59.203   618  5468 D FrameDecoder: updating stride = 2432
+tapped True
+5 s 4531 Blue loops 1/ASUS · Zenfone 9/2400 × 2400  ·  3.6 s  ·  16 MB/Set wallpaper
+10 s 4531 Blue loops 1/ASUS · Zenfone 9/2400 × 2400  ·  3.6 s  ·  16 MB/Set wallpaper
+15 s 4531 Blue loops 1/ASUS · Zenfone 9/2400 × 2400  ·  3.6 s  ·  16 MB/Set wallpaper
+20 s 4531 Blue loops 1/ASUS · Zenfone 9/2400 × 2400  ·  3.6 s  ·  16 MB/Set wallpaper
+25 s 4531 Blue loops 1/ASUS · Zenfone 9/2400 × 2400  ·  3.6 s  ·  16 MB/Set wallpaper
+
+===== iphone-12-2a33a7a6 Red orbs, dark 1356 2934 60 hevc 5356979
+picture ['7388'] 6 s
+
+tapped True
+5 s 4531 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
+10 s 4531 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
+15 s 4531 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
+20 s 4531 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
+25 s 4531 Red orbs, dark/Apple · iPhone 12/1356 × 2934  ·  1.5 s  ·  5.4 MB/Set wallpaper
+12-29 19:31:55.055  4531  5815 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#138] work failed to complete: 14
+12-29 19:31:55.099  4531  5752 W vantage : playing stopped, try 1
+12-29 19:31:55.099  4531  5752 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:31:55.283  4531  5821 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#138] work failed to complete: 14
+12-29 19:31:55.287  4531  5752 W vantage : playing stopped, try 2
+12-29 19:31:55.287  4531  5752 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:31:56.311  4531  5825 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#884] work failed to complete: 14
+12-29 19:31:56.314  4531  5752 W vantage : playing stopped, try 3
+12-29 19:31:56.314  4531  5752 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:31:57.846  4531  5829 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#685] work failed to complete: 14
+12-29 19:31:57.848  4531  5752 W vantage : playing stopped, try 4
+12-29 19:31:57.848  4531  5752 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:31:59.903  4531  5849 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#682] work failed to complete: 14
+12-29 19:31:59.906  4531  5752 E vantage : play
+12-29 19:31:59.906  4531  5752 E vantage : android.media.MediaCodec$CodecException: Error 0xe
+===== xperia-xz2-premium-a0e4382b White bubbles 1080 1920 30 h264 642243
+picture ['4964'] 4 s
+
+tapped True
+5 s 4531 White bubbles/Sony · Xperia XZ2 Premium/1080 × 1920  ·  2.5 s  ·  642 KB/Set wallpaper
+10 s 4531 White bubbles/Sony · Xperia XZ2 Premium/1080 × 1920  ·  2.5 s  ·  642 KB/Set wallpaper
+15 s 4531 White bubbles/Sony · Xperia XZ2 Premium/1080 × 1920  ·  2.5 s  ·  642 KB/Set wallpaper
+20 s 4531 White bubbles/Sony · Xperia XZ2 Premium/1080 × 1920  ·  2.5 s  ·  642 KB/Set wallpaper
+25 s 4531 White bubbles/Sony · Xperia XZ2 Premium/1080 × 1920  ·  2.5 s  ·  642 KB/Set wallpaper
+
+===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
+picture [] 25 s
+12-29 19:33:16.956   618  6193 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#381] work failed to complete: 14
+12-29 19:33:16.956   618  6192 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
+12-29 19:33:16.957   618  6195 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
+12-29 19:33:18.954   618  1154 E FrameDecoder: extractInternalUsingBlockModel timed out waiting for handleOutputBufferAsync() to complete.
+12-29 19:33:18.955   618  1154 E FrameDecoder: extractInternal error -110
+12-29 19:33:18.956   618  1154 E StagefrightMetadataRetriever: all codecs failed to extract frame.
+12-29 19:33:18.956   618  1154 E MetadataRetrieverClient: failed to capture a video frame
+12-29 19:33:18.956  4531  4557 E MediaMetadataRetrieverJNI: getFrameAtTime: videoFrame is a NULL pointer
+tapped True
+5 s 4531 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+10 s 4531 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+15 s 4531 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+20 s 4531 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+25 s 4531 Gold layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  27 MB/Set wallpaper
+12-29 19:33:16.761   220   220 I lowmemorykiller: Properties reinitilized
+12-29 19:33:16.761  6189  6189 I lowmemorykiller: lmkd updated properties successfully
+12-29 19:33:16.761   220   220 I lowmemorykiller: lmkd data connection dropped
+12-29 19:33:16.761   220   220 I lowmemorykiller: closing lmkd data connection
+12-29 19:33:16.894     0     0 I init    : Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6189) exited with status 0 oneshot service took 0.080000 seconds in background
+12-29 19:33:16.897     0     0 I init    : Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6189) process group...
+12-29 19:33:16.956   618  6193 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#381] work failed to complete: 14
+12-29 19:33:50.371  4531  6299 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#734] work failed to complete: 14
+12-29 19:33:50.373  4531  6131 W vantage : playing stopped, try 1
+12-29 19:33:50.373  4531  6131 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:33:50.590  4531  6303 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#734] work failed to complete: 14
+12-29 19:33:50.592  4531  6131 W vantage : playing stopped, try 2
+12-29 19:33:50.592  4531  6131 W vantage : android.media.MediaCodec$CodecException: Error 0xe
+12-29 19:33:51.628  4531  6313 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#522] work failed to complete: 14
+12-29 19:33:51.632  4531  6131 W vantage : playing stopped, try 3
+12-29 19:33:51.632  4531  6131 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 19:33:53.162  4531  6321 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#734] work failed to complete: 14
+12-29 19:33:53.165  4531  6131 W vantage : playing stopped, try 4
+12-29 19:33:53.165  4531  6131 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 19:33:55.195  4531  6325 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#734] work failed to complete: 14
+12-29 19:33:55.198  4531  6131 E vantage : play
+12-29 19:33:55.198  4531  6131 E vantage : android.media.MediaCodec$CodecException: Error 0xe
 ===== galaxy-z-flip7-9e423ee2 Red planes 1080 2520 120 hevc 65910032
 picture ['3488'] 7 s
-12-29 19:23:21.015   622  5892 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
-12-29 19:23:21.019   622  5894 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 1
-12-29 19:23:21.019   622  5894 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 2
-12-29 19:23:21.019   622  5894 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 3
-12-29 19:23:21.032   622  5894 D FrameDecoder: CB_INPUT_AVAILABLE received, index is 0
-12-29 19:23:22.682   622  1166 D FrameDecoder: QueueLinearBlock: index=1 size=114653 ts=2191666 us flags=4
-12-29 19:23:22.712   622  5894 D FrameDecoder: receive output format in async mode: AMessage(what = 0x00000000) = {
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t android._color-format = 2135033992
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t android._video-scaling = 1
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t rotation-degrees = 0
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t color-standard = 1
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t color-range = 2
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t color-transfer = 3
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t sar-height = 1
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t sar-width = 1
-12-29 19:23:22.712   622  5894 D FrameDecoder:   Rect crop(0, 0, 1079, 2519)
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t width = 1080
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t height = 2520
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t max-height = 2520
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t max-width = 1080
-12-29 19:23:22.712   622  5894 D FrameDecoder:   string mime = "video/raw"
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t android._dataspace = 260
-12-29 19:23:22.712   622  5894 D FrameDecoder:   int32_t color-format = 2135033992
-12-29 19:23:22.712   622  5894 D FrameDecoder: }
-12-29 19:23:22.726   622  5894 D FrameDecoder: updating stride = 1152
-===== galaxy-s24-836c9e32 Violet gem 1440 3120 120 hevc 163053990
-picture [] 101 s
-12-29 19:23:24.623   672  1920 V SplashScreenExceptionList: SplashScreen checking exception for package app.vantage (target sdk:35) -> false
-12-29 19:23:24.623  1102  1196 V WindowManagerShell: Transition requested (#15): android.os.BinderProxy@82c8207 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=
-12-29 19:23:24.624   672  1920 I ActivityTaskManager: START u0 {flg=0x10008000 xflg=0x4 cmp=app.vantage/.Show (has extras)} with LAUNCH_MULTIPLE from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
-12-29 19:23:24.638   672  1915 D CoreBackPreview: Window{4146629 u0 app.vantage/app.vantage.Show}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@da0a74f, mPriority=0, mIsAnimationCallback=false, mOve
-12-29 19:23:24.645   672  1203 D CoreBackPreview: Window{2479d62 u0 Splash Screen app.vantage}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9afacc8, mPriority=0, mIsAnimationCallback=false, mOverri
-12-29 19:23:24.676   672   699 V WindowManager: Sent Transition (#15) createdAt=12-29 19:23:24.621 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=10216 displayId=0 isRunning=true baseIntent=Intent { flg=0
-12-29 19:23:24.676   672   699 V WindowManager:         {m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{143768022 u0 app.vantage/.Show)/@0x121b161 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) epz=Point(1080, 2340) d=-1->0 r=
-12-29 19:23:24.676   672   699 V WindowManager:         {m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{69870983 u0 app.vantage/.Show)/@0x8f41e95 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) epz=Point(1080, 2340) d=0 
-12-29 19:23:24.677  1102  1196 V WindowManagerShell:         {m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{143768022 u0 app.vantage/.Show)/@0x4e71791 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 1080, 2340) epz=Point(1080, 2340) d=-1-
-12-29 19:23:24.677  1102  1196 V WindowManagerShell:         {m=CLOSE f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{69870983 u0 app.vantage/.Show)/@0xab966f6 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) epz=Point(1080, 2340)
-12-29 19:23:24.681  1102  1196 V WindowManagerShell: Transition doesn't have explicit remote, search filters for match for {id=15 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{143768022
-12-29 19:23:24.681  1102  1196 V WindowManagerShell: start default transition animation, info = {id=15 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{m=OPEN f=FILLS_TASK|IS_BEHIND_STARTING_WINDOW leash=Surface(name=ActivityRecord{143768022 u0 app.vantage/.Show)/@0x4
-12-29 19:23:25.478   672   699 I ActivityTaskManager: Displayed app.vantage/.Show for user 0: +851ms
-12-29 19:23:25.715   672   806 I ImeTracker: app.vantage:290f3eb3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
-12-29 19:23:25.906  1574  1574 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=app.vantage, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=fals
-12-29 19:23:25.925   672  1920 W PackageConfigPersister: App-specific configuration not found for packageName: app.vantage and userId: 0
-12-29 19:23:25.967  4616  4616 I ImeTracker: app.vantage:290f3eb3: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
-12-29 19:23:26.079   672  1920 D CoreBackPreview: Window{2479d62 u0 Splash Screen app.vantage EXITING}: Setting back callback null
-12-29 19:23:26.329   672  1791 D CoreBackPreview: Window{bc83e7f u0 app.vantage/app.vantage.Show}: Setting back callback null
-12-29 19:23:26.628   622  3357 E StagefrightMetadataRetriever: Failed to instantiate a MediaExtractor.
+12-29 19:34:25.846   618  6463 D FrameDecoder:   int32_t height = 2520
+12-29 19:34:25.846   618  6463 D FrameDecoder:   int32_t max-height = 2520
+12-29 19:34:25.846   618  6463 D FrameDecoder:   int32_t max-width = 1080
+12-29 19:34:25.846   618  6463 D FrameDecoder:   string mime = "video/raw"
+12-29 19:34:25.846   618  6463 D FrameDecoder:   int32_t android._dataspace = 260
+12-29 19:34:25.846   618  6463 D FrameDecoder:   int32_t color-format = 2135033992
+12-29 19:34:25.846   618  6463 D FrameDecoder: }
+12-29 19:34:25.846   618  6463 D FrameDecoder: updating stride = 1152
+tapped True
+5 s 4531 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Download  ·  66 MB
+10 s 4531 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+15 s 4531 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+20 s 4531 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+25 s 4531 Red planes/Samsung · Galaxy Z Flip7/1080 × 2520  ·  4.4 s  ·  66 MB/Set wallpaper
+
+===== galaxy-z-flip6-ee0fa44b Grey layers 1080 2640 120 hevc 37160667
+picture [] 27 s
+12-29 19:35:29.731   618  6662 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#359] work failed to complete: 14
+12-29 19:35:29.731   618  6661 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
+12-29 19:35:29.731   618  6664 I FrameDecoder: Codec reported error(0xe/14 (Unknown error -14)), actionCode(0), detail()
+12-29 19:35:31.730   618  1154 E FrameDecoder: extractInternalUsingBlockModel timed out waiting for handleOutputBufferAsync() to complete.
+12-29 19:35:31.730   618  1154 E FrameDecoder: extractInternal error -110
+12-29 19:35:31.732   618  1154 E StagefrightMetadataRetriever: all codecs failed to extract frame.
+12-29 19:35:31.732   618  1154 E MetadataRetrieverClient: failed to capture a video frame
+12-29 19:35:31.732  4531  4555 E MediaMetadataRetrieverJNI: getFrameAtTime: videoFrame is a NULL pointer
+tapped True
+5 s 4531 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Download  ·  37 MB
+10 s 4531 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
+15 s 4531 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
+20 s 4531 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
+25 s 4531 Grey layers/Samsung · Galaxy Z Flip6/1080 × 2640  ·  3.6 s  ·  37 MB/Set wallpaper
+12-29 19:35:29.731   618  6662 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#359] work failed to complete: 14
+12-29 19:36:16.090  4531  6767 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#853] work failed to complete: 14
+12-29 19:36:16.113  4531  6621 W vantage : playing stopped, try 1
+12-29 19:36:16.113  4531  6621 W vantage : java.lang.IllegalStateException: Invalid to call at Released state; only valid in Executing states
+12-29 19:36:16.370  4531  6771 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#314] work failed to complete: 14
+12-29 19:36:16.380  4531  6621 W vantage : playing stopped, try 2
+12-29 19:36:16.380  4531  6621 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 19:36:17.415  4531  6775 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#314] work failed to complete: 14
+12-29 19:36:17.421  4531  6621 W vantage : playing stopped, try 3
+12-29 19:36:17.421  4531  6621 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 19:36:18.947  4531  6782 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#740] work failed to complete: 14
+12-29 19:36:18.950  4531  6621 W vantage : playing stopped, try 4
+12-29 19:36:18.950  4531  6621 W vantage : java.lang.IllegalStateException: queueInputBuffer() is valid only at Executing states; currently at Released state
+12-29 19:36:20.980  4531  6786 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#853] work failed to complete: 14
+12-29 19:36:20.981  4531  6621 E vantage : play
+12-29 19:36:20.981  4531  6621 E vantage : android.media.MediaCodec$CodecException: Error 0xe
+===== galaxy-z-flip6-a9afde9b Gold layers 1080 2640 120 hevc 27301261
+picture [] 28 s
+12-29 19:36:40.313  4531  6857 W vantage : 	at android.os.Looper.loopOnce(Looper.java:248)
+12-29 19:36:40.313  4531  6857 W vantage : 	at android.os.Looper.loop(Looper.java:338)
+12-29 19:36:40.313  4531  6857 W vantage : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-29 19:36:41.348  4531  6870 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 19:36:41.353  4531  6870 D CCodecConfig: config failed => CORRUPTED
+12-29 19:36:41.354  4531  6870 I CCodecConfig: query failed after returning 12 values (BAD_INDEX)
+12-29 19:36:41.362  4531  6870 D CCodecBufferChannel: [c2.goldfish.hevc.decoder#155] work failed to complete: 14
+12-29 19:36:41.362  4531  6869 E MediaCodec: Codec reported err 0xe/14 (Unknown error -14), actionCode 0, while in state 6/STARTED
+tapped False
+5 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
+10 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
+15 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
+20 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
+25 s NOT RUNNING Tue, Dec 29/Gmail/Photos/YouTube/Phone/Messages/Chrome/Vantage
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #03 pc 000000000005e7f7  /system/lib64/libmedia_jni.so (android_media_MediaExtractor_readSampleData(_JNIEnv*, _jobject*, _jobject*, int)+103) (BuildId: 44b1637f193694d8339bfd9f983aa1ba)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #04 pc 0000000000851114  /system/framework/x86_64/boot-framework.oat (art_jni_trampoline+148) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #05 pc 00000000002097ed  /apex/com.android.art/lib64/libart.so (nterp_helper+3837) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #06 pc 000000000000b546  /data/app/~~TOptGlSFRQof3yaXWbmrRQ==/app.vantage-VnkzMMxF9Cpas8-FMZwgwQ==/oat/x86_64/base.vdex (app.vantage.Clip.onInputBufferAvailable+50)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #07 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #08 pc 000000000044b11e  /system/framework/framework.jar (offset 0x9b0000) (android.media.MediaCodec$EventHandler.handleCallback+962)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #09 pc 0000000000209788  /apex/com.android.art/lib64/libart.so (nterp_helper+3736) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #10 pc 000000000044b334  /system/framework/framework.jar (offset 0x9b0000) (android.media.MediaCodec$EventHandler.handleMessage+292)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #11 pc 00000000004e45f8  /system/framework/x86_64/boot-framework.oat (android.os.Handler.dispatchMessage+152) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #12 pc 000000000051abe5  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loopOnce+1109) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #13 pc 000000000051a6db  /system/framework/x86_64/boot-framework.oat (android.os.Looper.loop+235) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #14 pc 000000000050e6c7  /system/framework/x86_64/boot-framework.oat (android.os.HandlerThread.run+439) (BuildId: 593ba0dbad2e0e4d41fe6702f77e468f5f01eae0)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #15 pc 0000000000211e94  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #16 pc 00000000004621c5  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+181) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #17 pc 00000000008f42ec  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1388) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #18 pc 00000000008f3d78  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 108a321dc93c20580e74b855c407e975)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #19 pc 000000000007ac5f  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+63) (BuildId: fcb82240218d1473de1e3d2137c0be35)
+12-29 19:36:41.571  6875  6875 F DEBUG   :       #20 pc 000000000006d94d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: fcb82240218d1473de1e3d2137c0be35)
+12-29 19:36:41.581   293   293 E tombstoned: Tombstone written to: tombstone_00
+12-29 19:36:41.598   668  2252 I WindowManager: WIN DEATH: Window{3095cdf u0 app.vantage/app.vantage.Show EXITING}
+12-29 19:36:41.598   668  2233 I ActivityManager: Process app.vantage (pid 4531) has died: fg  TOP 
+12-29 19:36:41.616   668   771 I BootReceiver: Copying /data/tombstones/tombstone_00 to DropBox (SYSTEM_TOMBSTONE)
