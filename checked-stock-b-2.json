@@ -1,0 +1,2671 @@
+{
+"album:AF1QipM25hMYdVkJMcph7LDs-wyEdt1wZKhuLvytvXkD": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 25017086,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6362
+],
+[
+"uuid",
+6386,
+12293
+],
+[
+"mdat",
+18679,
+24998407
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 0.96,
+"step": 0.324,
+"move": 13.09,
+"dead": false,
+"far": 8.8,
+"ends": [
+200.8,
+200.6
+],
+"cambi": 0.0,
+"stuck": [
+7,
+49,
+17,
+47
+],
+"end": "C7E3D9,AAD6C4,ADD0C6",
+"fp": [
+"00606e00010000020000000000000100",
+"00406c00010040220000406000000100",
+"00606c00010000020000000000000100"
+],
+"tones": "C2E0D5,A2D1BE,A6CBC1",
+"luma": 0.782,
+"colour": "green",
+"mix": {
+"green": 0.056,
+"teal": 0.046
+},
+"first": "440407,18695,K__",
+"pv": 200,
+"vz": 81907,
+"pvs": [
+400,
+867
+]
+},
+"album:AF1QipMMS9i9fD2cVNV8GhgJnCWEw5Zll5UbXtZQAvyf": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 18740265,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+18730226
+],
+[
+"moov",
+18730266,
+9999
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 15.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 901,
+"gap": 0.0,
+"step": 0.468,
+"move": 12.47,
+"dead": false,
+"far": 44.1,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.6,
+"stuck": [
+218,
+34,
+35,
+4065
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"0080ccd0e8f0e6c48ac4c8b878686010",
+"00000000000000000000000000000000"
+],
+"tones": "24130C,5F612F,2A1D0F",
+"luma": 0.192,
+"colour": "gold",
+"mix": {
+"red": 0.028,
+"orange": 0.033,
+"gold": 0.043,
+"green": 0.032
+},
+"first": "1328,52,K__",
+"pv": 200,
+"vz": 5813,
+"pvs": [
+400,
+978
+]
+},
+"album:AF1QipMOtLAPlYoLCDEHhHCQcqw-y0kwUX646oiZQDOb": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2685607,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2306
+],
+[
+"uuid",
+2330,
+10169
+],
+[
+"free",
+12499,
+21
+],
+[
+"mdat",
+12520,
+2673087
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 2.68,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 161,
+"gap": 35.57,
+"step": 3.33,
+"move": 110.0,
+"dead": false,
+"far": 34.9,
+"ends": [
+178.5,
+185.2
+],
+"cambi": 1.34,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "7AC6DF,7BD3F2,6EC6ED",
+"fp": [
+"30989ccccee662633391b1d14a6a2434",
+"b4b8ee9693f3a3f37373f3e76762cec6",
+"e2f0fc6f63f3f9f9fbfbf3f3f7e7e6ce"
+],
+"tones": "79C6DF,7ACFEF,68BFE9",
+"luma": 0.698,
+"colour": "blue",
+"mix": {
+"teal": 0.021,
+"blue": 0.405
+},
+"first": "60685,12536,K__",
+"pv": 200,
+"vz": 35086,
+"pvs": [
+400,
+889
+]
+},
+"album:AF1QipMUCnioeUDMCOFsUXMWkmViDmRRfSPMaj-rrsgz": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 24765350,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6362
+],
+[
+"uuid",
+6386,
+11185
+],
+[
+"mdat",
+17571,
+24747779
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 10.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 1.58,
+"step": 0.49,
+"move": 22.57,
+"dead": false,
+"far": 11.0,
+"ends": [
+206.5,
+206.2
+],
+"cambi": 0.0,
+"stuck": [
+5,
+77,
+35,
+23
+],
+"end": "EEF6FA,CEE9F2,47ACC5",
+"fp": [
+"0000000400000000000011214fcfcffc",
+"000000000000000020001041cfcf5fbc",
+"00000a0400000400800011214fcfcffc"
+],
+"tones": "EAF7FA,C0E4EF,40A8C2",
+"luma": 0.787,
+"colour": "blue",
+"mix": {
+"teal": 0.095,
+"blue": 0.121
+},
+"first": "394770,17587,K__",
+"pv": 200,
+"vz": 97242,
+"pvs": [
+400,
+867
+]
+},
+"album:AF1QipMlQWNlMDRjJMfQDaWDfEvB3KYiSWB7r3tPVxCb": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 18664875,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+18654848
+],
+[
+"moov",
+18654888,
+9987
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 15.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 901,
+"gap": 0.0,
+"step": 0.513,
+"move": 15.21,
+"dead": false,
+"far": 58.6,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.48,
+"stuck": [
+246,
+57,
+65,
+4056
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"0080ccd0e8f0e6e08ec4c8a878686010",
+"00000000000000000000000000000000"
+],
+"tones": "322013,8D6E43,322313",
+"luma": 0.248,
+"colour": "orange",
+"mix": {
+"orange": 0.155,
+"gold": 0.017
+},
+"first": "1329,52,K__",
+"pv": 200,
+"vz": 5813,
+"pvs": [
+400,
+978
+]
+},
+"album:AF1QipMpX6owjEdVkbdQDu0dUWIXLH2rgicSOVQijJiy": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 13111787,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3380
+],
+[
+"uuid",
+3404,
+29269
+],
+[
+"mdat",
+32673,
+13079114
+]
+],
+"w": 1440,
+"h": 3200,
+"s": 10.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 1.9,
+"step": 1.482,
+"move": 38.76,
+"dead": false,
+"far": 16.7,
+"ends": [
+69.4,
+70.1
+],
+"cambi": 1.69,
+"stuck": [
+194,
+7,
+23,
+4831
+],
+"end": "524E30,9A7F37,2A1E0D",
+"fp": [
+"1070f0f8e0c8d4ecf9f2febc78f07070",
+"7060e0f4ece8d6ccecfcce9c3cf870e8",
+"3070f0f8e0c8d4edf9f2febc78f070f0"
+],
+"tones": "5D5837,9C8039,2A1E0D",
+"luma": 0.323,
+"colour": "gold",
+"mix": {
+"orange": 0.091,
+"gold": 0.105,
+"green": 0.018
+},
+"first": "345303,32689,K__",
+"pv": 200,
+"vz": 131056,
+"pvs": [
+400,
+889
+]
+},
+"album:AF1QipMtIpSSusIqArZHhPgVp5xb8i3nVWJtQzwdd2p8": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 18613934,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+18603931
+],
+[
+"moov",
+18603971,
+9963
+]
+],
+"w": 1080,
+"h": 2640,
+"s": 15.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 901,
+"gap": 0.0,
+"step": 0.462,
+"move": 12.73,
+"dead": false,
+"far": 48.9,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.57,
+"stuck": [
+209,
+34,
+35,
+3798
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"0080ccd0e8f0e6c48ac4c8a878606010",
+"00000000000000000000000000000000"
+],
+"tones": "171524,405E66,1A1D29",
+"luma": 0.183,
+"colour": "blue",
+"mix": {
+"teal": 0.033,
+"blue": 0.038,
+"purple": 0.017
+},
+"first": "1329,52,K__",
+"pv": 200,
+"vz": 5813,
+"pvs": [
+400,
+978
+]
+},
+"album:AF1QipNAAoJEEz3wfe50_Cb92Ln2S2Kbj_ZbJ-vM5p2I": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5558384,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5556268
+],
+[
+"moov",
+5556296,
+2088
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 20.1,
+"step": 0.63,
+"move": 28.15,
+"dead": false,
+"far": 17.0,
+"ends": [
+104.8,
+94.5
+],
+"cambi": 1.71,
+"stuck": [
+1,
+11,
+82,
+1
+],
+"end": "5296B3,205671,163680",
+"fp": [
+"080f8707e138787c7c7c3c3101c11f3c",
+"480f87032138785c7c7c386000e11f38",
+"e07e070171387ccc5e7c3c3000e13ea0"
+],
+"tones": "539FBD,245772,183881",
+"luma": 0.353,
+"colour": "blue",
+"mix": {
+"teal": 0.089,
+"blue": 0.289
+},
+"first": "140981,36,K__",
+"pv": 200,
+"vz": 30219,
+"pvs": [
+400,
+865
+]
+},
+"album:AF1QipNexoySd1ynsCe7vbAJXG6DSh-YrJ7e92zIdjUI": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5435774,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5433670
+],
+[
+"moov",
+5433698,
+2076
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.24,
+"step": 0.424,
+"move": 19.5,
+"dead": false,
+"far": 13.0,
+"ends": [
+40.1,
+32.0
+],
+"cambi": 2.21,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "1B3C35,132113,0A211F",
+"fp": [
+"9c0ffc4f8335785c5c7c3d834ffc1f3c",
+"fc0ffe3f8331684c5c7c39c31ffc1f1c",
+"f0feff7f83316c4ece4c39834fff3ef0"
+],
+"tones": "1E4037,172413,091F1E",
+"luma": 0.143,
+"colour": "teal",
+"mix": {
+"green": 0.026,
+"teal": 0.049,
+"blue": 0.016
+},
+"first": "112459,36,K__",
+"pv": 200,
+"vz": 32308,
+"pvs": [
+400,
+865
+]
+},
+"album:AF1QipNgu5ueqq7rFTXFZB2JSsXBFbGSlrSk3CPV1Yi5": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5357192,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5355100
+],
+[
+"moov",
+5355128,
+2064
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.5,
+"step": 0.46,
+"move": 20.99,
+"dead": false,
+"far": 12.8,
+"ends": [
+39.2,
+31.1
+],
+"cambi": 3.85,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "641216,2F0708,38060B",
+"fp": [
+"fc0ffc0f8335684c5c7c3d834ffc1f3c",
+"fc9fff0f8331684c4e7c3de30ffc3f3c",
+"f0feff0f033d6ccece4c3d834fff3ef0"
+],
+"tones": "691613,380A0A,3B070C",
+"luma": 0.124,
+"colour": "red",
+"mix": {
+"red": 0.224
+},
+"first": "108810,36,K__",
+"pv": 200,
+"vz": 32079,
+"pvs": [
+400,
+865
+]
+},
+"album:AF1QipNsOJyMxDHl4IdNWD54j6f7h_GccWMkI7mXD4R1": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 12176349,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+3380
+],
+[
+"uuid",
+3404,
+25832
+],
+[
+"mdat",
+29236,
+12147113
+]
+],
+"w": 1440,
+"h": 3200,
+"s": 10.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 600,
+"gap": 0.97,
+"step": 0.641,
+"move": 13.14,
+"dead": false,
+"far": 12.4,
+"ends": [
+171.8,
+171.8
+],
+"cambi": 0.04,
+"stuck": [
+725,
+11,
+34,
+8168
+],
+"end": "D6E3F1,7B8FA2,84949A",
+"fp": [
+"80f0f8fcffdfffffffffffff7f3e1c38",
+"68f8fcfffddd7eff7ebffff37f7e9c30",
+"80f0f8fcffdfffffffffffff7f3e1c38"
+],
+"tones": "D2DFEE,8297AD,86979D",
+"luma": 0.675,
+"colour": "blue",
+"mix": {
+"teal": 0.015,
+"blue": 0.063
+},
+"first": "201549,29252,K__",
+"pv": 200,
+"vz": 87304,
+"pvs": [
+400,
+889
+]
+},
+"album:AF1QipO-luFrdGYfE6t3Eqw6yJX-qdP7hWX4-_Su4jW0": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5650918,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5648802
+],
+[
+"moov",
+5648830,
+2088
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 15.17,
+"step": 0.507,
+"move": 23.02,
+"dead": false,
+"far": 10.7,
+"ends": [
+173.5,
+168.5
+],
+"cambi": 0.37,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "D9C2AA,F59162,D69E48",
+"fp": [
+"f8ffff3ff13c7c5e5e7e3d730fe33f3c",
+"f8ffff3f7b7d7c5e5e7c79f30fe33f7c",
+"e0feff3f7b7d7c5e5e7c7df30ff73ef0"
+],
+"tones": "E1CDB8,F49062,DEA142",
+"luma": 0.715,
+"colour": "orange",
+"mix": {
+"red": 0.062,
+"orange": 0.309,
+"gold": 0.053
+},
+"first": "121234,36,K__",
+"pv": 200,
+"vz": 26863,
+"pvs": [
+400,
+865
+]
+},
+"album:AF1QipOjpDPbtJozDGmxxHNb5v3fhiTQHKxSCZS2iAAg": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2485050,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2306
+],
+[
+"uuid",
+2330,
+10169
+],
+[
+"free",
+12499,
+21
+],
+[
+"mdat",
+12520,
+2472530
+]
+],
+"w": 1080,
+"h": 2400,
+"s": 2.68,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 161,
+"gap": 35.99,
+"step": 2.364,
+"move": 55.1,
+"dead": false,
+"far": 36.0,
+"ends": [
+108.1,
+111.3
+],
+"cambi": 4.6,
+"stuck": [
+2,
+0,
+34,
+2
+],
+"end": "2C2B2F,CF7434,F09C5A",
+"fp": [
+"031e1d1c1d191e3eeaca83070262e048",
+"0000049c76cfeeecc1c3812545409038",
+"0000003c36efeeecc9c385254140d090"
+],
+"tones": "342E2E,CF7635,EF9B5B",
+"luma": 0.47,
+"colour": "orange",
+"mix": {
+"red": 0.054,
+"orange": 0.407,
+"blue": 0.059
+},
+"first": "45249,12536,K__",
+"pv": 200,
+"vz": 27356,
+"pvs": [
+400,
+889
+]
+},
+"album:AF1QipOr90nWjGW42aFkwb81X9vi4XfjNroEDj4-F930": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7823225,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+7819450
+],
+[
+"moov",
+7819490,
+3735
+]
+],
+"w": 2208,
+"h": 2208,
+"s": 9.44,
+"fps": 25.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 236,
+"gap": 27.62,
+"step": 2.501,
+"move": 20.63,
+"dead": false,
+"far": 28.0,
+"ends": [
+0.0,
+27.6
+],
+"cambi": 0.76,
+"stuck": [
+79,
+35,
+55,
+153
+],
+"end": "211C16,3B2C26,080605",
+"fp": [
+"00000000000000000000000000000000",
+"44c4c4cccce8e8e8cce8e868704c4c28",
+"44c4c4cccce8e8e8cce8e868704c4c28"
+],
+"tones": "201C15,3B2C26,090605",
+"luma": 0.11,
+"colour": "orange",
+"mix": {
+"orange": 0.04
+},
+"first": "1629,52,K__",
+"pv": 200,
+"vz": 4441,
+"pvs": [
+400,
+400
+]
+},
+"album:AF1QipPAn-_bBcp7i3mYLc5qRX30LxQDWbxOsU8Hrgvb": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3702870,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+9861
+],
+[
+"mdat",
+9885,
+3692985
+]
+],
+"w": 864,
+"h": 1920,
+"s": 20.0,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"album:AF1QipPTu40Afhes2P9e3xV4wm7QmgDRV4KTRt7lcugi": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5015652,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"moov",
+28,
+4653
+],
+[
+"mdat",
+4681,
+5010971
+]
+],
+"w": 592,
+"h": 592,
+"s": 10.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false
+},
+"album:AF1QipPcIB97Df7dyijPkYOMHI262OV5fB7EysVWV1SM": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5439823,
+"box": [
+[
+"ftyp",
+0,
+20
+],
+[
+"wide",
+20,
+8
+],
+[
+"mdat",
+28,
+5437719
+],
+[
+"moov",
+5437747,
+2076
+]
+],
+"w": 1356,
+"h": 2934,
+"s": 1.52,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 91,
+"gap": 13.73,
+"step": 0.429,
+"move": 19.44,
+"dead": false,
+"far": 11.9,
+"ends": [
+41.2,
+35.8
+],
+"cambi": 3.57,
+"stuck": [
+4,
+26,
+11,
+5
+],
+"end": "043B61,091A2C,04103C",
+"fp": [
+"1c0fc00fe134685c5c7c3c8103c00f1c",
+"1c0fc6070331684c4c7c3de303c11f3c",
+"f0fecf0721346cccce6c3c0103e31e90"
+],
+"tones": "04395E,091B2F,04113B",
+"luma": 0.115,
+"colour": "blue",
+"mix": {
+"blue": 0.222
+},
+"first": "117146,36,K__",
+"pv": 200,
+"vz": 33334,
+"pvs": [
+400,
+865
+]
+},
+"album:AF1QipPwK4-i4aH8ifzIWu2DIL4AFyfd4KrN1NYsNhyc": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 24980252,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+6473
+],
+[
+"uuid",
+6497,
+5686
+],
+[
+"free",
+12183,
+4504
+],
+[
+"mdat",
+16687,
+24963565
+]
+],
+"w": 1440,
+"h": 3088,
+"s": 10.02,
+"fps": 60.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 601,
+"gap": 0.0,
+"step": 2.429,
+"move": 38.11,
+"dead": false,
+"far": 50.0,
+"ends": [
+0.0,
+0.0
+],
+"cambi": 0.42,
+"stuck": [
+1767,
+77,
+81,
+30957
+],
+"end": "000000,000000,000000",
+"fp": [
+"00000000000000000000000000000000",
+"59d0cca48c90c8f0796d797a7c1e0e07",
+"00000000000000000000000000000000"
+],
+"tones": "232B33,424649,332015",
+"luma": 0.194,
+"colour": "orange",
+"mix": {
+"orange": 0.047,
+"blue": 0.029
+},
+"first": "3960,16703,K__",
+"pv": 200,
+"vz": 5378,
+"pvs": [
+400,
+858
+]
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20II/cid111/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 8980199,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2705
+],
+[
+"uuid",
+2729,
+5686
+],
+[
+"mdat",
+8415,
+8971784
+]
+],
+"w": 1096,
+"h": 2560,
+"s": 2.5,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 42.5,
+"step": 1.328,
+"move": 47.49,
+"dead": false,
+"far": 52.5,
+"ends": [
+66.9,
+107.8
+],
+"cambi": 8.26,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "9DABC5,726785,0F1F2F",
+"fp": [
+"00000800000000f0f0f0f0f0f0f04000",
+"10000040c0e0e0f0f0f0f0f0f0f0f0e0",
+"80e0e0e0f0d080f0f0f0e0f0e0f0e0a0"
+],
+"tones": "9AA8C7,957DAC,131C3B",
+"luma": 0.437,
+"colour": "blue",
+"mix": {
+"blue": 0.103,
+"purple": 0.027
+},
+"first": "138430,8431,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20III/cid120/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 2417174,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+2412420
+],
+[
+"moov",
+2412456,
+4718
+]
+],
+"w": 2560,
+"h": 2560,
+"s": 2.5,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 150,
+"gap": 14.26,
+"step": 1.904,
+"move": 28.45,
+"dead": false,
+"far": 14.3,
+"ends": [
+9.9,
+10.1
+],
+"cambi": 0.02,
+"stuck": [
+518,
+12,
+29,
+3640
+],
+"end": "180107,22050E,030000",
+"fp": [
+"1c0c1c1c1c3838fc3c1830c080000080",
+"84800400000000000020000000000000",
+"84800400000000000020000000000000"
+],
+"tones": "170107,22050E,030000",
+"luma": 0.032,
+"colour": "pink",
+"mix": {
+"red": 0.01,
+"pink": 0.051
+},
+"first": "350216,44,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20IV/cid143/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5700377,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5698316
+],
+[
+"moov",
+5698352,
+2025
+]
+],
+"w": 1096,
+"h": 2560,
+"s": 2.15,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 129,
+"gap": 14.5,
+"step": 1.369,
+"move": 42.65,
+"dead": false,
+"far": 21.8,
+"ends": [
+46.8,
+61.3
+],
+"cambi": 1.18,
+"stuck": [
+261,
+10,
+46,
+867
+],
+"end": "292746,674778,26132E",
+"fp": [
+"f0f0f0f0f0e000f0e0e0e0c0e0e06080",
+"d4d4d4d4e4ececf0f8ecece4d4d4d454",
+"e0f0f0f0f0f0c8f0e0e0e0e0e0e0e060"
+],
+"tones": "262746,644487,23172E",
+"luma": 0.207,
+"colour": "purple",
+"mix": {
+"blue": 0.048,
+"purple": 0.106
+},
+"first": "345323,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20V/cid165/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6437539,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+6434330
+],
+[
+"moov",
+6434366,
+3173
+]
+],
+"w": 1096,
+"h": 2560,
+"s": 2.48,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 149,
+"gap": 6.83,
+"step": 1.709,
+"move": 45.03,
+"dead": false,
+"far": 42.1,
+"ends": [
+31.0,
+32.1
+],
+"cambi": 0.43,
+"stuck": [
+193,
+41,
+47,
+592
+],
+"end": "131A0F,3B4431,0D130D",
+"fp": [
+"ffffffffffffffff0000000000000000",
+"ffffffffffffffff0000000000000000",
+"ffffffffffffffff0000000000000000"
+],
+"tones": "1D2818,566349,131B12",
+"luma": 0.199,
+"colour": "green",
+"mix": {
+"green": 0.05
+},
+"first": "220169,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20VI/cid175/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5148976,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5145361
+],
+[
+"moov",
+5145397,
+3579
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 2.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 120,
+"gap": 11.6,
+"step": 2.73,
+"move": 73.62,
+"dead": false,
+"far": 43.9,
+"ends": [
+55.0,
+66.4
+],
+"cambi": 0.34,
+"stuck": [
+14,
+28,
+47,
+32
+],
+"end": "2D3E45,393C3A,54514D",
+"fp": [
+"f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+"f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0",
+"f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0"
+],
+"tones": "48595D,595F5C,69655E",
+"luma": 0.366,
+"colour": "blue",
+"mix": {
+"orange": 0.013,
+"blue": 0.03
+},
+"first": "174665,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20VII/cid186/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4238838,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+4235031
+],
+[
+"moov",
+4235067,
+3771
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 2.05,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 123,
+"gap": 0.84,
+"step": 3.744,
+"move": 108.41,
+"dead": false,
+"far": 60.5,
+"ends": [
+61.8,
+61.7
+],
+"cambi": 0.25,
+"stuck": [
+34,
+25,
+52,
+471
+],
+"end": "273D54,213252,323B5C",
+"fp": [
+"f0f0f8f8f9f3731713306060e0c0e0e0",
+"f8f8f8f8f8f8703033316060e0c0c0e0",
+"f0f8f8f8f9f3731713306060e0c0e0e0"
+],
+"tones": "29435A,1D2940,535C83",
+"luma": 0.258,
+"colour": "blue",
+"mix": {
+"blue": 0.168
+},
+"first": "49184,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201%20VII/cid188/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4115092,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+4111285
+],
+[
+"moov",
+4111321,
+3771
+]
+],
+"w": 1080,
+"h": 2340,
+"s": 2.05,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 123,
+"gap": 0.74,
+"step": 3.506,
+"move": 96.28,
+"dead": false,
+"far": 52.4,
+"ends": [
+53.5,
+53.4
+],
+"cambi": 0.29,
+"stuck": [
+34,
+0,
+84,
+441
+],
+"end": "3C2A44,371E36,46253B",
+"fp": [
+"f0f0f8f8f9f1731713306060e0c0c0e0",
+"f8f8f8f8f8f8703033316060c0c0c0c0",
+"f0f0f8f8f9f1731713306060e0e0e0e0"
+],
+"tones": "412E4B,2E1A2C,6D3E5B",
+"luma": 0.222,
+"colour": "pink",
+"mix": {
+"purple": 0.046,
+"pink": 0.08
+},
+"first": "48557,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%201/cid89/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 17901532,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+17897639
+],
+[
+"moov",
+17897675,
+3857
+]
+],
+"w": 1096,
+"h": 2560,
+"s": 2.47,
+"fps": 30.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 55.66,
+"step": 4.825,
+"move": 70.94,
+"dead": false,
+"far": 45.3,
+"ends": [
+37.7,
+82.0
+],
+"cambi": 0.0,
+"stuck": [
+332,
+0,
+43,
+1130
+],
+"end": "2F1771,3465B3,343B6B",
+"fp": [
+"00002020f0f8fefefcf0f08000000000",
+"20908491e0e0000efef0600048000000",
+"c0d0508000040f0f1f1f0000ff000000"
+],
+"tones": "190C37,325A9B,242543",
+"luma": 0.194,
+"colour": "blue",
+"mix": {
+"teal": 0.013,
+"blue": 0.162,
+"purple": 0.059
+},
+"first": "383647,44,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%2010%20Plus/cid76/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3581867,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2842
+],
+[
+"uuid",
+2866,
+9412
+],
+[
+"free",
+12278,
+778
+],
+[
+"mdat",
+13056,
+3568811
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 30.19,
+"step": 5.56,
+"move": 106.87,
+"dead": false,
+"far": 30.9,
+"ends": [
+47.7,
+35.4
+],
+"cambi": 6.14,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "000505,4A4551,171B1D",
+"fp": [
+"00000000010fffff0ff8fce6f0eebc1e",
+"000000040e00010f7f5feb0701000000",
+"0000008080c07ecc08c33f7a02000000"
+],
+"tones": "000404,46402F,171819",
+"luma": 0.121,
+"colour": "orange",
+"mix": {
+"orange": 0.022,
+"gold": 0.016
+},
+"first": "53579,13072,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%2010%20Plus/cid78/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3659012,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2842
+],
+[
+"uuid",
+2866,
+9670
+],
+[
+"free",
+12536,
+520
+],
+[
+"mdat",
+13056,
+3645956
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 28.47,
+"step": 5.368,
+"move": 101.36,
+"dead": false,
+"far": 29.4,
+"ends": [
+53.0,
+40.0
+],
+"cambi": 5.44,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "00071B,494764,030C3D",
+"fp": [
+"00000000010fffff0ffcfce6f0eebc1e",
+"000000040f00010f7f5fe70705200000",
+"0000000080c07ecc00e31f7a02000000"
+],
+"tones": "00061A,464246,02093B",
+"luma": 0.116,
+"colour": "blue",
+"mix": {
+"orange": 0.015,
+"blue": 0.115
+},
+"first": "67942,13072,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%2010/cid73/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3874948,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2858
+],
+[
+"uuid",
+2882,
+9670
+],
+[
+"free",
+12552,
+520
+],
+[
+"mdat",
+13072,
+3861876
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 30.92,
+"step": 5.72,
+"move": 109.74,
+"dead": false,
+"far": 31.7,
+"ends": [
+54.8,
+41.1
+],
+"cambi": 3.6,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "010A0D,4A4755,122A32",
+"fp": [
+"00000000010fffff0ffcfce6f0ee7c1e",
+"000000040f00010f7f1fef0f02010000",
+"0000008080c07ecc08c33f7a11000040"
+],
+"tones": "010A0C,464234,12272D",
+"luma": 0.142,
+"colour": "teal",
+"mix": {
+"orange": 0.02,
+"gold": 0.014,
+"teal": 0.021,
+"blue": 0.021
+},
+"first": "174631,13088,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%2010/cid74/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 3659012,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2842
+],
+[
+"uuid",
+2866,
+9670
+],
+[
+"free",
+12536,
+520
+],
+[
+"mdat",
+13056,
+3645956
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 28.47,
+"step": 5.368,
+"move": 101.36,
+"dead": false,
+"far": 29.4,
+"ends": [
+53.0,
+40.0
+],
+"cambi": 5.44,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "00071B,494764,030C3D",
+"fp": [
+"00000000010fffff0ffcfce6f0eebc1e",
+"000000040f00010f7f5fe70705200000",
+"0000000080c07ecc00e31f7a02000000"
+],
+"tones": "00061A,464246,02093B",
+"luma": 0.116,
+"colour": "blue",
+"mix": {
+"orange": 0.015,
+"blue": 0.115
+},
+"first": "67942,13072,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%205%20III/cid132/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7068486,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+7063893
+],
+[
+"moov",
+7063929,
+4557
+]
+],
+"w": 2520,
+"h": 2520,
+"s": 2.08,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p",
+"hdr": false,
+"n": 125,
+"gap": 15.16,
+"step": 1.148,
+"move": 34.95,
+"dead": false,
+"far": 16.1,
+"ends": [
+40.4,
+38.3
+],
+"cambi": 0.0,
+"stuck": [
+61,
+38,
+45,
+64
+],
+"end": "0B4143,093335,042828",
+"fp": [
+"383c7c7c7c743c89f870302070703030",
+"00103030140607010101010101043c30",
+"00303070626b69642020303011080402"
+],
+"tones": "083035,04292B,062B2A",
+"luma": 0.131,
+"colour": "teal",
+"mix": {
+"teal": 0.137,
+"blue": 0.026
+},
+"first": "1291797,44,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%205%20IV/cid152/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4902464,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+4899481
+],
+[
+"moov",
+4899517,
+2947
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 120,
+"gap": 0.23,
+"step": 2.352,
+"move": 88.9,
+"dead": false,
+"far": 73.2,
+"ends": [
+141.9,
+141.9
+],
+"cambi": 0.17,
+"stuck": [
+74,
+20,
+45,
+290
+],
+"end": "797862,CEC4AA,9A6964",
+"fp": [
+"07070f0f070b0ff00005030307070707",
+"1f1f0c09090908f0210000830707070b",
+"07070f0f070b0bf00005030307070707"
+],
+"tones": "DEDDCD,F7F5E7,D6B0A0",
+"luma": 0.851,
+"colour": "red",
+"mix": {
+"red": 0.038
+},
+"first": "140618,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%205%20IV/cid167/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 5072191,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+5069208
+],
+[
+"moov",
+5069244,
+2947
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 120,
+"gap": 0.15,
+"step": 3.804,
+"move": 127.1,
+"dead": false,
+"far": 109.6,
+"ends": [
+91.9,
+91.9
+],
+"cambi": 2.91,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "3B2E90,844EC0,46194B",
+"fp": [
+"0f0f0707070707f01003010101010503",
+"040b090820f0f0077170800000000103",
+"0f0f0707070707f01003010101010301"
+],
+"tones": "E17EEE,DE8AF3,D072E4",
+"luma": 0.654,
+"colour": "purple",
+"mix": {
+"purple": 0.254,
+"pink": 0.177
+},
+"first": "54524,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%205%20V/cid171/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 6381155,
+"box": [
+[
+"ftyp",
+0,
+28
+],
+[
+"free",
+28,
+8
+],
+[
+"mdat",
+36,
+6377993
+],
+[
+"moov",
+6378029,
+3126
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 3.0,
+"fps": 60.0,
+"codec": "hevc",
+"pix": "yuv420p10le",
+"hdr": false,
+"n": 180,
+"gap": 0.17,
+"step": 0.757,
+"move": 34.65,
+"dead": false,
+"far": 34.6,
+"ends": [
+130.2,
+130.2
+],
+"cambi": 2.59,
+"stuck": [
+120,
+51,
+46,
+260
+],
+"end": "A96553,D3A180,A45442",
+"fp": [
+"00000000c0f0ccfe80e0e0f8f8fafdfd",
+"8040000000c0f8fc00c0e0e8e8f0f8f8",
+"00000000c0f0ccfe80e0e0f8fcfafdfc"
+],
+"tones": "E18A73,F3C09A,D96E55",
+"luma": 0.66,
+"colour": "orange",
+"mix": {
+"red": 0.16,
+"orange": 0.266
+},
+"first": "276494,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%205/cid95/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 7114826,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+2617
+],
+[
+"uuid",
+2641,
+10101
+],
+[
+"free",
+12742,
+48738
+],
+[
+"mdat",
+61480,
+7053346
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.0,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 60,
+"gap": 32.53,
+"step": 7.359,
+"move": 91.52,
+"dead": false,
+"far": 38.4,
+"ends": [
+35.9,
+54.7
+],
+"cambi": 1.0,
+"stuck": [
+120,
+4,
+44,
+426
+],
+"end": "180D2A,7D5177,1C1620",
+"fp": [
+"0000000050f0f0fcfef8e00040000000",
+"0040e0f0f0f0f8f8fefefcf8e0400000",
+"0010f0f0f0f0f8f8fefefcfc40000000"
+],
+"tones": "170C28,996892,271B2F",
+"luma": 0.232,
+"colour": "pink",
+"mix": {
+"blue": 0.027,
+"purple": 0.038,
+"pink": 0.076
+},
+"first": "118871,61496,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%208/cid102/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 15570512,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1653
+],
+[
+"uuid",
+1677,
+24303
+],
+[
+"mdat",
+25980,
+15544532
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 1.1,
+"step": 4.233,
+"move": 61.75,
+"dead": false,
+"far": 61.5,
+"ends": [
+114.9,
+114.5
+],
+"cambi": 4.86,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "9B3900,E76528,E6765D",
+"fp": [
+"00000000410400000000000000010000",
+"02000000280000000000004000040000",
+"00000000000000000000000000000020"
+],
+"tones": "8B3018,E08857,7F2C13",
+"luma": 0.388,
+"colour": "orange",
+"mix": {
+"red": 0.183,
+"orange": 0.283
+},
+"first": "721651,25996,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%208/cid99/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 18106640,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1592
+],
+[
+"uuid",
+1616,
+19211
+],
+[
+"mdat",
+20827,
+18085813
+]
+],
+"w": 1080,
+"h": 2520,
+"s": 2.47,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 74,
+"gap": 1.73,
+"step": 3.532,
+"move": 50.02,
+"dead": false,
+"far": 52.7,
+"ends": [
+48.8,
+50.2
+],
+"cambi": 4.43,
+"stuck": [
+7,
+25,
+96,
+48
+],
+"end": "2E005D,41089E,050047",
+"fp": [
+"00000000000000000002000000000000",
+"000000a0000000000800000242001224",
+"00000000000000000000000040000000"
+],
+"tones": "791A87,A365CB,100430",
+"luma": 0.277,
+"colour": "purple",
+"mix": {
+"blue": 0.014,
+"purple": 0.19,
+"pink": 0.118
+},
+"first": "1055309,20843,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%20XZ2%20Compact/cid51/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 954486,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+951715
+],
+[
+"moov",
+951755,
+2731
+]
+],
+"w": 1080,
+"h": 2160,
+"s": 2.5,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 75,
+"gap": 4.55,
+"step": 1.89,
+"move": 29.28,
+"dead": false,
+"far": 5.1,
+"ends": [
+144.0,
+144.8
+],
+"cambi": 0.02,
+"stuck": [
+7,
+13,
+39,
+12
+],
+"end": "76A391,74B297,75A494",
+"fp": [
+"00c0e0e090e0c0e0f0f0b0f8d2e0c000",
+"08c9c6b4b0d0e0eaf1f078dacab09000",
+"04cd98f4d090c0e8f1b27852c2d09080"
+],
+"tones": "75A291,75B299,75A594",
+"luma": 0.594,
+"colour": "green",
+"mix": {
+"green": 0.12,
+"teal": 0.067
+},
+"first": "23943,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%20XZ2/cid47/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 1061640,
+"box": [
+[
+"ftyp",
+0,
+32
+],
+[
+"free",
+32,
+8
+],
+[
+"mdat",
+40,
+1058869
+],
+[
+"moov",
+1058909,
+2731
+]
+],
+"w": 1080,
+"h": 2160,
+"s": 2.5,
+"fps": 30.0,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 75,
+"gap": 8.68,
+"step": 3.585,
+"move": 50.65,
+"dead": false,
+"far": 10.1,
+"ends": [
+41.2,
+46.2
+],
+"cambi": 13.62,
+"stuck": [
+9,
+21,
+41,
+34
+],
+"end": "102E34,1A4A48,123238",
+"fp": [
+"02052524b0a0c1e8f0f0f0fa14320502",
+"08484acc90cae8eaf9ba39daca929302",
+"0c4c4cc4d2c0ece9f8b8399acac0d382"
+],
+"tones": "112E35,1C4C4B,133339",
+"luma": 0.188,
+"colour": "teal",
+"mix": {
+"teal": 0.11,
+"blue": 0.049
+},
+"first": "29303,48,K__"
+},
+"https://archive.org/download/SonyXperiaMedia/Xperia%20XZ3/cid64/unlocked.mp4": {
+"seen": "2026-12-29",
+"status": 200,
+"z": 4094239,
+"box": [
+[
+"ftyp",
+0,
+24
+],
+[
+"moov",
+24,
+1762
+],
+[
+"uuid",
+1786,
+14693
+],
+[
+"mdat",
+16479,
+4077760
+]
+],
+"w": 1440,
+"h": 2880,
+"s": 2.97,
+"fps": 29.97,
+"codec": "h264",
+"pix": "yuv420p",
+"hdr": false,
+"n": 89,
+"gap": 8.95,
+"step": 5.562,
+"move": 77.9,
+"dead": false,
+"far": 10.0,
+"ends": [
+1.8,
+8.1
+],
+"cambi": 2.22,
+"stuck": [
+0,
+0,
+0,
+0
+],
+"end": "020303,070E13,02070B",
+"fp": [
+"00000000000830307820300400000000",
+"0000002a3a38352bb2b02c70e8c0c000",
+"030315111417dda7c69737926031188d"
+],
+"tones": "000101,050B10,03090F",
+"luma": 0.026,
+"colour": "black",
+"mix": {
+"blue": 0.024
+},
+"first": "41064,16495,K__"
+}
+}
