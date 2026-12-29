@@ -1,0 +1,15 @@
+name: previews of open videos
+on: { push: { paths: ['tools/catalog/picks.json', 'tools/catalog/check_open.py', '.github/workflows/previews.yml'] } }
+permissions: { contents: write }
+concurrency: { group: previews, cancel-in-progress: true }
+jobs:
+  open:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy pillow imageio-ffmpeg && git fetch -q origin lists && git worktree add -q ../lists FETCH_HEAD
+      - run: |
+          mkdir -p open; cp -r ../lists/open/. open/ 2>/dev/null || true; python3 -u tools/catalog/check_open.py open
+      - if: always()
+        run: tools/catalog/keep.sh "Open videos checked, previews made" open
